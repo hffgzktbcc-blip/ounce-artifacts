@@ -1,0 +1,31 @@
+Analogue Hawking radiation, truncated-Wigner run archived 2 Dec 2026.
+Script: tools/analogue-hawking/hawking_tw.py in hffgzktbcc-blip/ounce-core.
+Data (.npz) were produced by the script at commit 890d26c; the figure was rendered at commit d10f910
+(plotting and --reuse changes only; the data code is unchanged). selftest.log was produced by the
+same selftest code at an earlier revision (61904a5).
+
+Reproduce (about 5 minutes on 4 cores):
+  python3 -I hawking_tw.py selftest --out-dir out
+  python3 -I hawking_tw.py run --samples 2000 --tmax 150 --dpi 220 --out-dir out      (seed 2026, default)
+Re-render the figure from the saved data: add --reuse.
+
+Environment: Linux x86_64; Python 3.13.18; numpy 2.5.3; scipy 1.18.1; matplotlib 3.11.2.
+
+Reproducibility check: the whole run was done twice with the same seed on this machine (4 worker
+processes); all three .npz files were byte-identical (sha256 below). Not tested on another CPU,
+another numpy/FFT build or another worker count, where bitwise equality is not guaranteed.
+
+Contents:
+  horizon.npz, control_step.npz, control_uniform.npz  snapshots of coarse-grained |psi|^2 (7 times x 2000 trajectories x 256 bins), mean n_k, mean condensate field, norms
+  selftest_nk.npz   uniform-vacuum n_k at t=0 and t=50 for the self-test panel
+  hawking_tw.png    6-panel figure (220 dpi)
+  summary.json      ridge statistics; selftest.log  self-test output
+
+sha256:
+eec22bdbb6da5c9ab10aea855afd5450775b487b3367662c705c268b0a2ebd7d  horizon.npz
+7196f3fd1fe3ca62b87926270ad8f8c98d389eb173cb4a830c3ceaf0f4df4102  control_step.npz
+7cb9a0db8e2049135839f39a2917cbd4c11cf4f268cb8ce4d33fe652abb1be07  control_uniform.npz
+97bf56a839193f786c82955b2b995bda243a81c34178748cc74876b3e75cc2f8  selftest_nk.npz
+03bee58aea1349a14f2d62ea2b986f621d44884e9cc076a391ad3ea87aef0be5  hawking_tw.png
+5834ed7d7f93ada1ee67562e53923deeb780e5283b75c0a2642dc7171861585e  summary.json
+3df78d67f05f3b5b83e09b71ff95b175327d09e478b409515622d41c6fdafce5  selftest.log

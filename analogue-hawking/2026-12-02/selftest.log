@@ -1,0 +1,18 @@
+[PASS] dispersion roots: residual 1.8e-15, real roots sub=2 (expect 2), super=4 (expect 4), w_max=0.197, rho range 0.208..1.601
+  [mf] batch 1/1 done, 0s
+[PASS] mean-field flow is stationary: max|phi - sqrt(n)| = 9.9e-11 after t=20
+  [uniform] batch 1/4 done, 13s
+  [uniform] batch 2/4 done, 13s
+  [uniform] batch 3/4 done, 13s
+  [uniform] batch 4/4 done, 13s
+   |k| band     n_k(t=0)  n_k(t=50)  v_k^2 (Bogoliubov)  sem(t=50)
+   [0.2,0.5)      1.1003     1.1387      1.0595          0.0148
+   [0.5,1.0)      0.3398     0.3425      0.3257          0.0053
+   [1.0,2.0)      0.0797     0.0828      0.0779          0.0023
+   [2.0,4.0)      0.0111     0.0143      0.0110          0.0013
+[PASS] uniform vacuum stationary: worst deviation = 0.75 x tolerance (<1 passes); max per-sample norm drift 5.4e-13
+  [step comp=True] batch 1/1 done, 20s
+[PASS] condensate phase stationary across step: phase left +0.015, right -0.005 rad at t=100 (compensated)
+  [step comp=False] batch 1/1 done, 16s
+[info] without compensation: phase left -0.006, right -0.010 rad at t=100
+SELFTEST PASSED
