@@ -1,0 +1,6 @@
+lines: 15060; non-numeric lines differing: 0
+numeric rows: 15059; rows with any difference: 12773; identical numeric rows: 2286
+components compared in differing rows: 76638; differing components: 48971
+ulp distance of differing components: median 7, p95 778, max 3208880
+largest position difference: 8.212e-07 m (sat 214 t=4200 min)
+largest velocity difference: 8.428e-07 mm/s (sat 214 t=4200 min)

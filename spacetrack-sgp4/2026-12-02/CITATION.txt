@@ -1,0 +1,16 @@
+Source of spacetrack-tles.tle
+-----------------------------
+Orbital element sets (two-line elements) from the United States Space Command (USSPACECOM), obtained
+through Space-Track.org, retrieved on 2 Dec 2026.
+
+Query (class gp_history, NORAD ids 25544, 20580, 27424, 33591, 39084, 41866; CREATION_DATE within
+the last 14 days; TLE format), made once by spacetrack_fetch.sh in this folder.
+
+Space-Track's documentation (https://www.space-track.org/documentation) says: "USSPACECOM has provided
+express blanket approval for transfer/redistribution of basic SSA data and services accessed via
+www.Space-Track.org conditioned on appropriate citation. Publications of analysis based on USSPACECOM
+data also require appropriate citations. Basic SSA data are Two-Line Elements (TLEs)..."
+This citation is that attribution. Anything built on this file should repeat it.
+
+Space-Track also says an object's gp_history download must be done once and stored, not repeated.
+Do NOT run spacetrack_fetch.sh again; use this file.

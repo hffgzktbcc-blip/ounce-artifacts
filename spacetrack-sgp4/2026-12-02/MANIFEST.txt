@@ -1,0 +1,39 @@
+SGP4 on real Space-Track TLEs, 2 Dec 2026. Agent run on Linux x86_64 (not independent).
+Data: USSPACECOM via Space-Track.org (see CITATION.txt). Do not re-download it.
+
+Software: ounce-core release build with --features native-jit, built at branch commit 61904a5 (differs from
+main 7a70d74 only by added tools/docs files; main is now 9078a05); dnwrnr/sgp4 pin b915de601a4af0a9c1c61c54efaafb168ba3defb;
+driver docs/verify/bigtech/sgp4_drv.cpp; Zig 0.17.1; Python 3.13.18, numpy 2.5.3, sgp4 2.27, matplotlib 3.11.2, scipy 1.18.1.
+
+Commands (run in one scratch directory W holding spacetrack-tles.tle):
+  zig c++ -target aarch64-linux-musl -static -no-pie -O2 -std=c++17 ... sgp4_drv.cpp libsgp4/*.cpp -o sgp4_O2
+  zig c++ -target aarch64-linux-musl -static -no-pie -O3 -mcpu=apple_m1 -std=c++17 ... -o sgp4_O3
+  ounce-core run-elf sgp4_O2|sgp4_O3 --cpu=interpreter|tier3|tier4 --max-insns=400000000000 --stdin=spacetrack-tles.tle
+  zig c++ -target x86_64-linux-musl -static -O2 -std=c++17 ... -o sgp4_x86musl ; ./sgp4_x86musl < spacetrack-tles.tle > ref.x86musl.txt
+  python3 scripts/verify/sgp4_ulp.py ref.x86musl.txt guest_output.txt        (ounce-core main) -> ulp_vs_x86musl.txt
+  python3 cross_vallado.py spacetrack-tles.tle guest_output.txt > cross_vallado.txt
+  python3 residuals.py spacetrack-tles.tle OUT                          -> pairs.csv summary.json residuals.png ; stdout -> residuals_summary.txt
+
+The six engine runs (sha256 of stdout, run summary line); guest_output.txt is one of them (all are identical):
+530a725b7f1198bc24f4733e1040dc9e933f5caf2b065c1332d0766d35f9d26b  sgp4_O2 interpreter engine=Interpreter instructions=158845609 syscalls=1705
+530a725b7f1198bc24f4733e1040dc9e933f5caf2b065c1332d0766d35f9d26b  sgp4_O2 tier3 engine=Tier-3 instructions=158845609 syscalls=1705
+530a725b7f1198bc24f4733e1040dc9e933f5caf2b065c1332d0766d35f9d26b  sgp4_O2 tier4 engine=Tier-4 instructions=158845609 syscalls=1705
+530a725b7f1198bc24f4733e1040dc9e933f5caf2b065c1332d0766d35f9d26b  sgp4_O3 interpreter engine=Interpreter instructions=165209521 syscalls=1705
+530a725b7f1198bc24f4733e1040dc9e933f5caf2b065c1332d0766d35f9d26b  sgp4_O3 tier3 engine=Tier-3 instructions=165209521 syscalls=1705
+530a725b7f1198bc24f4733e1040dc9e933f5caf2b065c1332d0766d35f9d26b  sgp4_O3 tier4 engine=Tier-4 instructions=165209521 syscalls=1705
+
+sha256 of every other file in this folder:
+143ecfbc9ba4c84c1daa65acc450ddbef410ef9c8775f022f43fe0fcc5373ad5  CITATION.txt
+4a2bee7284d0407ce36d7d737f0eed145f23e3be9be11dc582dce49b16b35244  RESULTS.md
+67e1df5d60ec57b1d2aad05e25610af84ad9202ef2d566e05675f1bb86c80bf1  cross_vallado.py
+553d25ad14ebb6313ef643a2eb52125ff0911a9e97e400214697fb764692742b  cross_vallado.txt
+530a725b7f1198bc24f4733e1040dc9e933f5caf2b065c1332d0766d35f9d26b  guest_output.txt
+294f80f6c3e3c4b9a9f950e6f1083797ad13e44e6941d43ed1bd35b46e0f684a  pairs.csv
+0fdca43583443d8ee9740b45837010daf60052f74c35ebbc031901e3ec237d0a  ref.x86musl.txt
+d0ff1b4bc3e1b4d7457ba329b9dfa331f437ef3551d6137cc0aa7d7fa16ab9d1  residuals.png
+450f56571e0778f1a63ad6c659cad8f17ef6bc47307e73f1da816c006c8ca6e3  residuals.py
+beb94cda1831f31adf8e37f4786bc347c952d983a454542d5f762168a240ede6  residuals_summary.txt
+dca6f900fd0501eb9fc0d769ce9d848d1320ffcd84af571f7515b831fe97b4cb  spacetrack-tles.tle
+084617deff655b8d3925e87c50a5b6121cd9327aa8fde24a751e1eaf43caafd6  spacetrack_fetch.sh
+cb4edd9d27bdeab4c76650a477205ec0d2668a43be6670fe6831e82ded7a126f  summary.json
+e3778753b1bb334e22edc4c33a77ddfe29d237c56799f7e4aaa50851c4312df5  ulp_vs_x86musl.txt

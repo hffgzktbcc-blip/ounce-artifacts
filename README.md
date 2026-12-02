@@ -5,7 +5,8 @@ Data and figures from [ounce-core](https://github.com/hffgzktbcc-blip/ounce-core
 | Folder | What it is | Made by |
 |---|---|---|
 | [`analogue-hawking/2026-12-02/`](analogue-hawking/2026-12-02/) | Raw data, figure and self-test log of a truncated-Wigner analogue Hawking radiation run (2000 trajectories, seed 2026, t=150) and two no-horizon controls. About 76 MB. | `tools/analogue-hawking/hawking_tw.py` at ounce-core commit [`bdb6c97`](https://github.com/hffgzktbcc-blip/ounce-core/commit/bdb6c9760388798ca6eb61f12721da75e09dd08b) |
+| [`spacetrack-sgp4/2026-12-02/`](spacetrack-sgp4/2026-12-02/) | 407 real Space-Track TLEs (6 satellites, 18 Nov to 1 Dec 2026) with the SGP4 results: ounce-core engines on real inputs, the guest against an x86-64 build and against the Vallado `sgp4` package, and SGP4 consistency with later element sets. Read `RESULTS.md` first. About 6 MB. | ounce-core `run-elf` on dnwrnr/sgp4; `residuals.py`, `cross_vallado.py` in the folder. **Data: USSPACECOM via Space-Track.org; see `CITATION.txt`.** |
 
-The run was done twice with the same seed on one machine and gave byte-identical `.npz` files. The `MANIFEST.txt` there names the original development commits; they were squashed into `bdb6c97`, which holds the same script. `MANIFEST.txt` itself has sha256 `f087d9b18a308a9f4167a47de396e97768041b13addc311f3a061d9873a8b1b9`.
+The Hawking run was done twice with the same seed on one machine and gave byte-identical `.npz` files. The `MANIFEST.txt` there names the original development commits; they were squashed into `bdb6c97`, which holds the same script. `MANIFEST.txt` itself has sha256 `f087d9b18a308a9f4167a47de396e97768041b13addc311f3a061d9873a8b1b9`.
 
-Third-party data (for example Space-Track orbital elements) is not stored here unless the folder says so and cites its source.
+Third-party data is stored only where a folder says so and cites its source, as `spacetrack-sgp4/` does.
