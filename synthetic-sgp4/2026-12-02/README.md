@@ -8,4 +8,4 @@ Strata (equal weights; 92% of each shard): `leo_circ`, `leo_ellip`, `sso_retro`,
 
 `native_x86_exception_tally.txt` counts the exception messages the SGP4 driver printed when built natively for x86-64 musl and run over all shards (30,769 propagation errors of one kind, 7,974 decayed, and 800 construction errors, among others). It is a description of the inputs, not a result about the emulator.
 
-Do not read the strata weights as a model of real satellites. Any statistical statement made from runs on these files applies to this generator's distribution only. `MANIFEST.txt` lists the sha256 of every file. Results are in `RESULTS.md` once the runs are done.
+Do not read the strata weights as a model of real satellites. Any statistical statement made from runs on these files applies to this generator's distribution only. `MANIFEST.txt` lists the sha256 of every file. Results are in `RESULTS.md`.

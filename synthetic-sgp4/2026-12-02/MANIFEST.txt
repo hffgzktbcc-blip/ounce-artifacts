@@ -3,7 +3,8 @@ Command: python3 gen_tles.py OUT        (defaults: --shards 8 --per-shard 2500 -
 Verify the files: sed -n '/^sha256 of every/,$p' MANIFEST.txt | tail -n +2 | sha256sum -c -
 
 sha256 of every other file in this folder:
-f714ee8a4672a6ace7d0258b0d893278de5d03f5b2a6db1e5d2ca85f44ef431d  README.md
+30e1f784a4b14f171af9dec0d08b14e985e33db116cb6386b4651b9e821a8681  README.md
+f403e4c89e004e326161a449f378dff651fba29472cdad4e80783d914d3e9ec6  RESULTS.md
 ff0679de57cc005c26e9dd8613920ad35b75156885d351b004f23a0a86c6723f  gen_tles.py
 db2f647cb9a2da77d6bbdfceb26936874bcbe27111e8699f05b30272c9b03279  native_x86_exception_tally.txt
 e7c43e1e1d8edf650dfb8eadc7b32829f7872d800823328128d9bfa62ecd55be  shard_0.tle
