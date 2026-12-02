@@ -1,6 +1,9 @@
 SGP4 on real Space-Track TLEs, 2 Dec 2026. Agent run on Linux x86_64 (not independent).
 Data: USSPACECOM via Space-Track.org (see CITATION.txt). Do not re-download it.
 
+Verify the files (the engine-run lines further down are not files, so do not run sha256sum -c on the whole of this file):
+  sed -n '/^sha256 of every/,$p' MANIFEST.txt | tail -n +2 | sha256sum -c -
+
 Software: ounce-core release build with --features native-jit, built at branch commit 61904a5 (differs from
 main 7a70d74 only by added tools/docs files; main is now 9078a05); dnwrnr/sgp4 pin b915de601a4af0a9c1c61c54efaafb168ba3defb;
 driver docs/verify/bigtech/sgp4_drv.cpp; Zig 0.17.1; Python 3.13.18, numpy 2.5.3, sgp4 2.27, matplotlib 3.11.2, scipy 1.18.1.
