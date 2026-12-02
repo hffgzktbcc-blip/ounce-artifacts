@@ -25,9 +25,16 @@ The six engine runs (sha256 of stdout, run summary line); guest_output.txt is on
 530a725b7f1198bc24f4733e1040dc9e933f5caf2b065c1332d0766d35f9d26b  sgp4_O3 tier3 engine=Tier-3 instructions=165209521 syscalls=1705
 530a725b7f1198bc24f4733e1040dc9e933f5caf2b065c1332d0766d35f9d26b  sgp4_O3 tier4 engine=Tier-4 instructions=165209521 syscalls=1705
 
+Native AArch64 run (added after the first version of this folder): GitHub Actions run 46833157538, runner ubuntu-24.04-arm,
+ounce-core PR branch head 0b58f117f7855f2acb4e7f1f8f239b0dd3e51bdf (merged as 3cf7df7), TLE from ounce-artifacts commit
+83f9a5dc55826a750067599439bea3fbd5f0dae6. Files arm_run_46833157538.log, arm_verdict.json, arm_run.log. See RESULTS.md section 2b.
+
 sha256 of every other file in this folder:
 143ecfbc9ba4c84c1daa65acc450ddbef410ef9c8775f022f43fe0fcc5373ad5  CITATION.txt
-4a2bee7284d0407ce36d7d737f0eed145f23e3be9be11dc582dce49b16b35244  RESULTS.md
+c339726e344d75d3960fc1f37e78d86d6c3710d9876ce27beb5f8c6bed20b047  RESULTS.md
+9593628f8d40c4cec0fb0d6b0c429954f827eb19cb28a3179739b23a67e531df  arm_run.log
+30ede5f695f3c71313a2780ed63e09f31331b9364a6030cea7d7385eae9927af  arm_run_46833157538.log
+a511a11ef4f870e0ce1116dc8399b05d8466c6e48baa02093e663967ebd84cdf  arm_verdict.json
 67e1df5d60ec57b1d2aad05e25610af84ad9202ef2d566e05675f1bb86c80bf1  cross_vallado.py
 553d25ad14ebb6313ef643a2eb52125ff0911a9e97e400214697fb764692742b  cross_vallado.txt
 530a725b7f1198bc24f4733e1040dc9e933f5caf2b065c1332d0766d35f9d26b  guest_output.txt

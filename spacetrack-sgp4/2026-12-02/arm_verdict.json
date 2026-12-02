@@ -1,0 +1,13 @@
+{
+  "target": "sgp4",
+  "kind": "suite",
+  "runner": "Linux/ARM64",
+  "sha": "0b58f117f7855f2acb4e7f1f8f239b0dd3e51bdf",
+  "engines": "interpreter tier3 tier4",
+  "opt": "O1",
+  "rc": "0",
+  "wall_seconds": "168",
+  "verdict": "pass",
+  "result_line": "RESULT: sgp4 b915de601a4af0a9c1c61c54efaafb168ba3defb on custom TLE sha256 dca6f900fd0501eb9fc0d769ce9d848d1320ffcd84af571f7515b831fe97b4cb: all 6 runs (2 builds x 3 engines) exit 0 and are byte-identical to each other and to each ELF run natively on this host (Linux aarch64); no comparison with the macOS-libm oracle (expected.txt covers SGP4-VER.TLE only)",
+  "note": ""
+}

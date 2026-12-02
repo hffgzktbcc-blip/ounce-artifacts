@@ -1,0 +1,16 @@
+host: Linux aarch64; zig: 0.17.1; work: /home/runner/work/_temp/ounce-dispatch-46833157538-1/work
+custom TLE: https://raw.githubusercontent.com/hffgzktbcc-blip/ounce-artifacts/83f9a5dc55826a750067599439bea3fbd5f0dae6/spacetrack-sgp4/2026-12-02/spacetrack-tles.tle sha256 dca6f900fd0501eb9fc0d769ce9d848d1320ffcd84af571f7515b831fe97b4cb (814 lines)
+sgp4 at b915de601a4af0a9c1c61c54efaafb168ba3defb
+points=1221 ok=1075
+146
+native oracle comparison skipped: expected.txt covers SGP4-VER.TLE only
+sgp4_O2 native rc=0 15060 lines
+sgp4_O3 native rc=0 15060 lines
+sgp4_O2 interpreter rc=0 oracle-identical=n/a same-as-out.sgp4_O2.interpreter=yes native-elf-identical=yes time=6s [run-elf] engine=Interpreter instructions=158845149 syscalls=1705
+sgp4_O2 tier3 rc=0 oracle-identical=n/a same-as-out.sgp4_O2.interpreter=yes native-elf-identical=yes time=5s [run-elf] engine=Tier-3 instructions=158845149 syscalls=1705
+sgp4_O2 tier4 rc=0 oracle-identical=n/a same-as-out.sgp4_O2.interpreter=yes native-elf-identical=yes time=4s [run-elf] engine=Tier-4 instructions=158845149 syscalls=1705
+sgp4_O3 interpreter rc=0 oracle-identical=n/a same-as-out.sgp4_O2.interpreter=yes native-elf-identical=yes time=6s [run-elf] engine=Interpreter instructions=165209061 syscalls=1705
+sgp4_O3 tier3 rc=0 oracle-identical=n/a same-as-out.sgp4_O2.interpreter=yes native-elf-identical=yes time=5s [run-elf] engine=Tier-3 instructions=165209061 syscalls=1705
+sgp4_O3 tier4 rc=0 oracle-identical=n/a same-as-out.sgp4_O2.interpreter=yes native-elf-identical=yes time=4s [run-elf] engine=Tier-4 instructions=165209061 syscalls=1705
+output sha256: 530a725b7f1198bc24f4733e1040dc9e933f5caf2b065c1332d0766d35f9d26b
+RESULT: sgp4 b915de601a4af0a9c1c61c54efaafb168ba3defb on custom TLE sha256 dca6f900fd0501eb9fc0d769ce9d848d1320ffcd84af571f7515b831fe97b4cb: all 6 runs (2 builds x 3 engines) exit 0 and are byte-identical to each other and to each ELF run natively on this host (Linux aarch64); no comparison with the macOS-libm oracle (expected.txt covers SGP4-VER.TLE only)

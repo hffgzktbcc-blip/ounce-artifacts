@@ -9,4 +9,4 @@ Data and figures from [ounce-core](https://github.com/hffgzktbcc-blip/ounce-core
 
 The Hawking run was done twice with the same seed on one machine and gave byte-identical `.npz` files. The `MANIFEST.txt` there names the original development commits; they were squashed into `bdb6c97`, which holds the same script. `MANIFEST.txt` itself has sha256 `f087d9b18a308a9f4167a47de396e97768041b13addc311f3a061d9873a8b1b9`.
 
-Third-party data is stored only where a folder says so and cites its source, as `spacetrack-sgp4/` does. `spacetrack-sgp4/2026-12-02/MANIFEST.txt` has sha256 `df5273ecd90f9c34c2eaccd7d69ae4156532f8f7d5b407bd0bab55a0ed4b36b8`.
+Third-party data is stored only where a folder says so and cites its source, as `spacetrack-sgp4/` does. `spacetrack-sgp4/2026-12-02/MANIFEST.txt` has sha256 `c23c9e8ae7d63575fdf97e5ea5cf8e1474e2267e3f8065b8c44a66f61d11a172`.
