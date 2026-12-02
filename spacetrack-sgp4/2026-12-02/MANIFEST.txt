@@ -1,4 +1,4 @@
-SGP4 on real Space-Track TLEs, 2 Dec 2026. Agent run on Linux x86_64 (not independent).
+SGP4 on real Space-Track TLEs, 2 Dec 2026. Agent runs: sections 1 to 4 on Linux x86_64, section 2b on a GitHub Actions aarch64 runner (none independent).
 Data: USSPACECOM via Space-Track.org (see CITATION.txt). Do not re-download it.
 
 Verify the files (the engine-run lines further down are not files, so do not run sha256sum -c on the whole of this file):
@@ -31,7 +31,7 @@ ounce-core PR branch head 0b58f117f7855f2acb4e7f1f8f239b0dd3e51bdf (merged as 3c
 
 sha256 of every other file in this folder:
 143ecfbc9ba4c84c1daa65acc450ddbef410ef9c8775f022f43fe0fcc5373ad5  CITATION.txt
-c339726e344d75d3960fc1f37e78d86d6c3710d9876ce27beb5f8c6bed20b047  RESULTS.md
+89e832675cab9fb2b601d598dec216708f96bf9eee9f4a65e21d993e8ba84874  RESULTS.md
 9593628f8d40c4cec0fb0d6b0c429954f827eb19cb28a3179739b23a67e531df  arm_run.log
 30ede5f695f3c71313a2780ed63e09f31331b9364a6030cea7d7385eae9927af  arm_run_46833157538.log
 a511a11ef4f870e0ce1116dc8399b05d8466c6e48baa02093e663967ebd84cdf  arm_verdict.json
