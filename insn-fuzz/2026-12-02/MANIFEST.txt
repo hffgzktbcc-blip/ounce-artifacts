@@ -1,0 +1,4 @@
+Instruction-fuzzer results, 2 Dec 2026 (see RESULTS.md). sha256 of every other file in this folder:
+15c324a59c98b914b91d8e86b5223087c9b6ddfa4385b850c3260f696ef65126  RESULTS.md
+7a9932e2160a79b388b7713a662d76a685c31ba5b62659230706ee13cec7fef8  summary_linux-arm.txt
+8280966a45f75d44f875a62355e796313cb1e2c5278979299dc1c6c0ea2d2efd  summary_macos.txt

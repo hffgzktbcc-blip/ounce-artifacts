@@ -1,0 +1,45 @@
+seed=20261202 words=1000000 host=Darwin arm64
+cpu: Apple M2 Pro (Virtual)
+words generated:                1000000
+interpreter unimplemented/other (skipped): 144391
+compared:                       855609 (40076 distinct classes)
+  tier3 vs interp MISMATCH:     0
+  tier4 vs interp MISMATCH:     0
+  engine-vs-engine: words where Tier-4 ran >=1 native insn (the svc wrapper counts): 234806 of 855609 (the rest fell back to Tier-3/interpreter)
+== host vs tier3
+fuzz_host seed=20261202 words=1000000 executed=402501 undefined(SIGILL)=597499
+engine:                         Tier3
+host executed (not SIGILL):     402501
+host UNDEFINED (SIGILL):        597499
+emulator unimplemented:         0 (0 classes)
+emulator other errors:          0
+emulator executed:              402501
+  exact match (X,V,NZCV,QC):    402501
+  MISMATCH:                     0 (0 with QC wrong)
+== host vs tier4
+engine:                         Tier4
+host executed (not SIGILL):     402501
+host UNDEFINED (SIGILL):        597499
+emulator unimplemented:         0 (0 classes)
+emulator other errors:          0
+emulator executed:              402501
+  exact match (X,V,NZCV,QC):    402501
+  MISMATCH:                     0 (0 with QC wrong)
+== host vs tier3
+engine:                         Tier3
+host executed (not SIGILL):     402501
+host UNDEFINED (SIGILL):        597499
+emulator unimplemented:         0 (0 classes)
+emulator other errors:          0
+emulator executed:              402501
+  exact match (X,V,NZCV,QC):    402501
+  MISMATCH:                     0 (0 with QC wrong)
+== host vs tier4
+engine:                         Tier4
+host executed (not SIGILL):     402501
+host UNDEFINED (SIGILL):        597499
+emulator unimplemented:         0 (0 classes)
+emulator other errors:          0
+emulator executed:              402501
+  exact match (X,V,NZCV,QC):    402501
+  MISMATCH:                     0 (0 with QC wrong)
