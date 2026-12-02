@@ -1,0 +1,681 @@
+TestFloat 3e (ARM-VFPv2 specialization) level 1, stride 1, host=Darwin arm64, reference = this CPU
+grep: /proc/cpuinfo: No such file or directory
+grep: /proc/cpuinfo: No such file or directory
+cpu: Apple M1 (Virtual)
+== f32_add rmode=near_even fz=0 stride=1
+fuzz_host vectors op=f32_add rmode=near_even fz=0 exact=0 vectors=46464 executed=46464 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f32_add rmode=near_even fz=0 tier3 trace_lines=46464 executed=46464 MISMATCH=0 flag_only_diffs=0 exit=0
+f32_add rmode=near_even fz=0 tier4 trace_lines=46464 executed=46464 MISMATCH=0 flag_only_diffs=0 exit=0
+== f32_add rmode=minMag fz=0 stride=1
+fuzz_host vectors op=f32_add rmode=minMag fz=0 exact=0 vectors=46464 executed=46464 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f32_add rmode=minMag fz=0 tier3 trace_lines=46464 executed=46464 MISMATCH=0 flag_only_diffs=0 exit=0
+f32_add rmode=minMag fz=0 tier4 trace_lines=46464 executed=46464 MISMATCH=0 flag_only_diffs=0 exit=0
+== f32_add rmode=min fz=0 stride=1
+fuzz_host vectors op=f32_add rmode=min fz=0 exact=0 vectors=46464 executed=46464 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f32_add rmode=min fz=0 tier3 trace_lines=46464 executed=46464 MISMATCH=0 flag_only_diffs=0 exit=0
+f32_add rmode=min fz=0 tier4 trace_lines=46464 executed=46464 MISMATCH=0 flag_only_diffs=0 exit=0
+== f32_add rmode=max fz=0 stride=1
+fuzz_host vectors op=f32_add rmode=max fz=0 exact=0 vectors=46464 executed=46464 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f32_add rmode=max fz=0 tier3 trace_lines=46464 executed=46464 MISMATCH=0 flag_only_diffs=0 exit=0
+f32_add rmode=max fz=0 tier4 trace_lines=46464 executed=46464 MISMATCH=0 flag_only_diffs=0 exit=0
+== f32_sub rmode=near_even fz=0 stride=1
+fuzz_host vectors op=f32_sub rmode=near_even fz=0 exact=0 vectors=46464 executed=46464 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f32_sub rmode=near_even fz=0 tier3 trace_lines=46464 executed=46464 MISMATCH=0 flag_only_diffs=0 exit=0
+f32_sub rmode=near_even fz=0 tier4 trace_lines=46464 executed=46464 MISMATCH=0 flag_only_diffs=0 exit=0
+== f32_sub rmode=minMag fz=0 stride=1
+fuzz_host vectors op=f32_sub rmode=minMag fz=0 exact=0 vectors=46464 executed=46464 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f32_sub rmode=minMag fz=0 tier3 trace_lines=46464 executed=46464 MISMATCH=0 flag_only_diffs=0 exit=0
+f32_sub rmode=minMag fz=0 tier4 trace_lines=46464 executed=46464 MISMATCH=0 flag_only_diffs=0 exit=0
+== f32_sub rmode=min fz=0 stride=1
+fuzz_host vectors op=f32_sub rmode=min fz=0 exact=0 vectors=46464 executed=46464 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f32_sub rmode=min fz=0 tier3 trace_lines=46464 executed=46464 MISMATCH=0 flag_only_diffs=0 exit=0
+f32_sub rmode=min fz=0 tier4 trace_lines=46464 executed=46464 MISMATCH=0 flag_only_diffs=0 exit=0
+== f32_sub rmode=max fz=0 stride=1
+fuzz_host vectors op=f32_sub rmode=max fz=0 exact=0 vectors=46464 executed=46464 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f32_sub rmode=max fz=0 tier3 trace_lines=46464 executed=46464 MISMATCH=0 flag_only_diffs=0 exit=0
+f32_sub rmode=max fz=0 tier4 trace_lines=46464 executed=46464 MISMATCH=0 flag_only_diffs=0 exit=0
+== f32_mul rmode=near_even fz=0 stride=1
+fuzz_host vectors op=f32_mul rmode=near_even fz=0 exact=0 vectors=46464 executed=46464 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f32_mul rmode=near_even fz=0 tier3 trace_lines=46464 executed=46464 MISMATCH=0 flag_only_diffs=0 exit=0
+f32_mul rmode=near_even fz=0 tier4 trace_lines=46464 executed=46464 MISMATCH=0 flag_only_diffs=0 exit=0
+== f32_mul rmode=minMag fz=0 stride=1
+fuzz_host vectors op=f32_mul rmode=minMag fz=0 exact=0 vectors=46464 executed=46464 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f32_mul rmode=minMag fz=0 tier3 trace_lines=46464 executed=46464 MISMATCH=0 flag_only_diffs=0 exit=0
+f32_mul rmode=minMag fz=0 tier4 trace_lines=46464 executed=46464 MISMATCH=0 flag_only_diffs=0 exit=0
+== f32_mul rmode=min fz=0 stride=1
+fuzz_host vectors op=f32_mul rmode=min fz=0 exact=0 vectors=46464 executed=46464 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f32_mul rmode=min fz=0 tier3 trace_lines=46464 executed=46464 MISMATCH=0 flag_only_diffs=0 exit=0
+f32_mul rmode=min fz=0 tier4 trace_lines=46464 executed=46464 MISMATCH=0 flag_only_diffs=0 exit=0
+== f32_mul rmode=max fz=0 stride=1
+fuzz_host vectors op=f32_mul rmode=max fz=0 exact=0 vectors=46464 executed=46464 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f32_mul rmode=max fz=0 tier3 trace_lines=46464 executed=46464 MISMATCH=0 flag_only_diffs=0 exit=0
+f32_mul rmode=max fz=0 tier4 trace_lines=46464 executed=46464 MISMATCH=0 flag_only_diffs=0 exit=0
+== f32_div rmode=near_even fz=0 stride=1
+fuzz_host vectors op=f32_div rmode=near_even fz=0 exact=0 vectors=46464 executed=46464 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f32_div rmode=near_even fz=0 tier3 trace_lines=46464 executed=46464 MISMATCH=0 flag_only_diffs=0 exit=0
+f32_div rmode=near_even fz=0 tier4 trace_lines=46464 executed=46464 MISMATCH=0 flag_only_diffs=0 exit=0
+== f32_div rmode=minMag fz=0 stride=1
+fuzz_host vectors op=f32_div rmode=minMag fz=0 exact=0 vectors=46464 executed=46464 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f32_div rmode=minMag fz=0 tier3 trace_lines=46464 executed=46464 MISMATCH=0 flag_only_diffs=0 exit=0
+f32_div rmode=minMag fz=0 tier4 trace_lines=46464 executed=46464 MISMATCH=0 flag_only_diffs=0 exit=0
+== f32_div rmode=min fz=0 stride=1
+fuzz_host vectors op=f32_div rmode=min fz=0 exact=0 vectors=46464 executed=46464 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f32_div rmode=min fz=0 tier3 trace_lines=46464 executed=46464 MISMATCH=0 flag_only_diffs=0 exit=0
+f32_div rmode=min fz=0 tier4 trace_lines=46464 executed=46464 MISMATCH=0 flag_only_diffs=0 exit=0
+== f32_div rmode=max fz=0 stride=1
+fuzz_host vectors op=f32_div rmode=max fz=0 exact=0 vectors=46464 executed=46464 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f32_div rmode=max fz=0 tier3 trace_lines=46464 executed=46464 MISMATCH=0 flag_only_diffs=0 exit=0
+f32_div rmode=max fz=0 tier4 trace_lines=46464 executed=46464 MISMATCH=0 flag_only_diffs=0 exit=0
+== f32_sqrt rmode=near_even fz=0 stride=1
+fuzz_host vectors op=f32_sqrt rmode=near_even fz=0 exact=0 vectors=600 executed=600 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f32_sqrt rmode=near_even fz=0 tier3 trace_lines=600 executed=600 MISMATCH=0 flag_only_diffs=0 exit=0
+f32_sqrt rmode=near_even fz=0 tier4 trace_lines=600 executed=600 MISMATCH=0 flag_only_diffs=0 exit=0
+== f32_sqrt rmode=minMag fz=0 stride=1
+fuzz_host vectors op=f32_sqrt rmode=minMag fz=0 exact=0 vectors=600 executed=600 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f32_sqrt rmode=minMag fz=0 tier3 trace_lines=600 executed=600 MISMATCH=0 flag_only_diffs=0 exit=0
+f32_sqrt rmode=minMag fz=0 tier4 trace_lines=600 executed=600 MISMATCH=0 flag_only_diffs=0 exit=0
+== f32_sqrt rmode=min fz=0 stride=1
+fuzz_host vectors op=f32_sqrt rmode=min fz=0 exact=0 vectors=600 executed=600 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f32_sqrt rmode=min fz=0 tier3 trace_lines=600 executed=600 MISMATCH=0 flag_only_diffs=0 exit=0
+f32_sqrt rmode=min fz=0 tier4 trace_lines=600 executed=600 MISMATCH=0 flag_only_diffs=0 exit=0
+== f32_sqrt rmode=max fz=0 stride=1
+fuzz_host vectors op=f32_sqrt rmode=max fz=0 exact=0 vectors=600 executed=600 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f32_sqrt rmode=max fz=0 tier3 trace_lines=600 executed=600 MISMATCH=0 flag_only_diffs=0 exit=0
+f32_sqrt rmode=max fz=0 tier4 trace_lines=600 executed=600 MISMATCH=0 flag_only_diffs=0 exit=0
+== f32_mulAdd rmode=near_even fz=0 stride=64
+X f32_mulAdd near_even in=0,7fff8001,fff7e000 testfloat=7fff8001/0 host=fff7e000/0
+X f32_mulAdd near_even in=800000,7fe00001,7fffffff testfloat=7fe00001/0 host=7fffffff/0
+X f32_mulAdd near_even in=33800000,7ffffddf,7fffffff testfloat=7ffffddf/0 host=7fffffff/0
+X f32_mulAdd near_even in=33ffffff,7fefffef,7fffffff testfloat=7fefffef/0 host=7fffffff/0
+X f32_mulAdd near_even in=7fee0000,fe800001,7fd1e4ac testfloat=7fee0000/0 host=7fd1e4ac/0
+X f32_mulAdd near_even in=3e8000fd,ffffffff,7fcc0d21 testfloat=ffffffff/0 host=7fcc0d21/0
+X f32_mulAdd near_even in=3f000001,fffaffff,7fffffff testfloat=fffaffff/0 host=7fffffff/0
+X f32_mulAdd near_even in=39700ffe,7ffff7de,ffc00001 testfloat=7ffff7de/0 host=ffc00001/0
+X f32_mulAdd near_even in=dfffbefe,ffffffff,fffc001e testfloat=ffffffff/0 host=fffc001e/0
+X f32_mulAdd near_even in=4e4205c3,7ffc07ff,7fd9ba82 testfloat=7ffc07ff/0 host=7fd9ba82/0
+fuzz_host vectors op=f32_mulAdd rmode=near_even fz=0 exact=0 vectors=95832 executed=95832 undefined(SIGILL)=0 testfloat_result_differs=77 testfloat_flags_differ=0 (informational)
+f32_mulAdd rmode=near_even fz=0 tier3 trace_lines=95832 executed=95832 MISMATCH=0 flag_only_diffs=0 exit=0
+f32_mulAdd rmode=near_even fz=0 tier4 trace_lines=95832 executed=95832 MISMATCH=0 flag_only_diffs=0 exit=0
+== f32_mulAdd rmode=minMag fz=0 stride=64
+X f32_mulAdd minMag in=0,7fff8001,fff7e000 testfloat=7fff8001/0 host=fff7e000/0
+X f32_mulAdd minMag in=800000,7fe00001,7fffffff testfloat=7fe00001/0 host=7fffffff/0
+X f32_mulAdd minMag in=33800000,7ffffddf,7fffffff testfloat=7ffffddf/0 host=7fffffff/0
+X f32_mulAdd minMag in=33ffffff,7fefffef,7fffffff testfloat=7fefffef/0 host=7fffffff/0
+X f32_mulAdd minMag in=7fee0000,fe800001,7fd1e4ac testfloat=7fee0000/0 host=7fd1e4ac/0
+X f32_mulAdd minMag in=3e8000fd,ffffffff,7fcc0d21 testfloat=ffffffff/0 host=7fcc0d21/0
+X f32_mulAdd minMag in=3f000001,fffaffff,7fffffff testfloat=fffaffff/0 host=7fffffff/0
+X f32_mulAdd minMag in=39700ffe,7ffff7de,ffc00001 testfloat=7ffff7de/0 host=ffc00001/0
+X f32_mulAdd minMag in=dfffbefe,ffffffff,fffc001e testfloat=ffffffff/0 host=fffc001e/0
+X f32_mulAdd minMag in=4e4205c3,7ffc07ff,7fd9ba82 testfloat=7ffc07ff/0 host=7fd9ba82/0
+fuzz_host vectors op=f32_mulAdd rmode=minMag fz=0 exact=0 vectors=95832 executed=95832 undefined(SIGILL)=0 testfloat_result_differs=77 testfloat_flags_differ=0 (informational)
+f32_mulAdd rmode=minMag fz=0 tier3 trace_lines=95832 executed=95832 MISMATCH=0 flag_only_diffs=0 exit=0
+f32_mulAdd rmode=minMag fz=0 tier4 trace_lines=95832 executed=95832 MISMATCH=0 flag_only_diffs=0 exit=0
+== f32_mulAdd rmode=min fz=0 stride=64
+X f32_mulAdd min in=0,7fff8001,fff7e000 testfloat=7fff8001/0 host=fff7e000/0
+X f32_mulAdd min in=800000,7fe00001,7fffffff testfloat=7fe00001/0 host=7fffffff/0
+X f32_mulAdd min in=33800000,7ffffddf,7fffffff testfloat=7ffffddf/0 host=7fffffff/0
+X f32_mulAdd min in=33ffffff,7fefffef,7fffffff testfloat=7fefffef/0 host=7fffffff/0
+X f32_mulAdd min in=7fee0000,fe800001,7fd1e4ac testfloat=7fee0000/0 host=7fd1e4ac/0
+X f32_mulAdd min in=3e8000fd,ffffffff,7fcc0d21 testfloat=ffffffff/0 host=7fcc0d21/0
+X f32_mulAdd min in=3f000001,fffaffff,7fffffff testfloat=fffaffff/0 host=7fffffff/0
+X f32_mulAdd min in=39700ffe,7ffff7de,ffc00001 testfloat=7ffff7de/0 host=ffc00001/0
+X f32_mulAdd min in=dfffbefe,ffffffff,fffc001e testfloat=ffffffff/0 host=fffc001e/0
+X f32_mulAdd min in=4e4205c3,7ffc07ff,7fd9ba82 testfloat=7ffc07ff/0 host=7fd9ba82/0
+fuzz_host vectors op=f32_mulAdd rmode=min fz=0 exact=0 vectors=95832 executed=95832 undefined(SIGILL)=0 testfloat_result_differs=77 testfloat_flags_differ=0 (informational)
+f32_mulAdd rmode=min fz=0 tier3 trace_lines=95832 executed=95832 MISMATCH=0 flag_only_diffs=0 exit=0
+f32_mulAdd rmode=min fz=0 tier4 trace_lines=95832 executed=95832 MISMATCH=0 flag_only_diffs=0 exit=0
+== f32_mulAdd rmode=max fz=0 stride=64
+X f32_mulAdd max in=0,7fff8001,fff7e000 testfloat=7fff8001/0 host=fff7e000/0
+X f32_mulAdd max in=800000,7fe00001,7fffffff testfloat=7fe00001/0 host=7fffffff/0
+X f32_mulAdd max in=33800000,7ffffddf,7fffffff testfloat=7ffffddf/0 host=7fffffff/0
+X f32_mulAdd max in=33ffffff,7fefffef,7fffffff testfloat=7fefffef/0 host=7fffffff/0
+X f32_mulAdd max in=7fee0000,fe800001,7fd1e4ac testfloat=7fee0000/0 host=7fd1e4ac/0
+X f32_mulAdd max in=3e8000fd,ffffffff,7fcc0d21 testfloat=ffffffff/0 host=7fcc0d21/0
+X f32_mulAdd max in=3f000001,fffaffff,7fffffff testfloat=fffaffff/0 host=7fffffff/0
+X f32_mulAdd max in=39700ffe,7ffff7de,ffc00001 testfloat=7ffff7de/0 host=ffc00001/0
+X f32_mulAdd max in=dfffbefe,ffffffff,fffc001e testfloat=ffffffff/0 host=fffc001e/0
+X f32_mulAdd max in=4e4205c3,7ffc07ff,7fd9ba82 testfloat=7ffc07ff/0 host=7fd9ba82/0
+fuzz_host vectors op=f32_mulAdd rmode=max fz=0 exact=0 vectors=95832 executed=95832 undefined(SIGILL)=0 testfloat_result_differs=77 testfloat_flags_differ=0 (informational)
+f32_mulAdd rmode=max fz=0 tier3 trace_lines=95832 executed=95832 MISMATCH=0 flag_only_diffs=0 exit=0
+f32_mulAdd rmode=max fz=0 tier4 trace_lines=95832 executed=95832 MISMATCH=0 flag_only_diffs=0 exit=0
+== f64_add rmode=near_even fz=0 stride=1
+fuzz_host vectors op=f64_add rmode=near_even fz=0 exact=0 vectors=46464 executed=46464 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f64_add rmode=near_even fz=0 tier3 trace_lines=46464 executed=46464 MISMATCH=0 flag_only_diffs=0 exit=0
+f64_add rmode=near_even fz=0 tier4 trace_lines=46464 executed=46464 MISMATCH=0 flag_only_diffs=0 exit=0
+== f64_add rmode=minMag fz=0 stride=1
+fuzz_host vectors op=f64_add rmode=minMag fz=0 exact=0 vectors=46464 executed=46464 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f64_add rmode=minMag fz=0 tier3 trace_lines=46464 executed=46464 MISMATCH=0 flag_only_diffs=0 exit=0
+f64_add rmode=minMag fz=0 tier4 trace_lines=46464 executed=46464 MISMATCH=0 flag_only_diffs=0 exit=0
+== f64_add rmode=min fz=0 stride=1
+fuzz_host vectors op=f64_add rmode=min fz=0 exact=0 vectors=46464 executed=46464 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f64_add rmode=min fz=0 tier3 trace_lines=46464 executed=46464 MISMATCH=0 flag_only_diffs=0 exit=0
+f64_add rmode=min fz=0 tier4 trace_lines=46464 executed=46464 MISMATCH=0 flag_only_diffs=0 exit=0
+== f64_add rmode=max fz=0 stride=1
+fuzz_host vectors op=f64_add rmode=max fz=0 exact=0 vectors=46464 executed=46464 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f64_add rmode=max fz=0 tier3 trace_lines=46464 executed=46464 MISMATCH=0 flag_only_diffs=0 exit=0
+f64_add rmode=max fz=0 tier4 trace_lines=46464 executed=46464 MISMATCH=0 flag_only_diffs=0 exit=0
+== f64_sub rmode=near_even fz=0 stride=1
+fuzz_host vectors op=f64_sub rmode=near_even fz=0 exact=0 vectors=46464 executed=46464 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f64_sub rmode=near_even fz=0 tier3 trace_lines=46464 executed=46464 MISMATCH=0 flag_only_diffs=0 exit=0
+f64_sub rmode=near_even fz=0 tier4 trace_lines=46464 executed=46464 MISMATCH=0 flag_only_diffs=0 exit=0
+== f64_sub rmode=minMag fz=0 stride=1
+fuzz_host vectors op=f64_sub rmode=minMag fz=0 exact=0 vectors=46464 executed=46464 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f64_sub rmode=minMag fz=0 tier3 trace_lines=46464 executed=46464 MISMATCH=0 flag_only_diffs=0 exit=0
+f64_sub rmode=minMag fz=0 tier4 trace_lines=46464 executed=46464 MISMATCH=0 flag_only_diffs=0 exit=0
+== f64_sub rmode=min fz=0 stride=1
+fuzz_host vectors op=f64_sub rmode=min fz=0 exact=0 vectors=46464 executed=46464 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f64_sub rmode=min fz=0 tier3 trace_lines=46464 executed=46464 MISMATCH=0 flag_only_diffs=0 exit=0
+f64_sub rmode=min fz=0 tier4 trace_lines=46464 executed=46464 MISMATCH=0 flag_only_diffs=0 exit=0
+== f64_sub rmode=max fz=0 stride=1
+fuzz_host vectors op=f64_sub rmode=max fz=0 exact=0 vectors=46464 executed=46464 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f64_sub rmode=max fz=0 tier3 trace_lines=46464 executed=46464 MISMATCH=0 flag_only_diffs=0 exit=0
+f64_sub rmode=max fz=0 tier4 trace_lines=46464 executed=46464 MISMATCH=0 flag_only_diffs=0 exit=0
+== f64_mul rmode=near_even fz=0 stride=1
+fuzz_host vectors op=f64_mul rmode=near_even fz=0 exact=0 vectors=46464 executed=46464 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f64_mul rmode=near_even fz=0 tier3 trace_lines=46464 executed=46464 MISMATCH=0 flag_only_diffs=0 exit=0
+f64_mul rmode=near_even fz=0 tier4 trace_lines=46464 executed=46464 MISMATCH=0 flag_only_diffs=0 exit=0
+== f64_mul rmode=minMag fz=0 stride=1
+fuzz_host vectors op=f64_mul rmode=minMag fz=0 exact=0 vectors=46464 executed=46464 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f64_mul rmode=minMag fz=0 tier3 trace_lines=46464 executed=46464 MISMATCH=0 flag_only_diffs=0 exit=0
+f64_mul rmode=minMag fz=0 tier4 trace_lines=46464 executed=46464 MISMATCH=0 flag_only_diffs=0 exit=0
+== f64_mul rmode=min fz=0 stride=1
+fuzz_host vectors op=f64_mul rmode=min fz=0 exact=0 vectors=46464 executed=46464 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f64_mul rmode=min fz=0 tier3 trace_lines=46464 executed=46464 MISMATCH=0 flag_only_diffs=0 exit=0
+f64_mul rmode=min fz=0 tier4 trace_lines=46464 executed=46464 MISMATCH=0 flag_only_diffs=0 exit=0
+== f64_mul rmode=max fz=0 stride=1
+fuzz_host vectors op=f64_mul rmode=max fz=0 exact=0 vectors=46464 executed=46464 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f64_mul rmode=max fz=0 tier3 trace_lines=46464 executed=46464 MISMATCH=0 flag_only_diffs=0 exit=0
+f64_mul rmode=max fz=0 tier4 trace_lines=46464 executed=46464 MISMATCH=0 flag_only_diffs=0 exit=0
+== f64_div rmode=near_even fz=0 stride=1
+fuzz_host vectors op=f64_div rmode=near_even fz=0 exact=0 vectors=46464 executed=46464 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f64_div rmode=near_even fz=0 tier3 trace_lines=46464 executed=46464 MISMATCH=0 flag_only_diffs=0 exit=0
+f64_div rmode=near_even fz=0 tier4 trace_lines=46464 executed=46464 MISMATCH=0 flag_only_diffs=0 exit=0
+== f64_div rmode=minMag fz=0 stride=1
+fuzz_host vectors op=f64_div rmode=minMag fz=0 exact=0 vectors=46464 executed=46464 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f64_div rmode=minMag fz=0 tier3 trace_lines=46464 executed=46464 MISMATCH=0 flag_only_diffs=0 exit=0
+f64_div rmode=minMag fz=0 tier4 trace_lines=46464 executed=46464 MISMATCH=0 flag_only_diffs=0 exit=0
+== f64_div rmode=min fz=0 stride=1
+fuzz_host vectors op=f64_div rmode=min fz=0 exact=0 vectors=46464 executed=46464 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f64_div rmode=min fz=0 tier3 trace_lines=46464 executed=46464 MISMATCH=0 flag_only_diffs=0 exit=0
+f64_div rmode=min fz=0 tier4 trace_lines=46464 executed=46464 MISMATCH=0 flag_only_diffs=0 exit=0
+== f64_div rmode=max fz=0 stride=1
+fuzz_host vectors op=f64_div rmode=max fz=0 exact=0 vectors=46464 executed=46464 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f64_div rmode=max fz=0 tier3 trace_lines=46464 executed=46464 MISMATCH=0 flag_only_diffs=0 exit=0
+f64_div rmode=max fz=0 tier4 trace_lines=46464 executed=46464 MISMATCH=0 flag_only_diffs=0 exit=0
+== f64_sqrt rmode=near_even fz=0 stride=1
+fuzz_host vectors op=f64_sqrt rmode=near_even fz=0 exact=0 vectors=768 executed=768 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f64_sqrt rmode=near_even fz=0 tier3 trace_lines=768 executed=768 MISMATCH=0 flag_only_diffs=0 exit=0
+f64_sqrt rmode=near_even fz=0 tier4 trace_lines=768 executed=768 MISMATCH=0 flag_only_diffs=0 exit=0
+== f64_sqrt rmode=minMag fz=0 stride=1
+fuzz_host vectors op=f64_sqrt rmode=minMag fz=0 exact=0 vectors=768 executed=768 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f64_sqrt rmode=minMag fz=0 tier3 trace_lines=768 executed=768 MISMATCH=0 flag_only_diffs=0 exit=0
+f64_sqrt rmode=minMag fz=0 tier4 trace_lines=768 executed=768 MISMATCH=0 flag_only_diffs=0 exit=0
+== f64_sqrt rmode=min fz=0 stride=1
+fuzz_host vectors op=f64_sqrt rmode=min fz=0 exact=0 vectors=768 executed=768 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f64_sqrt rmode=min fz=0 tier3 trace_lines=768 executed=768 MISMATCH=0 flag_only_diffs=0 exit=0
+f64_sqrt rmode=min fz=0 tier4 trace_lines=768 executed=768 MISMATCH=0 flag_only_diffs=0 exit=0
+== f64_sqrt rmode=max fz=0 stride=1
+fuzz_host vectors op=f64_sqrt rmode=max fz=0 exact=0 vectors=768 executed=768 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f64_sqrt rmode=max fz=0 tier3 trace_lines=768 executed=768 MISMATCH=0 flag_only_diffs=0 exit=0
+f64_sqrt rmode=max fz=0 tier4 trace_lines=768 executed=768 MISMATCH=0 flag_only_diffs=0 exit=0
+== f64_mulAdd rmode=near_even fz=0 stride=64
+X f64_mulAdd near_even in=1fffffffffffff,ffffffdffdffffff,7fffffffffffffff testfloat=ffffffdffdffffff/0 host=7fffffffffffffff/0
+X f64_mulAdd near_even in=3ca0000000000001,7ffbffe000000000,7fffffffffffffff testfloat=7ffbffe000000000/0 host=7fffffffffffffff/0
+X f64_mulAdd near_even in=3cafffffffffffff,7fffe03ffffffffe,7fffffffffffffff testfloat=7fffe03ffffffffe/0 host=7fffffffffffffff/0
+X f64_mulAdd near_even in=3ff0000000000001,fffffffffffbfbff,7fffffffffffffff testfloat=fffffffffffbfbff/0 host=7fffffffffffffff/0
+X f64_mulAdd near_even in=400ffffffffffffe,7fff9fffffffffff,7fffffffffffffff testfloat=7fff9fffffffffff/0 host=7fffffffffffffff/0
+X f64_mulAdd near_even in=7fe0000000000000,7ffff7fffffeffff,7fffffffffffffff testfloat=7ffff7fffffeffff/0 host=7fffffffffffffff/0
+X f64_mulAdd near_even in=7fefffffffffffff,fffffffffff801fe,7fffffffffffffff testfloat=fffffffffff801fe/0 host=7fffffffffffffff/0
+X f64_mulAdd near_even in=7feffffffffffffe,fff9020883b89fd3,7fffffffffffffff testfloat=fff9020883b89fd3/0 host=7fffffffffffffff/0
+X f64_mulAdd near_even in=7fffffffffffffff,3ff0000000000001,7ffffffff7fffff8 testfloat=7fffffffffffffff/0 host=7ffffffff7fffff8/0
+X f64_mulAdd near_even in=7fffffffffffffff,3b601ffffffffbfe,7fff1a568f30e057 testfloat=7fffffffffffffff/0 host=7fff1a568f30e057/0
+fuzz_host vectors op=f64_mulAdd rmode=near_even fz=0 exact=0 vectors=95832 executed=95832 undefined(SIGILL)=0 testfloat_result_differs=56 testfloat_flags_differ=0 (informational)
+f64_mulAdd rmode=near_even fz=0 tier3 trace_lines=95832 executed=95832 MISMATCH=0 flag_only_diffs=0 exit=0
+f64_mulAdd rmode=near_even fz=0 tier4 trace_lines=95832 executed=95832 MISMATCH=0 flag_only_diffs=0 exit=0
+== f64_mulAdd rmode=minMag fz=0 stride=64
+X f64_mulAdd minMag in=1fffffffffffff,ffffffdffdffffff,7fffffffffffffff testfloat=ffffffdffdffffff/0 host=7fffffffffffffff/0
+X f64_mulAdd minMag in=3ca0000000000001,7ffbffe000000000,7fffffffffffffff testfloat=7ffbffe000000000/0 host=7fffffffffffffff/0
+X f64_mulAdd minMag in=3cafffffffffffff,7fffe03ffffffffe,7fffffffffffffff testfloat=7fffe03ffffffffe/0 host=7fffffffffffffff/0
+X f64_mulAdd minMag in=3ff0000000000001,fffffffffffbfbff,7fffffffffffffff testfloat=fffffffffffbfbff/0 host=7fffffffffffffff/0
+X f64_mulAdd minMag in=400ffffffffffffe,7fff9fffffffffff,7fffffffffffffff testfloat=7fff9fffffffffff/0 host=7fffffffffffffff/0
+X f64_mulAdd minMag in=7fe0000000000000,7ffff7fffffeffff,7fffffffffffffff testfloat=7ffff7fffffeffff/0 host=7fffffffffffffff/0
+X f64_mulAdd minMag in=7fefffffffffffff,fffffffffff801fe,7fffffffffffffff testfloat=fffffffffff801fe/0 host=7fffffffffffffff/0
+X f64_mulAdd minMag in=7feffffffffffffe,fff9020883b89fd3,7fffffffffffffff testfloat=fff9020883b89fd3/0 host=7fffffffffffffff/0
+X f64_mulAdd minMag in=7fffffffffffffff,3ff0000000000001,7ffffffff7fffff8 testfloat=7fffffffffffffff/0 host=7ffffffff7fffff8/0
+X f64_mulAdd minMag in=7fffffffffffffff,3b601ffffffffbfe,7fff1a568f30e057 testfloat=7fffffffffffffff/0 host=7fff1a568f30e057/0
+fuzz_host vectors op=f64_mulAdd rmode=minMag fz=0 exact=0 vectors=95832 executed=95832 undefined(SIGILL)=0 testfloat_result_differs=56 testfloat_flags_differ=0 (informational)
+f64_mulAdd rmode=minMag fz=0 tier3 trace_lines=95832 executed=95832 MISMATCH=0 flag_only_diffs=0 exit=0
+f64_mulAdd rmode=minMag fz=0 tier4 trace_lines=95832 executed=95832 MISMATCH=0 flag_only_diffs=0 exit=0
+== f64_mulAdd rmode=min fz=0 stride=64
+X f64_mulAdd min in=1fffffffffffff,ffffffdffdffffff,7fffffffffffffff testfloat=ffffffdffdffffff/0 host=7fffffffffffffff/0
+X f64_mulAdd min in=3ca0000000000001,7ffbffe000000000,7fffffffffffffff testfloat=7ffbffe000000000/0 host=7fffffffffffffff/0
+X f64_mulAdd min in=3cafffffffffffff,7fffe03ffffffffe,7fffffffffffffff testfloat=7fffe03ffffffffe/0 host=7fffffffffffffff/0
+X f64_mulAdd min in=3ff0000000000001,fffffffffffbfbff,7fffffffffffffff testfloat=fffffffffffbfbff/0 host=7fffffffffffffff/0
+X f64_mulAdd min in=400ffffffffffffe,7fff9fffffffffff,7fffffffffffffff testfloat=7fff9fffffffffff/0 host=7fffffffffffffff/0
+X f64_mulAdd min in=7fe0000000000000,7ffff7fffffeffff,7fffffffffffffff testfloat=7ffff7fffffeffff/0 host=7fffffffffffffff/0
+X f64_mulAdd min in=7fefffffffffffff,fffffffffff801fe,7fffffffffffffff testfloat=fffffffffff801fe/0 host=7fffffffffffffff/0
+X f64_mulAdd min in=7feffffffffffffe,fff9020883b89fd3,7fffffffffffffff testfloat=fff9020883b89fd3/0 host=7fffffffffffffff/0
+X f64_mulAdd min in=7fffffffffffffff,3ff0000000000001,7ffffffff7fffff8 testfloat=7fffffffffffffff/0 host=7ffffffff7fffff8/0
+X f64_mulAdd min in=7fffffffffffffff,3b601ffffffffbfe,7fff1a568f30e057 testfloat=7fffffffffffffff/0 host=7fff1a568f30e057/0
+fuzz_host vectors op=f64_mulAdd rmode=min fz=0 exact=0 vectors=95832 executed=95832 undefined(SIGILL)=0 testfloat_result_differs=56 testfloat_flags_differ=0 (informational)
+f64_mulAdd rmode=min fz=0 tier3 trace_lines=95832 executed=95832 MISMATCH=0 flag_only_diffs=0 exit=0
+f64_mulAdd rmode=min fz=0 tier4 trace_lines=95832 executed=95832 MISMATCH=0 flag_only_diffs=0 exit=0
+== f64_mulAdd rmode=max fz=0 stride=64
+X f64_mulAdd max in=1fffffffffffff,ffffffdffdffffff,7fffffffffffffff testfloat=ffffffdffdffffff/0 host=7fffffffffffffff/0
+X f64_mulAdd max in=3ca0000000000001,7ffbffe000000000,7fffffffffffffff testfloat=7ffbffe000000000/0 host=7fffffffffffffff/0
+X f64_mulAdd max in=3cafffffffffffff,7fffe03ffffffffe,7fffffffffffffff testfloat=7fffe03ffffffffe/0 host=7fffffffffffffff/0
+X f64_mulAdd max in=3ff0000000000001,fffffffffffbfbff,7fffffffffffffff testfloat=fffffffffffbfbff/0 host=7fffffffffffffff/0
+X f64_mulAdd max in=400ffffffffffffe,7fff9fffffffffff,7fffffffffffffff testfloat=7fff9fffffffffff/0 host=7fffffffffffffff/0
+X f64_mulAdd max in=7fe0000000000000,7ffff7fffffeffff,7fffffffffffffff testfloat=7ffff7fffffeffff/0 host=7fffffffffffffff/0
+X f64_mulAdd max in=7fefffffffffffff,fffffffffff801fe,7fffffffffffffff testfloat=fffffffffff801fe/0 host=7fffffffffffffff/0
+X f64_mulAdd max in=7feffffffffffffe,fff9020883b89fd3,7fffffffffffffff testfloat=fff9020883b89fd3/0 host=7fffffffffffffff/0
+X f64_mulAdd max in=7fffffffffffffff,3ff0000000000001,7ffffffff7fffff8 testfloat=7fffffffffffffff/0 host=7ffffffff7fffff8/0
+X f64_mulAdd max in=7fffffffffffffff,3b601ffffffffbfe,7fff1a568f30e057 testfloat=7fffffffffffffff/0 host=7fff1a568f30e057/0
+fuzz_host vectors op=f64_mulAdd rmode=max fz=0 exact=0 vectors=95832 executed=95832 undefined(SIGILL)=0 testfloat_result_differs=56 testfloat_flags_differ=0 (informational)
+f64_mulAdd rmode=max fz=0 tier3 trace_lines=95832 executed=95832 MISMATCH=0 flag_only_diffs=0 exit=0
+f64_mulAdd rmode=max fz=0 tier4 trace_lines=95832 executed=95832 MISMATCH=0 flag_only_diffs=0 exit=0
+== f32_to_f64 rmode=near_even fz=0 stride=1
+fuzz_host vectors op=f32_to_f64 rmode=near_even fz=0 exact=0 vectors=600 executed=600 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f32_to_f64 rmode=near_even fz=0 tier3 trace_lines=600 executed=600 MISMATCH=0 flag_only_diffs=0 exit=0
+f32_to_f64 rmode=near_even fz=0 tier4 trace_lines=600 executed=600 MISMATCH=0 flag_only_diffs=0 exit=0
+== f64_to_f32 rmode=near_even fz=0 stride=1
+fuzz_host vectors op=f64_to_f32 rmode=near_even fz=0 exact=0 vectors=768 executed=768 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f64_to_f32 rmode=near_even fz=0 tier3 trace_lines=768 executed=768 MISMATCH=0 flag_only_diffs=0 exit=0
+f64_to_f32 rmode=near_even fz=0 tier4 trace_lines=768 executed=768 MISMATCH=0 flag_only_diffs=0 exit=0
+== f64_to_f32 rmode=minMag fz=0 stride=1
+fuzz_host vectors op=f64_to_f32 rmode=minMag fz=0 exact=0 vectors=768 executed=768 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f64_to_f32 rmode=minMag fz=0 tier3 trace_lines=768 executed=768 MISMATCH=0 flag_only_diffs=0 exit=0
+f64_to_f32 rmode=minMag fz=0 tier4 trace_lines=768 executed=768 MISMATCH=0 flag_only_diffs=0 exit=0
+== f64_to_f32 rmode=min fz=0 stride=1
+fuzz_host vectors op=f64_to_f32 rmode=min fz=0 exact=0 vectors=768 executed=768 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f64_to_f32 rmode=min fz=0 tier3 trace_lines=768 executed=768 MISMATCH=0 flag_only_diffs=0 exit=0
+f64_to_f32 rmode=min fz=0 tier4 trace_lines=768 executed=768 MISMATCH=0 flag_only_diffs=0 exit=0
+== f64_to_f32 rmode=max fz=0 stride=1
+fuzz_host vectors op=f64_to_f32 rmode=max fz=0 exact=0 vectors=768 executed=768 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f64_to_f32 rmode=max fz=0 tier3 trace_lines=768 executed=768 MISMATCH=0 flag_only_diffs=0 exit=0
+f64_to_f32 rmode=max fz=0 tier4 trace_lines=768 executed=768 MISMATCH=0 flag_only_diffs=0 exit=0
+== f32_roundToInt rmode=near_even fz=0 stride=1
+fuzz_host vectors op=f32_roundToInt rmode=near_even fz=0 exact=0 vectors=600 executed=600 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f32_roundToInt rmode=near_even fz=0 tier3 trace_lines=600 executed=600 MISMATCH=0 flag_only_diffs=0 exit=0
+f32_roundToInt rmode=near_even fz=0 tier4 trace_lines=600 executed=600 MISMATCH=0 flag_only_diffs=0 exit=0
+== f32_roundToInt rmode=minMag fz=0 stride=1
+fuzz_host vectors op=f32_roundToInt rmode=minMag fz=0 exact=0 vectors=600 executed=600 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f32_roundToInt rmode=minMag fz=0 tier3 trace_lines=600 executed=600 MISMATCH=0 flag_only_diffs=0 exit=0
+f32_roundToInt rmode=minMag fz=0 tier4 trace_lines=600 executed=600 MISMATCH=0 flag_only_diffs=0 exit=0
+== f32_roundToInt rmode=min fz=0 stride=1
+fuzz_host vectors op=f32_roundToInt rmode=min fz=0 exact=0 vectors=600 executed=600 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f32_roundToInt rmode=min fz=0 tier3 trace_lines=600 executed=600 MISMATCH=0 flag_only_diffs=0 exit=0
+f32_roundToInt rmode=min fz=0 tier4 trace_lines=600 executed=600 MISMATCH=0 flag_only_diffs=0 exit=0
+== f32_roundToInt rmode=max fz=0 stride=1
+fuzz_host vectors op=f32_roundToInt rmode=max fz=0 exact=0 vectors=600 executed=600 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f32_roundToInt rmode=max fz=0 tier3 trace_lines=600 executed=600 MISMATCH=0 flag_only_diffs=0 exit=0
+f32_roundToInt rmode=max fz=0 tier4 trace_lines=600 executed=600 MISMATCH=0 flag_only_diffs=0 exit=0
+== f32_roundToInt rmode=near_maxMag fz=0 stride=1
+fuzz_host vectors op=f32_roundToInt rmode=near_maxMag fz=0 exact=0 vectors=600 executed=600 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f32_roundToInt rmode=near_maxMag fz=0 tier3 trace_lines=600 executed=600 MISMATCH=0 flag_only_diffs=0 exit=0
+f32_roundToInt rmode=near_maxMag fz=0 tier4 trace_lines=600 executed=600 MISMATCH=0 flag_only_diffs=0 exit=0
+== f64_roundToInt rmode=near_even fz=0 stride=1
+fuzz_host vectors op=f64_roundToInt rmode=near_even fz=0 exact=0 vectors=768 executed=768 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f64_roundToInt rmode=near_even fz=0 tier3 trace_lines=768 executed=768 MISMATCH=0 flag_only_diffs=0 exit=0
+f64_roundToInt rmode=near_even fz=0 tier4 trace_lines=768 executed=768 MISMATCH=0 flag_only_diffs=0 exit=0
+== f64_roundToInt rmode=minMag fz=0 stride=1
+fuzz_host vectors op=f64_roundToInt rmode=minMag fz=0 exact=0 vectors=768 executed=768 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f64_roundToInt rmode=minMag fz=0 tier3 trace_lines=768 executed=768 MISMATCH=0 flag_only_diffs=0 exit=0
+f64_roundToInt rmode=minMag fz=0 tier4 trace_lines=768 executed=768 MISMATCH=0 flag_only_diffs=0 exit=0
+== f64_roundToInt rmode=min fz=0 stride=1
+fuzz_host vectors op=f64_roundToInt rmode=min fz=0 exact=0 vectors=768 executed=768 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f64_roundToInt rmode=min fz=0 tier3 trace_lines=768 executed=768 MISMATCH=0 flag_only_diffs=0 exit=0
+f64_roundToInt rmode=min fz=0 tier4 trace_lines=768 executed=768 MISMATCH=0 flag_only_diffs=0 exit=0
+== f64_roundToInt rmode=max fz=0 stride=1
+fuzz_host vectors op=f64_roundToInt rmode=max fz=0 exact=0 vectors=768 executed=768 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f64_roundToInt rmode=max fz=0 tier3 trace_lines=768 executed=768 MISMATCH=0 flag_only_diffs=0 exit=0
+f64_roundToInt rmode=max fz=0 tier4 trace_lines=768 executed=768 MISMATCH=0 flag_only_diffs=0 exit=0
+== f64_roundToInt rmode=near_maxMag fz=0 stride=1
+fuzz_host vectors op=f64_roundToInt rmode=near_maxMag fz=0 exact=0 vectors=768 executed=768 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f64_roundToInt rmode=near_maxMag fz=0 tier3 trace_lines=768 executed=768 MISMATCH=0 flag_only_diffs=0 exit=0
+f64_roundToInt rmode=near_maxMag fz=0 tier4 trace_lines=768 executed=768 MISMATCH=0 flag_only_diffs=0 exit=0
+== f32_roundToInt_exact rmode=near_even fz=0 stride=1
+fuzz_host vectors op=f32_roundToInt rmode=near_even fz=0 exact=1 vectors=600 executed=600 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f32_roundToInt_exact rmode=near_even fz=0 tier3 trace_lines=600 executed=600 MISMATCH=0 flag_only_diffs=0 exit=0
+f32_roundToInt_exact rmode=near_even fz=0 tier4 trace_lines=600 executed=600 MISMATCH=0 flag_only_diffs=0 exit=0
+== f32_roundToInt_exact rmode=minMag fz=0 stride=1
+fuzz_host vectors op=f32_roundToInt rmode=minMag fz=0 exact=1 vectors=600 executed=600 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f32_roundToInt_exact rmode=minMag fz=0 tier3 trace_lines=600 executed=600 MISMATCH=0 flag_only_diffs=0 exit=0
+f32_roundToInt_exact rmode=minMag fz=0 tier4 trace_lines=600 executed=600 MISMATCH=0 flag_only_diffs=0 exit=0
+== f32_roundToInt_exact rmode=min fz=0 stride=1
+fuzz_host vectors op=f32_roundToInt rmode=min fz=0 exact=1 vectors=600 executed=600 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f32_roundToInt_exact rmode=min fz=0 tier3 trace_lines=600 executed=600 MISMATCH=0 flag_only_diffs=0 exit=0
+f32_roundToInt_exact rmode=min fz=0 tier4 trace_lines=600 executed=600 MISMATCH=0 flag_only_diffs=0 exit=0
+== f32_roundToInt_exact rmode=max fz=0 stride=1
+fuzz_host vectors op=f32_roundToInt rmode=max fz=0 exact=1 vectors=600 executed=600 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f32_roundToInt_exact rmode=max fz=0 tier3 trace_lines=600 executed=600 MISMATCH=0 flag_only_diffs=0 exit=0
+f32_roundToInt_exact rmode=max fz=0 tier4 trace_lines=600 executed=600 MISMATCH=0 flag_only_diffs=0 exit=0
+== f64_roundToInt_exact rmode=near_even fz=0 stride=1
+fuzz_host vectors op=f64_roundToInt rmode=near_even fz=0 exact=1 vectors=768 executed=768 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f64_roundToInt_exact rmode=near_even fz=0 tier3 trace_lines=768 executed=768 MISMATCH=0 flag_only_diffs=0 exit=0
+f64_roundToInt_exact rmode=near_even fz=0 tier4 trace_lines=768 executed=768 MISMATCH=0 flag_only_diffs=0 exit=0
+== f64_roundToInt_exact rmode=minMag fz=0 stride=1
+fuzz_host vectors op=f64_roundToInt rmode=minMag fz=0 exact=1 vectors=768 executed=768 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f64_roundToInt_exact rmode=minMag fz=0 tier3 trace_lines=768 executed=768 MISMATCH=0 flag_only_diffs=0 exit=0
+f64_roundToInt_exact rmode=minMag fz=0 tier4 trace_lines=768 executed=768 MISMATCH=0 flag_only_diffs=0 exit=0
+== f64_roundToInt_exact rmode=min fz=0 stride=1
+fuzz_host vectors op=f64_roundToInt rmode=min fz=0 exact=1 vectors=768 executed=768 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f64_roundToInt_exact rmode=min fz=0 tier3 trace_lines=768 executed=768 MISMATCH=0 flag_only_diffs=0 exit=0
+f64_roundToInt_exact rmode=min fz=0 tier4 trace_lines=768 executed=768 MISMATCH=0 flag_only_diffs=0 exit=0
+== f64_roundToInt_exact rmode=max fz=0 stride=1
+fuzz_host vectors op=f64_roundToInt rmode=max fz=0 exact=1 vectors=768 executed=768 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f64_roundToInt_exact rmode=max fz=0 tier3 trace_lines=768 executed=768 MISMATCH=0 flag_only_diffs=0 exit=0
+f64_roundToInt_exact rmode=max fz=0 tier4 trace_lines=768 executed=768 MISMATCH=0 flag_only_diffs=0 exit=0
+== f32_to_i32 rmode=near_even fz=0 stride=1
+fuzz_host vectors op=f32_to_i32 rmode=near_even fz=0 exact=0 vectors=600 executed=600 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f32_to_i32 rmode=near_even fz=0 tier3 trace_lines=600 executed=600 MISMATCH=0 flag_only_diffs=0 exit=0
+f32_to_i32 rmode=near_even fz=0 tier4 trace_lines=600 executed=600 MISMATCH=0 flag_only_diffs=0 exit=0
+== f32_to_i32 rmode=minMag fz=0 stride=1
+fuzz_host vectors op=f32_to_i32 rmode=minMag fz=0 exact=0 vectors=600 executed=600 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f32_to_i32 rmode=minMag fz=0 tier3 trace_lines=600 executed=600 MISMATCH=0 flag_only_diffs=0 exit=0
+f32_to_i32 rmode=minMag fz=0 tier4 trace_lines=600 executed=600 MISMATCH=0 flag_only_diffs=0 exit=0
+== f32_to_i32 rmode=min fz=0 stride=1
+fuzz_host vectors op=f32_to_i32 rmode=min fz=0 exact=0 vectors=600 executed=600 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f32_to_i32 rmode=min fz=0 tier3 trace_lines=600 executed=600 MISMATCH=0 flag_only_diffs=0 exit=0
+f32_to_i32 rmode=min fz=0 tier4 trace_lines=600 executed=600 MISMATCH=0 flag_only_diffs=0 exit=0
+== f32_to_i32 rmode=max fz=0 stride=1
+fuzz_host vectors op=f32_to_i32 rmode=max fz=0 exact=0 vectors=600 executed=600 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f32_to_i32 rmode=max fz=0 tier3 trace_lines=600 executed=600 MISMATCH=0 flag_only_diffs=0 exit=0
+f32_to_i32 rmode=max fz=0 tier4 trace_lines=600 executed=600 MISMATCH=0 flag_only_diffs=0 exit=0
+== f32_to_i32 rmode=near_maxMag fz=0 stride=1
+fuzz_host vectors op=f32_to_i32 rmode=near_maxMag fz=0 exact=0 vectors=600 executed=600 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f32_to_i32 rmode=near_maxMag fz=0 tier3 trace_lines=600 executed=600 MISMATCH=0 flag_only_diffs=0 exit=0
+f32_to_i32 rmode=near_maxMag fz=0 tier4 trace_lines=600 executed=600 MISMATCH=0 flag_only_diffs=0 exit=0
+== f32_to_i64 rmode=near_even fz=0 stride=1
+fuzz_host vectors op=f32_to_i64 rmode=near_even fz=0 exact=0 vectors=600 executed=600 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f32_to_i64 rmode=near_even fz=0 tier3 trace_lines=600 executed=600 MISMATCH=0 flag_only_diffs=0 exit=0
+f32_to_i64 rmode=near_even fz=0 tier4 trace_lines=600 executed=600 MISMATCH=0 flag_only_diffs=0 exit=0
+== f32_to_i64 rmode=minMag fz=0 stride=1
+fuzz_host vectors op=f32_to_i64 rmode=minMag fz=0 exact=0 vectors=600 executed=600 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f32_to_i64 rmode=minMag fz=0 tier3 trace_lines=600 executed=600 MISMATCH=0 flag_only_diffs=0 exit=0
+f32_to_i64 rmode=minMag fz=0 tier4 trace_lines=600 executed=600 MISMATCH=0 flag_only_diffs=0 exit=0
+== f32_to_i64 rmode=min fz=0 stride=1
+fuzz_host vectors op=f32_to_i64 rmode=min fz=0 exact=0 vectors=600 executed=600 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f32_to_i64 rmode=min fz=0 tier3 trace_lines=600 executed=600 MISMATCH=0 flag_only_diffs=0 exit=0
+f32_to_i64 rmode=min fz=0 tier4 trace_lines=600 executed=600 MISMATCH=0 flag_only_diffs=0 exit=0
+== f32_to_i64 rmode=max fz=0 stride=1
+fuzz_host vectors op=f32_to_i64 rmode=max fz=0 exact=0 vectors=600 executed=600 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f32_to_i64 rmode=max fz=0 tier3 trace_lines=600 executed=600 MISMATCH=0 flag_only_diffs=0 exit=0
+f32_to_i64 rmode=max fz=0 tier4 trace_lines=600 executed=600 MISMATCH=0 flag_only_diffs=0 exit=0
+== f32_to_i64 rmode=near_maxMag fz=0 stride=1
+fuzz_host vectors op=f32_to_i64 rmode=near_maxMag fz=0 exact=0 vectors=600 executed=600 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f32_to_i64 rmode=near_maxMag fz=0 tier3 trace_lines=600 executed=600 MISMATCH=0 flag_only_diffs=0 exit=0
+f32_to_i64 rmode=near_maxMag fz=0 tier4 trace_lines=600 executed=600 MISMATCH=0 flag_only_diffs=0 exit=0
+== f32_to_ui32 rmode=near_even fz=0 stride=1
+fuzz_host vectors op=f32_to_ui32 rmode=near_even fz=0 exact=0 vectors=600 executed=600 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f32_to_ui32 rmode=near_even fz=0 tier3 trace_lines=600 executed=600 MISMATCH=0 flag_only_diffs=0 exit=0
+f32_to_ui32 rmode=near_even fz=0 tier4 trace_lines=600 executed=600 MISMATCH=0 flag_only_diffs=0 exit=0
+== f32_to_ui32 rmode=minMag fz=0 stride=1
+fuzz_host vectors op=f32_to_ui32 rmode=minMag fz=0 exact=0 vectors=600 executed=600 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f32_to_ui32 rmode=minMag fz=0 tier3 trace_lines=600 executed=600 MISMATCH=0 flag_only_diffs=0 exit=0
+f32_to_ui32 rmode=minMag fz=0 tier4 trace_lines=600 executed=600 MISMATCH=0 flag_only_diffs=0 exit=0
+== f32_to_ui32 rmode=min fz=0 stride=1
+fuzz_host vectors op=f32_to_ui32 rmode=min fz=0 exact=0 vectors=600 executed=600 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f32_to_ui32 rmode=min fz=0 tier3 trace_lines=600 executed=600 MISMATCH=0 flag_only_diffs=0 exit=0
+f32_to_ui32 rmode=min fz=0 tier4 trace_lines=600 executed=600 MISMATCH=0 flag_only_diffs=0 exit=0
+== f32_to_ui32 rmode=max fz=0 stride=1
+fuzz_host vectors op=f32_to_ui32 rmode=max fz=0 exact=0 vectors=600 executed=600 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f32_to_ui32 rmode=max fz=0 tier3 trace_lines=600 executed=600 MISMATCH=0 flag_only_diffs=0 exit=0
+f32_to_ui32 rmode=max fz=0 tier4 trace_lines=600 executed=600 MISMATCH=0 flag_only_diffs=0 exit=0
+== f32_to_ui32 rmode=near_maxMag fz=0 stride=1
+fuzz_host vectors op=f32_to_ui32 rmode=near_maxMag fz=0 exact=0 vectors=600 executed=600 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f32_to_ui32 rmode=near_maxMag fz=0 tier3 trace_lines=600 executed=600 MISMATCH=0 flag_only_diffs=0 exit=0
+f32_to_ui32 rmode=near_maxMag fz=0 tier4 trace_lines=600 executed=600 MISMATCH=0 flag_only_diffs=0 exit=0
+== f32_to_ui64 rmode=near_even fz=0 stride=1
+fuzz_host vectors op=f32_to_ui64 rmode=near_even fz=0 exact=0 vectors=600 executed=600 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f32_to_ui64 rmode=near_even fz=0 tier3 trace_lines=600 executed=600 MISMATCH=0 flag_only_diffs=0 exit=0
+f32_to_ui64 rmode=near_even fz=0 tier4 trace_lines=600 executed=600 MISMATCH=0 flag_only_diffs=0 exit=0
+== f32_to_ui64 rmode=minMag fz=0 stride=1
+fuzz_host vectors op=f32_to_ui64 rmode=minMag fz=0 exact=0 vectors=600 executed=600 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f32_to_ui64 rmode=minMag fz=0 tier3 trace_lines=600 executed=600 MISMATCH=0 flag_only_diffs=0 exit=0
+f32_to_ui64 rmode=minMag fz=0 tier4 trace_lines=600 executed=600 MISMATCH=0 flag_only_diffs=0 exit=0
+== f32_to_ui64 rmode=min fz=0 stride=1
+fuzz_host vectors op=f32_to_ui64 rmode=min fz=0 exact=0 vectors=600 executed=600 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f32_to_ui64 rmode=min fz=0 tier3 trace_lines=600 executed=600 MISMATCH=0 flag_only_diffs=0 exit=0
+f32_to_ui64 rmode=min fz=0 tier4 trace_lines=600 executed=600 MISMATCH=0 flag_only_diffs=0 exit=0
+== f32_to_ui64 rmode=max fz=0 stride=1
+fuzz_host vectors op=f32_to_ui64 rmode=max fz=0 exact=0 vectors=600 executed=600 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f32_to_ui64 rmode=max fz=0 tier3 trace_lines=600 executed=600 MISMATCH=0 flag_only_diffs=0 exit=0
+f32_to_ui64 rmode=max fz=0 tier4 trace_lines=600 executed=600 MISMATCH=0 flag_only_diffs=0 exit=0
+== f32_to_ui64 rmode=near_maxMag fz=0 stride=1
+fuzz_host vectors op=f32_to_ui64 rmode=near_maxMag fz=0 exact=0 vectors=600 executed=600 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f32_to_ui64 rmode=near_maxMag fz=0 tier3 trace_lines=600 executed=600 MISMATCH=0 flag_only_diffs=0 exit=0
+f32_to_ui64 rmode=near_maxMag fz=0 tier4 trace_lines=600 executed=600 MISMATCH=0 flag_only_diffs=0 exit=0
+== f64_to_i32 rmode=near_even fz=0 stride=1
+fuzz_host vectors op=f64_to_i32 rmode=near_even fz=0 exact=0 vectors=768 executed=768 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f64_to_i32 rmode=near_even fz=0 tier3 trace_lines=768 executed=768 MISMATCH=0 flag_only_diffs=0 exit=0
+f64_to_i32 rmode=near_even fz=0 tier4 trace_lines=768 executed=768 MISMATCH=0 flag_only_diffs=0 exit=0
+== f64_to_i32 rmode=minMag fz=0 stride=1
+fuzz_host vectors op=f64_to_i32 rmode=minMag fz=0 exact=0 vectors=768 executed=768 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f64_to_i32 rmode=minMag fz=0 tier3 trace_lines=768 executed=768 MISMATCH=0 flag_only_diffs=0 exit=0
+f64_to_i32 rmode=minMag fz=0 tier4 trace_lines=768 executed=768 MISMATCH=0 flag_only_diffs=0 exit=0
+== f64_to_i32 rmode=min fz=0 stride=1
+fuzz_host vectors op=f64_to_i32 rmode=min fz=0 exact=0 vectors=768 executed=768 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f64_to_i32 rmode=min fz=0 tier3 trace_lines=768 executed=768 MISMATCH=0 flag_only_diffs=0 exit=0
+f64_to_i32 rmode=min fz=0 tier4 trace_lines=768 executed=768 MISMATCH=0 flag_only_diffs=0 exit=0
+== f64_to_i32 rmode=max fz=0 stride=1
+fuzz_host vectors op=f64_to_i32 rmode=max fz=0 exact=0 vectors=768 executed=768 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f64_to_i32 rmode=max fz=0 tier3 trace_lines=768 executed=768 MISMATCH=0 flag_only_diffs=0 exit=0
+f64_to_i32 rmode=max fz=0 tier4 trace_lines=768 executed=768 MISMATCH=0 flag_only_diffs=0 exit=0
+== f64_to_i32 rmode=near_maxMag fz=0 stride=1
+fuzz_host vectors op=f64_to_i32 rmode=near_maxMag fz=0 exact=0 vectors=768 executed=768 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f64_to_i32 rmode=near_maxMag fz=0 tier3 trace_lines=768 executed=768 MISMATCH=0 flag_only_diffs=0 exit=0
+f64_to_i32 rmode=near_maxMag fz=0 tier4 trace_lines=768 executed=768 MISMATCH=0 flag_only_diffs=0 exit=0
+== f64_to_i64 rmode=near_even fz=0 stride=1
+fuzz_host vectors op=f64_to_i64 rmode=near_even fz=0 exact=0 vectors=768 executed=768 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f64_to_i64 rmode=near_even fz=0 tier3 trace_lines=768 executed=768 MISMATCH=0 flag_only_diffs=0 exit=0
+f64_to_i64 rmode=near_even fz=0 tier4 trace_lines=768 executed=768 MISMATCH=0 flag_only_diffs=0 exit=0
+== f64_to_i64 rmode=minMag fz=0 stride=1
+fuzz_host vectors op=f64_to_i64 rmode=minMag fz=0 exact=0 vectors=768 executed=768 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f64_to_i64 rmode=minMag fz=0 tier3 trace_lines=768 executed=768 MISMATCH=0 flag_only_diffs=0 exit=0
+f64_to_i64 rmode=minMag fz=0 tier4 trace_lines=768 executed=768 MISMATCH=0 flag_only_diffs=0 exit=0
+== f64_to_i64 rmode=min fz=0 stride=1
+fuzz_host vectors op=f64_to_i64 rmode=min fz=0 exact=0 vectors=768 executed=768 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f64_to_i64 rmode=min fz=0 tier3 trace_lines=768 executed=768 MISMATCH=0 flag_only_diffs=0 exit=0
+f64_to_i64 rmode=min fz=0 tier4 trace_lines=768 executed=768 MISMATCH=0 flag_only_diffs=0 exit=0
+== f64_to_i64 rmode=max fz=0 stride=1
+fuzz_host vectors op=f64_to_i64 rmode=max fz=0 exact=0 vectors=768 executed=768 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f64_to_i64 rmode=max fz=0 tier3 trace_lines=768 executed=768 MISMATCH=0 flag_only_diffs=0 exit=0
+f64_to_i64 rmode=max fz=0 tier4 trace_lines=768 executed=768 MISMATCH=0 flag_only_diffs=0 exit=0
+== f64_to_i64 rmode=near_maxMag fz=0 stride=1
+fuzz_host vectors op=f64_to_i64 rmode=near_maxMag fz=0 exact=0 vectors=768 executed=768 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f64_to_i64 rmode=near_maxMag fz=0 tier3 trace_lines=768 executed=768 MISMATCH=0 flag_only_diffs=0 exit=0
+f64_to_i64 rmode=near_maxMag fz=0 tier4 trace_lines=768 executed=768 MISMATCH=0 flag_only_diffs=0 exit=0
+== f64_to_ui32 rmode=near_even fz=0 stride=1
+fuzz_host vectors op=f64_to_ui32 rmode=near_even fz=0 exact=0 vectors=768 executed=768 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f64_to_ui32 rmode=near_even fz=0 tier3 trace_lines=768 executed=768 MISMATCH=0 flag_only_diffs=0 exit=0
+f64_to_ui32 rmode=near_even fz=0 tier4 trace_lines=768 executed=768 MISMATCH=0 flag_only_diffs=0 exit=0
+== f64_to_ui32 rmode=minMag fz=0 stride=1
+fuzz_host vectors op=f64_to_ui32 rmode=minMag fz=0 exact=0 vectors=768 executed=768 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f64_to_ui32 rmode=minMag fz=0 tier3 trace_lines=768 executed=768 MISMATCH=0 flag_only_diffs=0 exit=0
+f64_to_ui32 rmode=minMag fz=0 tier4 trace_lines=768 executed=768 MISMATCH=0 flag_only_diffs=0 exit=0
+== f64_to_ui32 rmode=min fz=0 stride=1
+fuzz_host vectors op=f64_to_ui32 rmode=min fz=0 exact=0 vectors=768 executed=768 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f64_to_ui32 rmode=min fz=0 tier3 trace_lines=768 executed=768 MISMATCH=0 flag_only_diffs=0 exit=0
+f64_to_ui32 rmode=min fz=0 tier4 trace_lines=768 executed=768 MISMATCH=0 flag_only_diffs=0 exit=0
+== f64_to_ui32 rmode=max fz=0 stride=1
+fuzz_host vectors op=f64_to_ui32 rmode=max fz=0 exact=0 vectors=768 executed=768 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f64_to_ui32 rmode=max fz=0 tier3 trace_lines=768 executed=768 MISMATCH=0 flag_only_diffs=0 exit=0
+f64_to_ui32 rmode=max fz=0 tier4 trace_lines=768 executed=768 MISMATCH=0 flag_only_diffs=0 exit=0
+== f64_to_ui32 rmode=near_maxMag fz=0 stride=1
+fuzz_host vectors op=f64_to_ui32 rmode=near_maxMag fz=0 exact=0 vectors=768 executed=768 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f64_to_ui32 rmode=near_maxMag fz=0 tier3 trace_lines=768 executed=768 MISMATCH=0 flag_only_diffs=0 exit=0
+f64_to_ui32 rmode=near_maxMag fz=0 tier4 trace_lines=768 executed=768 MISMATCH=0 flag_only_diffs=0 exit=0
+== f64_to_ui64 rmode=near_even fz=0 stride=1
+fuzz_host vectors op=f64_to_ui64 rmode=near_even fz=0 exact=0 vectors=768 executed=768 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f64_to_ui64 rmode=near_even fz=0 tier3 trace_lines=768 executed=768 MISMATCH=0 flag_only_diffs=0 exit=0
+f64_to_ui64 rmode=near_even fz=0 tier4 trace_lines=768 executed=768 MISMATCH=0 flag_only_diffs=0 exit=0
+== f64_to_ui64 rmode=minMag fz=0 stride=1
+fuzz_host vectors op=f64_to_ui64 rmode=minMag fz=0 exact=0 vectors=768 executed=768 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f64_to_ui64 rmode=minMag fz=0 tier3 trace_lines=768 executed=768 MISMATCH=0 flag_only_diffs=0 exit=0
+f64_to_ui64 rmode=minMag fz=0 tier4 trace_lines=768 executed=768 MISMATCH=0 flag_only_diffs=0 exit=0
+== f64_to_ui64 rmode=min fz=0 stride=1
+fuzz_host vectors op=f64_to_ui64 rmode=min fz=0 exact=0 vectors=768 executed=768 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f64_to_ui64 rmode=min fz=0 tier3 trace_lines=768 executed=768 MISMATCH=0 flag_only_diffs=0 exit=0
+f64_to_ui64 rmode=min fz=0 tier4 trace_lines=768 executed=768 MISMATCH=0 flag_only_diffs=0 exit=0
+== f64_to_ui64 rmode=max fz=0 stride=1
+fuzz_host vectors op=f64_to_ui64 rmode=max fz=0 exact=0 vectors=768 executed=768 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f64_to_ui64 rmode=max fz=0 tier3 trace_lines=768 executed=768 MISMATCH=0 flag_only_diffs=0 exit=0
+f64_to_ui64 rmode=max fz=0 tier4 trace_lines=768 executed=768 MISMATCH=0 flag_only_diffs=0 exit=0
+== f64_to_ui64 rmode=near_maxMag fz=0 stride=1
+fuzz_host vectors op=f64_to_ui64 rmode=near_maxMag fz=0 exact=0 vectors=768 executed=768 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f64_to_ui64 rmode=near_maxMag fz=0 tier3 trace_lines=768 executed=768 MISMATCH=0 flag_only_diffs=0 exit=0
+f64_to_ui64 rmode=near_maxMag fz=0 tier4 trace_lines=768 executed=768 MISMATCH=0 flag_only_diffs=0 exit=0
+== i32_to_f32 rmode=near_even fz=0 stride=1
+fuzz_host vectors op=i32_to_f32 rmode=near_even fz=0 exact=0 vectors=372 executed=372 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+i32_to_f32 rmode=near_even fz=0 tier3 trace_lines=372 executed=372 MISMATCH=0 flag_only_diffs=0 exit=0
+i32_to_f32 rmode=near_even fz=0 tier4 trace_lines=372 executed=372 MISMATCH=0 flag_only_diffs=0 exit=0
+== i32_to_f32 rmode=minMag fz=0 stride=1
+fuzz_host vectors op=i32_to_f32 rmode=minMag fz=0 exact=0 vectors=372 executed=372 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+i32_to_f32 rmode=minMag fz=0 tier3 trace_lines=372 executed=372 MISMATCH=0 flag_only_diffs=0 exit=0
+i32_to_f32 rmode=minMag fz=0 tier4 trace_lines=372 executed=372 MISMATCH=0 flag_only_diffs=0 exit=0
+== i32_to_f32 rmode=min fz=0 stride=1
+fuzz_host vectors op=i32_to_f32 rmode=min fz=0 exact=0 vectors=372 executed=372 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+i32_to_f32 rmode=min fz=0 tier3 trace_lines=372 executed=372 MISMATCH=0 flag_only_diffs=0 exit=0
+i32_to_f32 rmode=min fz=0 tier4 trace_lines=372 executed=372 MISMATCH=0 flag_only_diffs=0 exit=0
+== i32_to_f32 rmode=max fz=0 stride=1
+fuzz_host vectors op=i32_to_f32 rmode=max fz=0 exact=0 vectors=372 executed=372 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+i32_to_f32 rmode=max fz=0 tier3 trace_lines=372 executed=372 MISMATCH=0 flag_only_diffs=0 exit=0
+i32_to_f32 rmode=max fz=0 tier4 trace_lines=372 executed=372 MISMATCH=0 flag_only_diffs=0 exit=0
+== i64_to_f32 rmode=near_even fz=0 stride=1
+fuzz_host vectors op=i64_to_f32 rmode=near_even fz=0 exact=0 vectors=756 executed=756 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+i64_to_f32 rmode=near_even fz=0 tier3 trace_lines=756 executed=756 MISMATCH=0 flag_only_diffs=0 exit=0
+i64_to_f32 rmode=near_even fz=0 tier4 trace_lines=756 executed=756 MISMATCH=0 flag_only_diffs=0 exit=0
+== i64_to_f32 rmode=minMag fz=0 stride=1
+fuzz_host vectors op=i64_to_f32 rmode=minMag fz=0 exact=0 vectors=756 executed=756 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+i64_to_f32 rmode=minMag fz=0 tier3 trace_lines=756 executed=756 MISMATCH=0 flag_only_diffs=0 exit=0
+i64_to_f32 rmode=minMag fz=0 tier4 trace_lines=756 executed=756 MISMATCH=0 flag_only_diffs=0 exit=0
+== i64_to_f32 rmode=min fz=0 stride=1
+fuzz_host vectors op=i64_to_f32 rmode=min fz=0 exact=0 vectors=756 executed=756 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+i64_to_f32 rmode=min fz=0 tier3 trace_lines=756 executed=756 MISMATCH=0 flag_only_diffs=0 exit=0
+i64_to_f32 rmode=min fz=0 tier4 trace_lines=756 executed=756 MISMATCH=0 flag_only_diffs=0 exit=0
+== i64_to_f32 rmode=max fz=0 stride=1
+fuzz_host vectors op=i64_to_f32 rmode=max fz=0 exact=0 vectors=756 executed=756 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+i64_to_f32 rmode=max fz=0 tier3 trace_lines=756 executed=756 MISMATCH=0 flag_only_diffs=0 exit=0
+i64_to_f32 rmode=max fz=0 tier4 trace_lines=756 executed=756 MISMATCH=0 flag_only_diffs=0 exit=0
+== ui32_to_f32 rmode=near_even fz=0 stride=1
+fuzz_host vectors op=ui32_to_f32 rmode=near_even fz=0 exact=0 vectors=372 executed=372 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+ui32_to_f32 rmode=near_even fz=0 tier3 trace_lines=372 executed=372 MISMATCH=0 flag_only_diffs=0 exit=0
+ui32_to_f32 rmode=near_even fz=0 tier4 trace_lines=372 executed=372 MISMATCH=0 flag_only_diffs=0 exit=0
+== ui32_to_f32 rmode=minMag fz=0 stride=1
+fuzz_host vectors op=ui32_to_f32 rmode=minMag fz=0 exact=0 vectors=372 executed=372 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+ui32_to_f32 rmode=minMag fz=0 tier3 trace_lines=372 executed=372 MISMATCH=0 flag_only_diffs=0 exit=0
+ui32_to_f32 rmode=minMag fz=0 tier4 trace_lines=372 executed=372 MISMATCH=0 flag_only_diffs=0 exit=0
+== ui32_to_f32 rmode=min fz=0 stride=1
+fuzz_host vectors op=ui32_to_f32 rmode=min fz=0 exact=0 vectors=372 executed=372 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+ui32_to_f32 rmode=min fz=0 tier3 trace_lines=372 executed=372 MISMATCH=0 flag_only_diffs=0 exit=0
+ui32_to_f32 rmode=min fz=0 tier4 trace_lines=372 executed=372 MISMATCH=0 flag_only_diffs=0 exit=0
+== ui32_to_f32 rmode=max fz=0 stride=1
+fuzz_host vectors op=ui32_to_f32 rmode=max fz=0 exact=0 vectors=372 executed=372 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+ui32_to_f32 rmode=max fz=0 tier3 trace_lines=372 executed=372 MISMATCH=0 flag_only_diffs=0 exit=0
+ui32_to_f32 rmode=max fz=0 tier4 trace_lines=372 executed=372 MISMATCH=0 flag_only_diffs=0 exit=0
+== ui64_to_f32 rmode=near_even fz=0 stride=1
+fuzz_host vectors op=ui64_to_f32 rmode=near_even fz=0 exact=0 vectors=756 executed=756 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+ui64_to_f32 rmode=near_even fz=0 tier3 trace_lines=756 executed=756 MISMATCH=0 flag_only_diffs=0 exit=0
+ui64_to_f32 rmode=near_even fz=0 tier4 trace_lines=756 executed=756 MISMATCH=0 flag_only_diffs=0 exit=0
+== ui64_to_f32 rmode=minMag fz=0 stride=1
+fuzz_host vectors op=ui64_to_f32 rmode=minMag fz=0 exact=0 vectors=756 executed=756 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+ui64_to_f32 rmode=minMag fz=0 tier3 trace_lines=756 executed=756 MISMATCH=0 flag_only_diffs=0 exit=0
+ui64_to_f32 rmode=minMag fz=0 tier4 trace_lines=756 executed=756 MISMATCH=0 flag_only_diffs=0 exit=0
+== ui64_to_f32 rmode=min fz=0 stride=1
+fuzz_host vectors op=ui64_to_f32 rmode=min fz=0 exact=0 vectors=756 executed=756 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+ui64_to_f32 rmode=min fz=0 tier3 trace_lines=756 executed=756 MISMATCH=0 flag_only_diffs=0 exit=0
+ui64_to_f32 rmode=min fz=0 tier4 trace_lines=756 executed=756 MISMATCH=0 flag_only_diffs=0 exit=0
+== ui64_to_f32 rmode=max fz=0 stride=1
+fuzz_host vectors op=ui64_to_f32 rmode=max fz=0 exact=0 vectors=756 executed=756 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+ui64_to_f32 rmode=max fz=0 tier3 trace_lines=756 executed=756 MISMATCH=0 flag_only_diffs=0 exit=0
+ui64_to_f32 rmode=max fz=0 tier4 trace_lines=756 executed=756 MISMATCH=0 flag_only_diffs=0 exit=0
+== i32_to_f64 rmode=near_even fz=0 stride=1
+fuzz_host vectors op=i32_to_f64 rmode=near_even fz=0 exact=0 vectors=372 executed=372 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+i32_to_f64 rmode=near_even fz=0 tier3 trace_lines=372 executed=372 MISMATCH=0 flag_only_diffs=0 exit=0
+i32_to_f64 rmode=near_even fz=0 tier4 trace_lines=372 executed=372 MISMATCH=0 flag_only_diffs=0 exit=0
+== i32_to_f64 rmode=minMag fz=0 stride=1
+fuzz_host vectors op=i32_to_f64 rmode=minMag fz=0 exact=0 vectors=372 executed=372 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+i32_to_f64 rmode=minMag fz=0 tier3 trace_lines=372 executed=372 MISMATCH=0 flag_only_diffs=0 exit=0
+i32_to_f64 rmode=minMag fz=0 tier4 trace_lines=372 executed=372 MISMATCH=0 flag_only_diffs=0 exit=0
+== i32_to_f64 rmode=min fz=0 stride=1
+fuzz_host vectors op=i32_to_f64 rmode=min fz=0 exact=0 vectors=372 executed=372 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+i32_to_f64 rmode=min fz=0 tier3 trace_lines=372 executed=372 MISMATCH=0 flag_only_diffs=0 exit=0
+i32_to_f64 rmode=min fz=0 tier4 trace_lines=372 executed=372 MISMATCH=0 flag_only_diffs=0 exit=0
+== i32_to_f64 rmode=max fz=0 stride=1
+fuzz_host vectors op=i32_to_f64 rmode=max fz=0 exact=0 vectors=372 executed=372 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+i32_to_f64 rmode=max fz=0 tier3 trace_lines=372 executed=372 MISMATCH=0 flag_only_diffs=0 exit=0
+i32_to_f64 rmode=max fz=0 tier4 trace_lines=372 executed=372 MISMATCH=0 flag_only_diffs=0 exit=0
+== i64_to_f64 rmode=near_even fz=0 stride=1
+fuzz_host vectors op=i64_to_f64 rmode=near_even fz=0 exact=0 vectors=756 executed=756 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+i64_to_f64 rmode=near_even fz=0 tier3 trace_lines=756 executed=756 MISMATCH=0 flag_only_diffs=0 exit=0
+i64_to_f64 rmode=near_even fz=0 tier4 trace_lines=756 executed=756 MISMATCH=0 flag_only_diffs=0 exit=0
+== i64_to_f64 rmode=minMag fz=0 stride=1
+fuzz_host vectors op=i64_to_f64 rmode=minMag fz=0 exact=0 vectors=756 executed=756 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+i64_to_f64 rmode=minMag fz=0 tier3 trace_lines=756 executed=756 MISMATCH=0 flag_only_diffs=0 exit=0
+i64_to_f64 rmode=minMag fz=0 tier4 trace_lines=756 executed=756 MISMATCH=0 flag_only_diffs=0 exit=0
+== i64_to_f64 rmode=min fz=0 stride=1
+fuzz_host vectors op=i64_to_f64 rmode=min fz=0 exact=0 vectors=756 executed=756 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+i64_to_f64 rmode=min fz=0 tier3 trace_lines=756 executed=756 MISMATCH=0 flag_only_diffs=0 exit=0
+i64_to_f64 rmode=min fz=0 tier4 trace_lines=756 executed=756 MISMATCH=0 flag_only_diffs=0 exit=0
+== i64_to_f64 rmode=max fz=0 stride=1
+fuzz_host vectors op=i64_to_f64 rmode=max fz=0 exact=0 vectors=756 executed=756 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+i64_to_f64 rmode=max fz=0 tier3 trace_lines=756 executed=756 MISMATCH=0 flag_only_diffs=0 exit=0
+i64_to_f64 rmode=max fz=0 tier4 trace_lines=756 executed=756 MISMATCH=0 flag_only_diffs=0 exit=0
+== ui32_to_f64 rmode=near_even fz=0 stride=1
+fuzz_host vectors op=ui32_to_f64 rmode=near_even fz=0 exact=0 vectors=372 executed=372 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+ui32_to_f64 rmode=near_even fz=0 tier3 trace_lines=372 executed=372 MISMATCH=0 flag_only_diffs=0 exit=0
+ui32_to_f64 rmode=near_even fz=0 tier4 trace_lines=372 executed=372 MISMATCH=0 flag_only_diffs=0 exit=0
+== ui32_to_f64 rmode=minMag fz=0 stride=1
+fuzz_host vectors op=ui32_to_f64 rmode=minMag fz=0 exact=0 vectors=372 executed=372 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+ui32_to_f64 rmode=minMag fz=0 tier3 trace_lines=372 executed=372 MISMATCH=0 flag_only_diffs=0 exit=0
+ui32_to_f64 rmode=minMag fz=0 tier4 trace_lines=372 executed=372 MISMATCH=0 flag_only_diffs=0 exit=0
+== ui32_to_f64 rmode=min fz=0 stride=1
+fuzz_host vectors op=ui32_to_f64 rmode=min fz=0 exact=0 vectors=372 executed=372 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+ui32_to_f64 rmode=min fz=0 tier3 trace_lines=372 executed=372 MISMATCH=0 flag_only_diffs=0 exit=0
+ui32_to_f64 rmode=min fz=0 tier4 trace_lines=372 executed=372 MISMATCH=0 flag_only_diffs=0 exit=0
+== ui32_to_f64 rmode=max fz=0 stride=1
+fuzz_host vectors op=ui32_to_f64 rmode=max fz=0 exact=0 vectors=372 executed=372 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+ui32_to_f64 rmode=max fz=0 tier3 trace_lines=372 executed=372 MISMATCH=0 flag_only_diffs=0 exit=0
+ui32_to_f64 rmode=max fz=0 tier4 trace_lines=372 executed=372 MISMATCH=0 flag_only_diffs=0 exit=0
+== ui64_to_f64 rmode=near_even fz=0 stride=1
+fuzz_host vectors op=ui64_to_f64 rmode=near_even fz=0 exact=0 vectors=756 executed=756 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+ui64_to_f64 rmode=near_even fz=0 tier3 trace_lines=756 executed=756 MISMATCH=0 flag_only_diffs=0 exit=0
+ui64_to_f64 rmode=near_even fz=0 tier4 trace_lines=756 executed=756 MISMATCH=0 flag_only_diffs=0 exit=0
+== ui64_to_f64 rmode=minMag fz=0 stride=1
+fuzz_host vectors op=ui64_to_f64 rmode=minMag fz=0 exact=0 vectors=756 executed=756 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+ui64_to_f64 rmode=minMag fz=0 tier3 trace_lines=756 executed=756 MISMATCH=0 flag_only_diffs=0 exit=0
+ui64_to_f64 rmode=minMag fz=0 tier4 trace_lines=756 executed=756 MISMATCH=0 flag_only_diffs=0 exit=0
+== ui64_to_f64 rmode=min fz=0 stride=1
+fuzz_host vectors op=ui64_to_f64 rmode=min fz=0 exact=0 vectors=756 executed=756 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+ui64_to_f64 rmode=min fz=0 tier3 trace_lines=756 executed=756 MISMATCH=0 flag_only_diffs=0 exit=0
+ui64_to_f64 rmode=min fz=0 tier4 trace_lines=756 executed=756 MISMATCH=0 flag_only_diffs=0 exit=0
+== ui64_to_f64 rmode=max fz=0 stride=1
+fuzz_host vectors op=ui64_to_f64 rmode=max fz=0 exact=0 vectors=756 executed=756 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+ui64_to_f64 rmode=max fz=0 tier3 trace_lines=756 executed=756 MISMATCH=0 flag_only_diffs=0 exit=0
+ui64_to_f64 rmode=max fz=0 tier4 trace_lines=756 executed=756 MISMATCH=0 flag_only_diffs=0 exit=0
+== f32_eq rmode=near_even fz=0 stride=1
+fuzz_host vectors op=f32_eq rmode=near_even fz=0 exact=0 vectors=46464 executed=46464 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f32_eq rmode=near_even fz=0 tier3 trace_lines=46464 executed=46464 MISMATCH=0 flag_only_diffs=0 exit=0
+f32_eq rmode=near_even fz=0 tier4 trace_lines=46464 executed=46464 MISMATCH=0 flag_only_diffs=0 exit=0
+== f32_lt rmode=near_even fz=0 stride=1
+fuzz_host vectors op=f32_lt rmode=near_even fz=0 exact=0 vectors=46464 executed=46464 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f32_lt rmode=near_even fz=0 tier3 trace_lines=46464 executed=46464 MISMATCH=0 flag_only_diffs=0 exit=0
+f32_lt rmode=near_even fz=0 tier4 trace_lines=46464 executed=46464 MISMATCH=0 flag_only_diffs=0 exit=0
+== f32_le rmode=near_even fz=0 stride=1
+fuzz_host vectors op=f32_le rmode=near_even fz=0 exact=0 vectors=46464 executed=46464 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f32_le rmode=near_even fz=0 tier3 trace_lines=46464 executed=46464 MISMATCH=0 flag_only_diffs=0 exit=0
+f32_le rmode=near_even fz=0 tier4 trace_lines=46464 executed=46464 MISMATCH=0 flag_only_diffs=0 exit=0
+== f64_eq rmode=near_even fz=0 stride=1
+fuzz_host vectors op=f64_eq rmode=near_even fz=0 exact=0 vectors=46464 executed=46464 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f64_eq rmode=near_even fz=0 tier3 trace_lines=46464 executed=46464 MISMATCH=0 flag_only_diffs=0 exit=0
+f64_eq rmode=near_even fz=0 tier4 trace_lines=46464 executed=46464 MISMATCH=0 flag_only_diffs=0 exit=0
+== f64_lt rmode=near_even fz=0 stride=1
+fuzz_host vectors op=f64_lt rmode=near_even fz=0 exact=0 vectors=46464 executed=46464 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f64_lt rmode=near_even fz=0 tier3 trace_lines=46464 executed=46464 MISMATCH=0 flag_only_diffs=0 exit=0
+f64_lt rmode=near_even fz=0 tier4 trace_lines=46464 executed=46464 MISMATCH=0 flag_only_diffs=0 exit=0
+== f64_le rmode=near_even fz=0 stride=1
+fuzz_host vectors op=f64_le rmode=near_even fz=0 exact=0 vectors=46464 executed=46464 undefined(SIGILL)=0 testfloat_result_differs=0 testfloat_flags_differ=0 (informational)
+f64_le rmode=near_even fz=0 tier3 trace_lines=46464 executed=46464 MISMATCH=0 flag_only_diffs=0 exit=0
+f64_le rmode=near_even fz=0 tier4 trace_lines=46464 executed=46464 MISMATCH=0 flag_only_diffs=0 exit=0
+elapsed: 513s of 1200s budget
