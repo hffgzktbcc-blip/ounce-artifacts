@@ -1,0 +1,11 @@
+  30769 EXC Error: (e <= -0.001 or not finite)
+   7974 EXC Satellite decayed
+    868 EXC Error: (elsq >= 1.0 or not finite)
+    184 TLE-EXC Error: (eccentricity out of range or not finite)
+    176 TLE-EXC Satellite numbers do not match
+    176 TLE-EXC Invalid line beginning for line one
+    138 TLE-EXC Invalid digit
+     80 TLE-EXC Error: (mean motion <= 0.0 or not finite)
+     21 TLE-EXC Invalid character
+     15 TLE-EXC Failed to find decimal point
+     10 TLE-EXC Unexpected non digit

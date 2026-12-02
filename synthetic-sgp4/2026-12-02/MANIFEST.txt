@@ -1,0 +1,17 @@
+Synthetic SGP4 inputs, 2 Dec 2026. Made by gen_tles.py (seed 20261202, 8 shards x 2500) with Python 3.13.18 on Linux x86_64; generating twice gave byte-identical files.
+Command: python3 gen_tles.py OUT        (defaults: --shards 8 --per-shard 2500 --seed 20261202)
+Verify the files: sed -n '/^sha256 of every/,$p' MANIFEST.txt | tail -n +2 | sha256sum -c -
+
+sha256 of every other file in this folder:
+f714ee8a4672a6ace7d0258b0d893278de5d03f5b2a6db1e5d2ca85f44ef431d  README.md
+ff0679de57cc005c26e9dd8613920ad35b75156885d351b004f23a0a86c6723f  gen_tles.py
+db2f647cb9a2da77d6bbdfceb26936874bcbe27111e8699f05b30272c9b03279  native_x86_exception_tally.txt
+e7c43e1e1d8edf650dfb8eadc7b32829f7872d800823328128d9bfa62ecd55be  shard_0.tle
+41f35b2d3f9964ecf7f721e1e5a5b21e36c6dbcaa7b07dca4bfb502ff2dd1247  shard_1.tle
+ba8da3262fa5285fdbd371afb0aa4b172faca8e88d3f348a9bc21579caafa8e1  shard_2.tle
+465df41f045ee01bf8a8a4b454437c8473d12afca236b16c6ee243b13dd006b7  shard_3.tle
+c9219142d65e12140966fd7f490e407f14674e88a9693a64812cd9854c35d052  shard_4.tle
+3f542acbf004e6678e5eee1ab14b19004d686b76ace3f4077556de183c7833f8  shard_5.tle
+ceda2c481afc59353750bb119561ad7d4943dd20e313044aa2eb56b40bbad6c9  shard_6.tle
+88d7981c6195e89c5fa90fe51bd351b2ab650ca038feaa59fcc344acf85c4e14  shard_7.tle
+46864fa664b892c3aa3dd3db77224bad768a3ecef05257fde2d3329accda9b8c  strata.json
