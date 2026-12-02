@@ -5,7 +5,7 @@ Run 2 Dec 2026 with the ounce-core `Differential verification` workflow (`differ
 ## What was compared
 
 For each shard, two guest ELFs (the same driver built twice: musl, static, aarch64, `-O2` and `-O3`) were run
-1. natively on a GitHub-hosted `ubuntu-24.04-arm` runner (real AArch64 hardware, Linux), and
+1. natively on a GitHub-hosted `ubuntu-24.04-arm` runner (a GitHub-hosted AArch64 Linux runner; Azure-hosted, so probably a virtual machine), and
 2. under ounce-core on three engines (Interpreter, Tier-3, Tier-4 JIT).
 
 Pass criterion, fixed before the runs: all 6 emulated outputs (2 builds x 3 engines) are byte-identical to each other and to the native output of the same ELF. Each driver prints, per element set and per time 0, 120, ..., 4320 min, six IEEE-754 doubles (position km, velocity km/s) as hex, or the exception text.
@@ -27,20 +27,20 @@ All 8 shards passed on the ARM runner: 8 of 8 runs concluded `success`; every sh
 
 (Run ids are in the ounce-core repository, Actions tab. The sha256 is of the whole output file, as printed by the suite.)
 
-Totals: 711,208 output lines. Counting with an x86-64 native build of the same driver (so the counts describe the inputs; the x86 output is not byte-identical to the ARM output): 670,965 rows are numeric states, the rest are the exception lines shown in `native_x86_exception_tally.txt`. The emulator therefore reproduced native AArch64 behaviour on both the numeric rows and the C++ exception paths, line for line.
+Totals: 711,208 output lines. Counting with an x86-64 native build of the same driver (so the counts describe the inputs; the x86 output is not byte-identical to the ARM output): 670,789 rows are numeric states, 40,411 are the exception lines tallied in `native_x86_exception_tally.txt`, and 8 are per-shard summary lines. On every shard the emulator's whole output file, numeric and exception lines alike, was byte-identical to native AArch64. The split comes from the x86 build; it was not counted on the ARM output, but the per-shard line counts match.
 
 ## macOS runner (host independence only)
 
 Shards 0 and 1 also ran on a GitHub-hosted `macos-latest` (Apple Silicon) runner: in each, all 6 runs exit 0 and are byte-identical to each other, and the output sha256 equals the ARM value for the same shard above (runs 46839534179 and 46843063415). That run has no native AArch64 comparison (it runs the emulator only), so it shows the emulator gives the same bytes on a macOS host as on a Linux ARM host; it is not a hardware comparison.
 
-The first macOS attempt for shard 1 (run 46839537720) never started: GitHub reported "The job was not acquired by Runner of type hosted even after multiple attempts". That is a runner-capacity failure, not a test result; the job was re-dispatched with identical inputs as run 46843063415, which passed.
+The first macOS attempt for shard 1 (run 46839537720) never started: GitHub reported "The job was not acquired by Runner of type hosted even after multiple attempts" (a job annotation; no job log exists). That is a runner-capacity failure, not a test result; the job was re-dispatched with identical inputs as run 46843063415, which passed.
 
 ## What this does and does not show
 
 - It is a differential result against one reference: the same binary executed natively on a GitHub-hosted Linux AArch64 runner. It does not establish that the emulator is correct in general, and it does not test SGP4 against reality.
-- With 0 differences in 20,000 independently drawn element sets, the one-sided 95% upper bound on the per-element-set difference rate is about 3/20,000 = 1.5e-4 (rule of three). The draws are independent given the seed, but the bound applies only to this generator's distribution (strata weights and ranges in `gen_tles.py`), not to real catalogue objects and not to other programs.
+- With 0 differences in 20,000 pseudo-randomly drawn element sets, the one-sided 95% upper bound on the per-element-set difference rate is about 3/20,000 = 1.5e-4 (rule of three). The bound applies only to this generator's distribution (strata weights and ranges in `gen_tles.py`), not to real catalogue objects and not to other programs.
 - The runs were triggered by an AI agent, not by an independent party. Anyone can repeat them: the workflow inputs are the raw URL of a shard and its sha256.
-- Only the numeric driver outputs were compared. The two builds share one compiler (zig 0.17.1) and one SGP4 source, so a bug common to both would not show here.
+- Only the driver's printed output (the whole file) was compared. The two builds share one compiler (zig 0.17.1) and one SGP4 source, so a bug common to both would not show here.
 - The x86-64 native build gives a different output hash from the ARM one (as already seen on the real-TLE run); that is a difference between two native machines, and was not characterised on this input set.
 - Several runtimes are not covered: the runner CPU model is whatever GitHub supplied, the OS is Linux, and the guest binary is musl-linked.
 
