@@ -1,6 +1,7 @@
-Instruction-fuzzer results, 2 Dec 2026 (see RESULTS.md, INTEGER_CLASSES.md, FP_EDGE_M3.md). sha256 of every other file in this folder:
+Instruction-fuzzer results, 2 Dec 2026 (see RESULTS.md, INTEGER_CLASSES.md, FP_EDGE_M3.md, LINUX_ARM_RUNNER.md). sha256 of every other file in this folder:
 dc354541740789790bad147bcb14d10bff1b32998669e5aed480d0e759693437  FP_EDGE_M3.md
 ab2bb2e70dec7443b948f443e15499d5a85dc962c63df700dccec2afdd4881e5  INTEGER_CLASSES.md
+64993fd575225f1f5aeb653324cd0321a1e9d8b2b5df97e6386459efe3cdeb7a  LINUX_ARM_RUNNER.md
 5429603d00c63987c0f34a700a88259f8f86a7c482f29e807f9c810e2d6b1cf8  RESULTS.md
 7a9932e2160a79b388b7713a662d76a685c31ba5b62659230706ee13cec7fef8  summary_linux-arm.txt
 ab3dd394697da25a4e7d0220d530f281b77e73a49999c19bab1dd070e361055c  summary_macbook-m3.txt
