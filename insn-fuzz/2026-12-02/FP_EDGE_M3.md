@@ -5,7 +5,7 @@ The ounce-core `docs/verify/fp-edge/run.sh` harness, run by hand by an AI agent 
 | | |
 |---|---|
 | Reference | native AArch64 hardware, Apple M3, Darwin 25.6.0 |
-| ounce-core | checkout `7a70d747423be02c345b4d539eafb7ac537f8ea1` (same `src/` as `main` then); `dirty` is true because of two untracked directories (`.claude/settings.json`, `.serena/`), no tracked file changed |
+| ounce-core | checkout `7a70d747423be02c345b4d539eafb7ac537f8ea1` (same `src/` as `main` then); `dirty` is true because of two untracked paths (`.claude/settings.json` and the `.serena/` directory); no tracked file changed |
 | Corpus | 277 instruction words x 9 FPCR values (default, FZ, DN, FZ+DN, RMode RP/RM/RZ, FZ16, FZ+DN+FZ16+RZ) x operand combinations from 18 core values: 389,556 cases, all executed on the host (0 SIGILL) |
 | `fuzz_host.c` sha256 | `fd62dfe2e0397d6c4d79b035c19bce48d3f2f15a1bf65dba6224730def55ff44` |
 | Host trace sha256 (`trace.gz`, 9 MB, not stored here) | `f82e577ae3f6ba9c58ef738a6fc66c75dffba4248104c502211416243c1960ee` |
