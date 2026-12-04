@@ -1,0 +1,586 @@
+Fresh-seed fuzz (ubuntu-24.04-arm)	Set up job	﻿2026-12-04T20:28:01.4429962Z Current runner version: '2.338.2'
+Fresh-seed fuzz (ubuntu-24.04-arm)	Set up job	2026-12-04T20:28:01.4460365Z ##[group]Runner Image Provisioner
+Fresh-seed fuzz (ubuntu-24.04-arm)	Set up job	2026-12-04T20:28:01.4461416Z Hosted Compute Agent
+Fresh-seed fuzz (ubuntu-24.04-arm)	Set up job	2026-12-04T20:28:01.4462004Z Version: 20261111.635
+Fresh-seed fuzz (ubuntu-24.04-arm)	Set up job	2026-12-04T20:28:01.4463267Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+Fresh-seed fuzz (ubuntu-24.04-arm)	Set up job	2026-12-04T20:28:01.4464017Z Build Date: 2026-11-11T01:49:01Z
+Fresh-seed fuzz (ubuntu-24.04-arm)	Set up job	2026-12-04T20:28:01.4464802Z Worker ID: {ed052eb4-63a3-4434-ad7d-cae98c954a1b}
+Fresh-seed fuzz (ubuntu-24.04-arm)	Set up job	2026-12-04T20:28:01.4465615Z Region: canadacentral
+Fresh-seed fuzz (ubuntu-24.04-arm)	Set up job	2026-12-04T20:28:01.4466275Z Cloud: Azure
+Fresh-seed fuzz (ubuntu-24.04-arm)	Set up job	2026-12-04T20:28:01.4466927Z ##[endgroup]
+Fresh-seed fuzz (ubuntu-24.04-arm)	Set up job	2026-12-04T20:28:01.4468740Z ##[group]Operating System
+Fresh-seed fuzz (ubuntu-24.04-arm)	Set up job	2026-12-04T20:28:01.4469858Z Ubuntu
+Fresh-seed fuzz (ubuntu-24.04-arm)	Set up job	2026-12-04T20:28:01.4470554Z 24.04.5
+Fresh-seed fuzz (ubuntu-24.04-arm)	Set up job	2026-12-04T20:28:01.4471097Z LTS
+Fresh-seed fuzz (ubuntu-24.04-arm)	Set up job	2026-12-04T20:28:01.4471713Z ##[endgroup]
+Fresh-seed fuzz (ubuntu-24.04-arm)	Set up job	2026-12-04T20:28:01.4472312Z ##[group]Runner Image
+Fresh-seed fuzz (ubuntu-24.04-arm)	Set up job	2026-12-04T20:28:01.4472931Z Image: ubuntu-24.04-arm
+Fresh-seed fuzz (ubuntu-24.04-arm)	Set up job	2026-12-04T20:28:01.4473766Z Version: 20261129.199.1
+Fresh-seed fuzz (ubuntu-24.04-arm)	Set up job	2026-12-04T20:28:01.4474947Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24-arm64/20261129.199/images/ubuntu/Ubuntu2404-Arm64-Readme.md
+Fresh-seed fuzz (ubuntu-24.04-arm)	Set up job	2026-12-04T20:28:01.4476923Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24-arm64%2F20261129.199
+Fresh-seed fuzz (ubuntu-24.04-arm)	Set up job	2026-12-04T20:28:01.4477873Z ##[endgroup]
+Fresh-seed fuzz (ubuntu-24.04-arm)	Set up job	2026-12-04T20:28:01.4479259Z ##[group]GITHUB_TOKEN Permissions
+Fresh-seed fuzz (ubuntu-24.04-arm)	Set up job	2026-12-04T20:28:01.4482603Z Contents: read
+Fresh-seed fuzz (ubuntu-24.04-arm)	Set up job	2026-12-04T20:28:01.4483492Z Issues: write
+Fresh-seed fuzz (ubuntu-24.04-arm)	Set up job	2026-12-04T20:28:01.4484092Z Metadata: read
+Fresh-seed fuzz (ubuntu-24.04-arm)	Set up job	2026-12-04T20:28:01.4484800Z ##[endgroup]
+Fresh-seed fuzz (ubuntu-24.04-arm)	Set up job	2026-12-04T20:28:01.4487289Z Secret source: Actions
+Fresh-seed fuzz (ubuntu-24.04-arm)	Set up job	2026-12-04T20:28:01.4488466Z Cache mode: write
+Fresh-seed fuzz (ubuntu-24.04-arm)	Set up job	2026-12-04T20:28:01.4489340Z Prepare workflow directory
+Fresh-seed fuzz (ubuntu-24.04-arm)	Set up job	2026-12-04T20:28:01.4860006Z Prepare all required actions
+Fresh-seed fuzz (ubuntu-24.04-arm)	Set up job	2026-12-04T20:28:01.4932201Z Getting action download info
+Fresh-seed fuzz (ubuntu-24.04-arm)	Set up job	2026-12-04T20:28:01.7334873Z Download action repository 'actions/checkout@11d5960a326750d5838078e36cf38b85af677262' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+Fresh-seed fuzz (ubuntu-24.04-arm)	Set up job	2026-12-04T20:28:01.8385340Z Download action repository 'dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca' (SHA:39008827e6b4319a349e9a42dfc90579dd25f1ca)
+Fresh-seed fuzz (ubuntu-24.04-arm)	Set up job	2026-12-04T20:28:01.9827448Z Download action repository 'Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0' (SHA:d1527c8f67ef9af357290475d4af4b0fab8f12e0)
+Fresh-seed fuzz (ubuntu-24.04-arm)	Set up job	2026-12-04T20:28:02.3142611Z Download action repository 'actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9' (SHA:cf430e030ddbb5b0abf93d22962f4752f3646cd9)
+Fresh-seed fuzz (ubuntu-24.04-arm)	Set up job	2026-12-04T20:28:02.5398826Z Complete job name: Fresh-seed fuzz (ubuntu-24.04-arm)
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	﻿2026-12-04T20:28:02.6382261Z ##[group]Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:02.6383908Z with:
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:02.6384568Z   persist-credentials: false
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:02.6385248Z   repository: hffgzktbcc-blip/ounce-core
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:02.6389221Z   token: ***
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:02.6390085Z   ssh-strict: true
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:02.6390772Z   ssh-user: git
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:02.6391345Z   clean: true
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:02.6391943Z   sparse-checkout-cone-mode: true
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:02.6392717Z   fetch-depth: 1
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:02.6393345Z   fetch-tags: false
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:02.6393989Z   show-progress: true
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:02.6394588Z   lfs: false
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:02.6395162Z   submodules: false
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:02.6395871Z   set-safe-directory: true
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:02.6396561Z   allow-unsafe-pr-checkout: false
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:02.6397893Z ##[endgroup]
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:02.7314174Z Syncing repository: hffgzktbcc-blip/ounce-core
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:02.7316712Z ##[group]Getting Git version info
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:02.7317943Z Working directory is '/home/runner/work/ounce-core/ounce-core'
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:02.7319208Z [command]/usr/bin/git version
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:02.7386197Z git version 2.56.1
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:02.7405462Z ##[endgroup]
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:02.7420955Z Temporarily overriding HOME='/home/runner/work/_temp/84c411f1-9c4f-436a-88a6-e50c1dda2ad1' before making global git config changes
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:02.7422713Z Adding repository directory to the temporary git global config as a safe directory
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:02.7427684Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/ounce-core/ounce-core
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:02.7470278Z Deleting the contents of '/home/runner/work/ounce-core/ounce-core'
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:02.7472031Z ##[group]Initializing the repository
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:02.7488575Z [command]/usr/bin/git init /home/runner/work/ounce-core/ounce-core
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:02.7575447Z hint: Using 'master' as the name for the initial branch. This default branch name
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:02.7576701Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:02.7577732Z hint: to use in all of your new repositories, which will suppress this warning,
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:02.7578978Z hint: call:
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:02.7579686Z hint:
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:02.7580454Z hint: 	git config --global init.defaultBranch <name>
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:02.7581166Z hint:
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:02.7581885Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:02.7583036Z hint: 'development'. The just-created branch can be renamed via this command:
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:02.7583887Z hint:
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:02.7584495Z hint: 	git branch -m <name>
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:02.7585132Z hint:
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:02.7585917Z hint: Disable this message with "git config set advice.defaultBranchName false"
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:02.7587608Z Initialized empty Git repository in /home/runner/work/ounce-core/ounce-core/.git/
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:02.7595026Z [command]/usr/bin/git remote add origin https://github.com/hffgzktbcc-blip/ounce-core
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:02.7643180Z ##[endgroup]
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:02.7644377Z ##[group]Disabling automatic garbage collection
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:02.7662604Z [command]/usr/bin/git config --local gc.auto 0
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:02.7718350Z ##[endgroup]
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:02.7720210Z ##[group]Setting up auth
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:02.7721693Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:02.7751699Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:02.8101212Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:02.8132617Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:02.8343840Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:02.8378647Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:02.8601524Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:02.8644846Z ##[endgroup]
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:02.8646097Z ##[group]Fetching the repository
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:02.8653821Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +013f94e36e12602c24c3f06b44a57ce61a544f3d:refs/remotes/origin/main
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:03.6675880Z From https://github.com/hffgzktbcc-blip/ounce-core
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:03.6677720Z  * [new ref]         013f94e36e12602c24c3f06b44a57ce61a544f3d -> origin/main
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:03.6681615Z ##[endgroup]
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:03.6683192Z ##[group]Determining the checkout info
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:03.6685004Z ##[endgroup]
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:03.6687926Z [command]/usr/bin/git sparse-checkout disable
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:03.6732196Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:03.6763596Z ##[group]Checking out the ref
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:03.6766656Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:03.7826534Z Switched to a new branch 'main'
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:03.7832503Z branch 'main' set up to track 'origin/main'.
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:03.7835813Z ##[endgroup]
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:03.7875589Z [command]/usr/bin/git log -1 --format=%H
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:03.7900968Z 013f94e36e12602c24c3f06b44a57ce61a544f3d
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:03.7909309Z ##[group]Removing auth
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:03.7912913Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:03.7944231Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:03.8167707Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:03.8192565Z http.https://github.com/.extraheader
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:03.8201739Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:03.8238147Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:03.8456632Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:03.8488677Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:28:03.8708451Z ##[endgroup]
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	﻿2026-12-04T20:28:03.9296993Z ##[group]Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:03.9298429Z with:
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:03.9299306Z   toolchain: stable
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:03.9300505Z ##[endgroup]
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:03.9398947Z ##[start-action display=Parse toolchain version;id=__dtolnay_rust-toolchain.parse]
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:03.9488782Z ##[group]Run if [[ -z $toolchain ]]; then
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:03.9490298Z ^[[36;1mif [[ -z $toolchain ]]; then^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:03.9491998Z ^[[36;1m  # GitHub does not enforce `required: true` inputs itself. https://github.com/actions/runner/issues/1070^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:03.9493743Z ^[[36;1m  echo "'toolchain' is a required input" >&2^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:03.9494794Z ^[[36;1m  exit 1^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:03.9495861Z ^[[36;1melif [[ $toolchain =~ ^stable' '[0-9]+' '(year|month|week|day)s?' 'ago$ ]]; then^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:03.9497127Z ^[[36;1m  if [[ Linux == macOS ]]; then^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:03.9498747Z ^[[36;1m    echo "toolchain=1.$((($(date -v-$(sed 's/stable \([0-9]*\) \(.\).*/\1\2/' <<< $toolchain) +%s)/60/60/24-16569)/7/6))" >> $GITHUB_OUTPUT^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:03.9500714Z ^[[36;1m  else^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:03.9502133Z ^[[36;1m    echo "toolchain=1.$((($(date --date "${toolchain#stable }" +%s)/60/60/24-16569)/7/6))" >> $GITHUB_OUTPUT^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:03.9503535Z ^[[36;1m  fi^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:03.9504584Z ^[[36;1melif [[ $toolchain =~ ^stable' 'minus' '[0-9]+' 'releases?$ ]]; then^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:03.9506168Z ^[[36;1m  echo "toolchain=1.$((($(date +%s)/60/60/24-16569)/7/6-${toolchain//[^0-9]/}))" >> $GITHUB_OUTPUT^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:03.9507605Z ^[[36;1melif [[ $toolchain =~ ^1\.[0-9]+$ ]]; then^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:03.9509280Z ^[[36;1m  echo "toolchain=1.$((i=${toolchain#1.}, c=($(date +%s)/60/60/24-16569)/7/6, i+9*i*(10*i<=c)+90*i*(100*i<=c)))" >> $GITHUB_OUTPUT^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:03.9510973Z ^[[36;1melse^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:03.9511764Z ^[[36;1m  delimiter=EOF^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:03.9512814Z ^[[36;1m  while [[ $toolchain == *$delimiter* ]]; do delimiter+=_; done^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:03.9514369Z ^[[36;1m  printf 'toolchain<<%s\n%s\n%s\n' "$delimiter" "$toolchain" "$delimiter" >> $GITHUB_OUTPUT^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:03.9515743Z ^[[36;1mfi^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:03.9551996Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:03.9553217Z env:
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:03.9553919Z   toolchain: stable
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:03.9554790Z ##[endgroup]
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:03.9679938Z ##[end-action id=__dtolnay_rust-toolchain.parse;outcome=success;conclusion=success;duration_ms=27]
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:03.9688960Z ##[start-action display=Set $CARGO_HOME;id=__dtolnay_rust-toolchain.__run]
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:03.9749202Z ##[group]Run echo CARGO_HOME=${CARGO_HOME:-"$HOME/.cargo"} >> $GITHUB_ENV
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:03.9751025Z ^[[36;1mecho CARGO_HOME=${CARGO_HOME:-"$HOME/.cargo"} >> $GITHUB_ENV^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:03.9780191Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:03.9781504Z ##[endgroup]
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:03.9858827Z ##[end-action id=__dtolnay_rust-toolchain.__run;outcome=success;conclusion=success;duration_ms=16]
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:03.9865640Z ##[start-action display=Install rustup if needed;id=__dtolnay_rust-toolchain.__run_2]
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:03.9923499Z ##[group]Run if ! command -v rustup &>/dev/null; then
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:03.9924697Z ^[[36;1mif ! command -v rustup &>/dev/null; then^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:03.9926860Z ^[[36;1m  curl --proto '=https' --tlsv1.2 --retry 10 --retry-connrefused --location --silent --show-error --fail https://sh.rustup.rs | sh -s -- --default-toolchain none -y^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:03.9928952Z ^[[36;1m  echo "$CARGO_HOME/bin" >> $GITHUB_PATH^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:03.9930096Z ^[[36;1mfi^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:03.9958442Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:03.9959996Z env:
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:03.9960776Z   CARGO_HOME: /home/runner/.cargo
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:03.9961594Z ##[endgroup]
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.0033503Z ##[end-action id=__dtolnay_rust-toolchain.__run_2;outcome=success;conclusion=success;duration_ms=16]
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.0040511Z ##[start-action display=Install rustup if needed on windows;id=__dtolnay_rust-toolchain.__run_3]
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.0058372Z ##[end-action id=__dtolnay_rust-toolchain.__run_3;outcome=skipped;conclusion=skipped;duration_ms=0]
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.0081294Z ##[start-action display=rustup toolchain install stable;id=__dtolnay_rust-toolchain.__run_4]
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.0126026Z ##[group]Run set -f  # split targets and components on commas and whitespace, without glob expansion
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.0128034Z ^[[36;1mset -f  # split targets and components on commas and whitespace, without glob expansion^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.0129371Z ^[[36;1mflags=()^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.0131198Z ^[[36;1mfor t in ${targets//,/ }; do flags+=(--target "$t"); done^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.0132512Z ^[[36;1mfor c in ${components//,/ }; do flags+=(--component "$c"); done^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.0133970Z ^[[36;1mif [[ $toolchain == nightly && -n $components ]]; then flags+=(--allow-downgrade); fi^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.0135384Z ^[[36;1mlog=$(mktemp)^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.0136159Z ^[[36;1mtrap 'rm -f "$log"' EXIT^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.0137105Z ^[[36;1mfor attempt in 1 2 3 4 5; do^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.0138740Z ^[[36;1m  if rustup toolchain install "$toolchain" "${flags[@]}" --profile minimal --no-self-update --force-non-host 2>&1 | tee "$log"; then^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.0140624Z ^[[36;1m    break^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.0141457Z ^[[36;1m  else^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.0142169Z ^[[36;1m    status=$?^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.0143037Z ^[[36;1m  fi^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.0143971Z ^[[36;1m  if [[ $attempt == 5 ]] || ! grep -Fq 'checksum failed for ' "$log" \^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.0145577Z ^[[36;1m      || ! grep -Fq 'this is likely due to an ongoing update of the official release server' "$log"; then^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.0147016Z ^[[36;1m    exit "$status"^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.0147777Z ^[[36;1m  fi^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.0148926Z ^[[36;1m  echo "Retrying rustup toolchain install in 30 seconds (retry $attempt of 4)" >&2^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.0150572Z ^[[36;1m  sleep 30^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.0151467Z ^[[36;1mdone^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.0177905Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.0179131Z env:
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.0180203Z   CARGO_HOME: /home/runner/.cargo
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.0181067Z   toolchain: stable
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.0181957Z   targets: 
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.0182673Z   components: 
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.0183446Z   RUSTUP_PERMIT_COPY_RENAME: 1
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.0184246Z ##[endgroup]
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.1939891Z info: syncing channel updates for stable-aarch64-unknown-linux-gnu
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.3795805Z 
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.3864356Z   stable-aarch64-unknown-linux-gnu unchanged - rustc 1.100.1 (20ddd0171 2026-11-25)
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.3865244Z 
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.3909917Z ##[end-action id=__dtolnay_rust-toolchain.__run_4;outcome=success;conclusion=success;duration_ms=382]
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.3920106Z ##[start-action display=rustup default stable;id=__dtolnay_rust-toolchain.__run_5]
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.3958247Z ##[group]Run rustup default "$toolchain" --force-non-host
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.3959288Z ^[[36;1mrustup default "$toolchain" --force-non-host^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.3988268Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.3989175Z env:
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.3990233Z   CARGO_HOME: /home/runner/.cargo
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.3991120Z   toolchain: stable
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.3991796Z ##[endgroup]
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.4082632Z info: using existing install for stable-aarch64-unknown-linux-gnu
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.4088260Z info: default toolchain set to stable-aarch64-unknown-linux-gnu
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.4088803Z 
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.4155398Z   stable-aarch64-unknown-linux-gnu unchanged - rustc 1.100.1 (20ddd0171 2026-11-25)
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.4155936Z 
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.4174012Z ##[end-action id=__dtolnay_rust-toolchain.__run_5;outcome=success;conclusion=success;duration_ms=25]
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.4180088Z ##[start-action display=Create cachekey;id=__dtolnay_rust-toolchain.rustc-version]
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.4212183Z ##[group]Run DATE=$(rustc +"$toolchain" --version --verbose | sed -ne 's/^commit-date: \(20[0-9][0-9]\)-\([01][0-9]\)-\([0-3][0-9]\)$/\1\2\3/p')
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.4213234Z ^[[36;1mDATE=$(rustc +"$toolchain" --version --verbose | sed -ne 's/^commit-date: \(20[0-9][0-9]\)-\([01][0-9]\)-\([0-3][0-9]\)$/\1\2\3/p')^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.4214134Z ^[[36;1mHASH=$(rustc +"$toolchain" --version --verbose | sed -ne 's/^commit-hash: //p')^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.4214859Z ^[[36;1mecho "cachekey=$(echo $DATE$HASH | head -c12)" >> $GITHUB_OUTPUT^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.4242869Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.4243458Z env:
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.4243984Z   CARGO_HOME: /home/runner/.cargo
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.4244453Z   toolchain: stable
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.4244828Z ##[endgroup]
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.4568106Z ##[end-action id=__dtolnay_rust-toolchain.rustc-version;outcome=success;conclusion=success;duration_ms=38]
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.4572747Z ##[start-action display=Disable incremental compilation;id=__dtolnay_rust-toolchain.__run_6]
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.4603862Z ##[group]Run if [ -z "${CARGO_INCREMENTAL+set}" ]; then
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.4604589Z ^[[36;1mif [ -z "${CARGO_INCREMENTAL+set}" ]; then^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.4605229Z ^[[36;1m  echo CARGO_INCREMENTAL=0 >> $GITHUB_ENV^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.4605737Z ^[[36;1mfi^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.4634495Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.4635087Z env:
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.4635632Z   CARGO_HOME: /home/runner/.cargo
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.4636084Z ##[endgroup]
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.4696391Z ##[end-action id=__dtolnay_rust-toolchain.__run_6;outcome=success;conclusion=success;duration_ms=12]
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.4700338Z ##[start-action display=Enable colors in Cargo output;id=__dtolnay_rust-toolchain.__run_7]
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.4728925Z ##[group]Run if [ -z "${CARGO_TERM_COLOR+set}" ]; then
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.4729764Z ^[[36;1mif [ -z "${CARGO_TERM_COLOR+set}" ]; then^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.4730432Z ^[[36;1m  echo CARGO_TERM_COLOR=always >> $GITHUB_ENV^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.4730978Z ^[[36;1mfi^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.4757374Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.4757918Z env:
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.4758359Z   CARGO_HOME: /home/runner/.cargo
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.4758833Z   CARGO_INCREMENTAL: 0
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.4759202Z ##[endgroup]
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.4816393Z ##[end-action id=__dtolnay_rust-toolchain.__run_7;outcome=success;conclusion=success;duration_ms=11]
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.4822092Z ##[start-action display=Enable Cargo sparse registry;id=__dtolnay_rust-toolchain.__run_8]
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.4854266Z ##[group]Run # implemented in 1.66, stabilized in 1.68, made default in 1.70
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.4855120Z ^[[36;1m# implemented in 1.66, stabilized in 1.68, made default in 1.70^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.4856006Z ^[[36;1mif [ -z "${CARGO_REGISTRIES_CRATES_IO_PROTOCOL+set}" -o -f "/home/runner/work/_temp"/.implicit_cargo_registries_crates_io_protocol ]; then^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.4856948Z ^[[36;1m  if rustc +"$toolchain" --version --verbose | grep -q '^release: 1\.6[89]\.'; then^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.4857806Z ^[[36;1m    touch "/home/runner/work/_temp"/.implicit_cargo_registries_crates_io_protocol || true^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.4858562Z ^[[36;1m    echo CARGO_REGISTRIES_CRATES_IO_PROTOCOL=sparse >> $GITHUB_ENV^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.4859292Z ^[[36;1m  elif rustc +"$toolchain" --version --verbose | grep -q '^release: 1\.6[67]\.'; then^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.4860315Z ^[[36;1m    touch "/home/runner/work/_temp"/.implicit_cargo_registries_crates_io_protocol || true^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.4861037Z ^[[36;1m    echo CARGO_REGISTRIES_CRATES_IO_PROTOCOL=git >> $GITHUB_ENV^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.4861668Z ^[[36;1m  fi^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.4862071Z ^[[36;1mfi^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.4888606Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.4889149Z env:
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.4890055Z   CARGO_HOME: /home/runner/.cargo
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.4890934Z   CARGO_INCREMENTAL: 0
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.4891427Z   CARGO_TERM_COLOR: always
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.4891854Z   toolchain: stable
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.4892219Z ##[endgroup]
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.5157414Z ##[end-action id=__dtolnay_rust-toolchain.__run_8;outcome=success;conclusion=success;duration_ms=33]
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.5163289Z ##[start-action display=Work around spurious network errors in curl 8.0;id=__dtolnay_rust-toolchain.__run_9]
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.5192732Z ##[group]Run # https://rust-lang.zulipchat.com/#narrow/stream/246057-t-cargo/topic/timeout.20investigation
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.5193850Z ^[[36;1m# https://rust-lang.zulipchat.com/#narrow/stream/246057-t-cargo/topic/timeout.20investigation^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.5194668Z ^[[36;1mif rustc +"$toolchain" --version --verbose | grep -q '^release: 1\.7[01]\.'; then^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.5195398Z ^[[36;1m  echo CARGO_HTTP_MULTIPLEXING=false >> $GITHUB_ENV^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.5195900Z ^[[36;1mfi^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.5224779Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.5225333Z env:
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.5225816Z   CARGO_HOME: /home/runner/.cargo
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.5226250Z   CARGO_INCREMENTAL: 0
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.5226652Z   CARGO_TERM_COLOR: always
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.5227163Z   toolchain: stable
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.5227612Z ##[endgroup]
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.5390612Z ##[end-action id=__dtolnay_rust-toolchain.__run_9;outcome=success;conclusion=success;duration_ms=22]
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.5397593Z ##[start-action display=rustc +stable --version --verbose;id=__dtolnay_rust-toolchain.__run_10]
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.5426932Z ##[group]Run rustc +"$toolchain" --version --verbose
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.5427587Z ^[[36;1mrustc +"$toolchain" --version --verbose^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.5454860Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.5455445Z env:
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.5455863Z   CARGO_HOME: /home/runner/.cargo
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.5456497Z   CARGO_INCREMENTAL: 0
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.5456924Z   CARGO_TERM_COLOR: always
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.5457424Z   toolchain: stable
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.5457848Z ##[endgroup]
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.5598957Z rustc 1.100.1 (20ddd0171 2026-11-25)
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.5599835Z binary: rustc
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.5600635Z commit-hash: 20ddd01716a87c0fcf06ae4752d85a4abc15bcdf
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.5601186Z commit-date: 2026-11-25
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.5601605Z host: aarch64-unknown-linux-gnu
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.5602123Z release: 1.100.1
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.5602585Z LLVM version: 23.1.5
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-04T20:28:04.5623510Z ##[end-action id=__dtolnay_rust-toolchain.__run_10;outcome=success;conclusion=success;duration_ms=22]
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	﻿2026-12-04T20:28:04.5776174Z ##[group]Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:28:04.5776899Z with:
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:28:04.5777454Z   prefix-key: v0-rust
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:28:04.5777901Z   add-job-id-key: true
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:28:04.5778372Z   add-rust-environment-hash-key: true
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:28:04.5778875Z   cache-targets: true
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:28:04.5779253Z   cache-all-crates: false
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:28:04.5780000Z   cache-workspace-crates: false
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:28:04.5780437Z   save-if: true
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:28:04.5780816Z   cache-provider: github
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:28:04.5781330Z   cache-bin: true
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:28:04.5781712Z   lookup-only: false
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:28:04.5782150Z   cmd-format: {0}
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:28:04.5782496Z env:
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:28:04.5782855Z   CARGO_HOME: /home/runner/.cargo
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:28:04.5783383Z   CARGO_INCREMENTAL: 0
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:28:04.5783772Z   CARGO_TERM_COLOR: always
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:28:04.5784669Z ##[endgroup]
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:28:04.9506859Z ##[group]Cache Configuration
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:28:04.9507503Z Cache Provider:
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:28:04.9508331Z     github
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:28:04.9508688Z Workspaces:
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:28:04.9509189Z     /home/runner/work/ounce-core/ounce-core
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:28:04.9509958Z Cache Paths:
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:28:04.9510428Z     /home/runner/.cargo/bin
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:28:04.9510928Z     /home/runner/.cargo/.crates.toml
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:28:04.9511385Z     /home/runner/.cargo/.crates2.json
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:28:04.9511912Z     /home/runner/.cargo/registry
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:28:04.9512385Z     /home/runner/.cargo/git
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:28:04.9512886Z     /home/runner/work/ounce-core/ounce-core/target
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:28:04.9513440Z Restore Key:
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:28:04.9513837Z     v0-rust-fuzz-Linux-arm64-e3140d2f
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:28:04.9514339Z Cache Key:
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:28:04.9514765Z     v0-rust-fuzz-Linux-arm64-e3140d2f-d4396b6b
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:28:04.9515216Z .. Prefix:
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:28:04.9515697Z   - v0-rust-fuzz-Linux-arm64
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:28:04.9516150Z .. Environment considered:
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:28:04.9516601Z   - Rust Versions:
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:28:04.9517178Z     - 1.100.1 aarch64-unknown-linux-gnu 20ddd01716a87c0fcf06ae4752d85a4abc15bcdf
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:28:04.9517742Z   - CARGO_HOME
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:28:04.9518297Z   - CARGO_INCREMENTAL
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:28:04.9518711Z   - CARGO_TERM_COLOR
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:28:04.9519183Z .. Lockfiles considered:
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:28:04.9519888Z   - /home/runner/work/ounce-core/ounce-core/Cargo.lock
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:28:04.9520455Z   - /home/runner/work/ounce-core/ounce-core/Cargo.toml
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:28:04.9521159Z   - /home/runner/work/ounce-core/ounce-core/crates/ounce-nce/Cargo.toml
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:28:04.9521830Z   - /home/runner/work/ounce-core/ounce-core/crates/ounce-recompiler/Cargo.toml
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:28:04.9522826Z ##[endgroup]
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:28:04.9523059Z 
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:28:04.9523226Z ... Restoring cache ...
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:28:05.0830270Z Cache hit for restore-key: v0-rust-fuzz-Linux-arm64-e3140d2f-8412efd8
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:28:05.6792466Z Received 70603303 of 70603303 (100.0%), 131.5 MBs/sec
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:28:05.6794063Z Cache Size: ~67 MB (70603303 B)
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:28:05.6937602Z [command]/usr/bin/tar -xf /home/runner/work/_temp/8cf73254-1ea8-4c03-a30b-f6afccd780bd/cache.tzst -P -C /home/runner/work/ounce-core/ounce-core --use-compress-program unzstd
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:28:05.9589096Z Cache restored successfully
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:28:05.9616230Z Restored from cache key "v0-rust-fuzz-Linux-arm64-e3140d2f-8412efd8" full match: false.
+Fresh-seed fuzz (ubuntu-24.04-arm)	Build	﻿2026-12-04T20:28:05.9794660Z ##[group]Run cargo build --release --locked --features native-jit
+Fresh-seed fuzz (ubuntu-24.04-arm)	Build	2026-12-04T20:28:05.9795377Z ^[[36;1mcargo build --release --locked --features native-jit^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Build	2026-12-04T20:28:05.9825591Z shell: /usr/bin/bash -e {0}
+Fresh-seed fuzz (ubuntu-24.04-arm)	Build	2026-12-04T20:28:05.9826473Z env:
+Fresh-seed fuzz (ubuntu-24.04-arm)	Build	2026-12-04T20:28:05.9950898Z   CARGO_HOME: /home/runner/.cargo
+Fresh-seed fuzz (ubuntu-24.04-arm)	Build	2026-12-04T20:28:05.9951287Z   CARGO_INCREMENTAL: 0
+Fresh-seed fuzz (ubuntu-24.04-arm)	Build	2026-12-04T20:28:05.9951535Z   CARGO_TERM_COLOR: always
+Fresh-seed fuzz (ubuntu-24.04-arm)	Build	2026-12-04T20:28:05.9951787Z   CACHE_ON_FAILURE: false
+Fresh-seed fuzz (ubuntu-24.04-arm)	Build	2026-12-04T20:28:05.9952591Z ##[endgroup]
+Fresh-seed fuzz (ubuntu-24.04-arm)	Build	2026-12-04T20:28:06.0595939Z ^[[1m^[[92m    Updating^[[0m crates.io index
+Fresh-seed fuzz (ubuntu-24.04-arm)	Build	2026-12-04T20:28:06.4462525Z ^[[1m^[[92m   Compiling^[[0m ounce-core v0.13.1 (/home/runner/work/ounce-core/ounce-core)
+Fresh-seed fuzz (ubuntu-24.04-arm)	Build	2026-12-04T20:28:06.4463670Z ^[[1m^[[92m   Compiling^[[0m ounce-recompiler v0.1.0 (/home/runner/work/ounce-core/ounce-core/crates/ounce-recompiler)
+Fresh-seed fuzz (ubuntu-24.04-arm)	Build	2026-12-04T20:28:16.4890360Z ^[[1m^[[92m    Finished^[[0m `release` profile [optimized] target(s) in 10.48s
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	﻿2026-12-04T20:28:16.4997906Z ##[group]Run set -uo pipefail
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:28:16.4998367Z ^[[36;1mset -uo pipefail^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:28:16.4998758Z ^[[36;1mcase "$(uname -m)" in arm64|aarch64) ;; *) echo "not an AArch64 host: $(uname -m)"; exit 2;; esac^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:28:16.4999219Z ^[[36;1mseed="${SEED_INPUT:-$(date -u +%Y%m%d)}"^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:28:16.4999809Z ^[[36;1mwords="${WORDS_INPUT:-1000000}"^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:28:16.5000201Z ^[[36;1mcase "$seed$words" in *[!0-9]*) echo "seed and words must be numbers"; exit 2;; esac^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:28:16.5000716Z ^[[36;1mmask="${MASK_INPUT:-}"; value="${VALUE_INPUT:-}"; corpus="${CORPUS_INPUT:-}"^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:28:16.5001095Z ^[[36;1mif [ -n "$mask$value" ]; then^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:28:16.5001510Z ^[[36;1m  [ -n "$mask" ] && [ -n "$value" ] || { echo "word_mask and word_value must be given together"; exit 2; }^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:28:16.5002054Z ^[[36;1m  [ -z "$corpus" ] || { echo "word_mask does not apply to corpus=$corpus"; exit 2; }^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:28:16.5002762Z ^[[36;1m  [[ "$mask" =~ ^0[xX][0-9a-fA-F]{1,8}$ && "$value" =~ ^0[xX][0-9a-fA-F]{1,8}$ ]] || { echo "word_mask and word_value must be 0x followed by 1 to 8 hex digits"; exit 2; }^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:28:16.5003410Z ^[[36;1mfi^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:28:16.5003745Z ^[[36;1mcase "$corpus" in ""|edge) ;; *) echo "corpus must be empty or edge"; exit 2;; esac^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:28:16.5004149Z ^[[36;1mecho "seed=$seed" >> "$GITHUB_OUTPUT"^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:28:16.5004451Z ^[[36;1mecho "words=$words" >> "$GITHUB_OUTPUT"^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:28:16.5004731Z ^[[36;1mmkdir -p fuzz-results^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:28:16.5005093Z ^[[36;1mcc -O1 -Wall -o fuzz-results/fuzz_host docs/verify/insn-fuzzer/fuzz_host.c^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:28:16.5005482Z ^[[36;1mbin=target/release/ounce-core^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:28:16.5005724Z ^[[36;1mrc=0^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:28:16.5005894Z ^[[36;1m{^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:28:16.5006307Z ^[[36;1m  echo "seed=$seed words=$words host=$(uname -sm)${mask:+ word_mask=$mask word_value=$value}${corpus:+ corpus=$corpus}"^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:28:16.5007192Z ^[[36;1m  { grep -m1 -i 'model name' /proc/cpuinfo || true; grep -m1 'CPU part' /proc/cpuinfo || true; sysctl -n machdep.cpu.brand_string 2>/dev/null || true; } | sed 's/^/cpu: /'^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:28:16.5007853Z ^[[36;1m  if [ -z "$mask$corpus" ]; then^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:28:16.5008271Z ^[[36;1m    "$bin" fuzz-replay --engine-vs-engine --seed "$seed" --count "$words" --show 10 || rc=1^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:28:16.5008685Z ^[[36;1m  fi^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:28:16.5008875Z ^[[36;1m  if [ -n "$corpus" ]; then^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:28:16.5009135Z ^[[36;1m    host_args=(--corpus "$corpus")^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:28:16.5009391Z ^[[36;1m  else^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:28:16.5009885Z ^[[36;1m    host_args=(--seed "$seed" --count "$words")^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:28:16.5010281Z ^[[36;1m    [ -z "$mask" ] || host_args+=(--word-mask "$mask" --word-value "$value")^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:28:16.5010626Z ^[[36;1m  fi^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:28:16.5010817Z ^[[36;1m  for engine in tier3 tier4; do^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:28:16.5011071Z ^[[36;1m    echo "== host vs $engine"^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:28:16.5011506Z ^[[36;1m    fuzz-results/fuzz_host "${host_args[@]}" | "$bin" fuzz-replay --engine "$engine" --show 10 - || rc=1^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:28:16.5011950Z ^[[36;1m  done^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:28:16.5012143Z ^[[36;1m} > fuzz-results/run.log 2>&1^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:28:16.5012401Z ^[[36;1mtail -n 60 fuzz-results/run.log^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:28:16.5012819Z ^[[36;1m# A long encoding-class histogram can push the summary lines out of the tail above, so^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:28:16.5013351Z ^[[36;1m# print the counts on their own, and repeat them on the run summary page.^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:28:16.5015075Z ^[[36;1msummary=$(grep -E '^(seed=|== host vs |fuzz_host seed=|fuzz_host corpus=|--- fuzz-replay|engine: |words generated:|interpreter unimplemented|compared: |  tier[34] vs interp MISMATCH|host executed|host UNDEFINED|emulator unimplemented|emulator other errors|emulator executed|  exact match|  MISMATCH: |emulator runs a word)' fuzz-results/run.log || true)^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:28:16.5016350Z ^[[36;1mecho "::group::Fuzz summary counts"^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:28:16.5016811Z ^[[36;1mecho "$summary"^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:28:16.5017019Z ^[[36;1mecho "::endgroup::"^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:28:16.5017228Z ^[[36;1m{^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:28:16.5017682Z ^[[36;1m  echo "### Nightly fuzz summary (seed $seed, words $words${mask:+, word_mask $mask, word_value $value}${corpus:+, corpus $corpus})"^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:28:16.5018206Z ^[[36;1m  echo '```'^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:28:16.5018402Z ^[[36;1m  echo "$summary"^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:28:16.5018612Z ^[[36;1m  echo '```'^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:28:16.5018818Z ^[[36;1m} >> "$GITHUB_STEP_SUMMARY"^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:28:16.5019052Z ^[[36;1mexit "$rc"^[[0m
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:28:16.5042218Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:28:16.5042549Z env:
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:28:16.5042734Z   CARGO_HOME: /home/runner/.cargo
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:28:16.5042990Z   CARGO_INCREMENTAL: 0
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:28:16.5043193Z   CARGO_TERM_COLOR: always
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:28:16.5043404Z   CACHE_ON_FAILURE: false
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:28:16.5043611Z   SEED_INPUT: 
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:28:16.5043788Z   WORDS_INPUT: 1000000
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:28:16.5043985Z   MASK_INPUT: 
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:28:16.5044159Z   VALUE_INPUT: 
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:28:16.5044338Z   CORPUS_INPUT: 
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:28:16.5044516Z ##[endgroup]
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:32:08.2050152Z seed=20261204 words=1000000 host=Linux aarch64
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:32:08.2050771Z cpu: CPU part	: 0xd49
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:32:08.2051088Z --- fuzz-replay engine-vs-engine summary (seed 20261204) ---
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:32:08.2051484Z words generated:                1000000
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:32:08.2051785Z interpreter unimplemented/other (skipped): 143128
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:32:08.2052351Z compared:                       856872 (40658 distinct classes)
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:32:08.2052844Z   interpreter exits:            {"fault": 361413, "svc": 495459}
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:32:08.2053177Z   tier3 vs interp MISMATCH:     0
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:32:08.2053479Z   tier4 vs interp MISMATCH:     0
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:32:08.2054060Z   engine-vs-engine: words where Tier-4 ran >=1 native insn (the svc wrapper counts): 236398 of 856872 (the rest fell back to Tier-3/interpreter)
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:32:08.2054637Z == host vs tier3
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:32:08.2054949Z fuzz_host seed=20261204 words=1000000 executed=402636 undefined(SIGILL)=597364
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:32:08.2055319Z --- fuzz-replay summary ---
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:32:08.2055550Z engine:                         Tier3
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:32:08.2055821Z host executed (not SIGILL):     402636
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:32:08.2056081Z host UNDEFINED (SIGILL):        597364
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:32:08.2056367Z emulator unimplemented:         0 (0 classes)
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:32:08.2056656Z emulator other errors:          0
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:32:08.2056915Z emulator executed:              402636
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:32:08.2057171Z   distinct classes executed:    2673
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:32:08.2057436Z   exact match (X,V,NZCV,QC):    402636
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:32:08.2057716Z   MISMATCH:                     0 (0 with QC wrong)
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:32:08.2058120Z   FPSR exception flags (IOC DZC OFC UFC IXC IDC) differ on matching results: 0
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:32:08.2058525Z emulator runs a word the host calls UNDEFINED: 0
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:32:08.2058804Z == host vs tier4
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:32:08.2059116Z fuzz_host seed=20261204 words=1000000 executed=402636 undefined(SIGILL)=597364
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:32:08.2059651Z --- fuzz-replay summary ---
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:32:08.2059903Z engine:                         Tier4
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:32:08.2060281Z host replay: words where Tier-4 ran >=1 native insn (the svc wrapper counts): 402636
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:32:08.2060753Z host executed (not SIGILL):     402636
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:32:08.2061012Z host UNDEFINED (SIGILL):        597364
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:32:08.2061737Z emulator unimplemented:         0 (0 classes)
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:32:08.2062015Z emulator other errors:          0
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:32:08.2062266Z emulator executed:              402636
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:32:08.2062518Z   distinct classes executed:    2673
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:32:08.2062774Z   exact match (X,V,NZCV,QC):    402636
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:32:08.2063045Z   MISMATCH:                     0 (0 with QC wrong)
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:32:08.2063438Z   FPSR exception flags (IOC DZC OFC UFC IXC IDC) differ on matching results: 0
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:32:08.2064070Z emulator runs a word the host calls UNDEFINED: 0
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:32:08.2073295Z ##[group]Fuzz summary counts
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:32:08.2073789Z seed=20261204 words=1000000 host=Linux aarch64
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:32:08.2074306Z --- fuzz-replay engine-vs-engine summary (seed 20261204) ---
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:32:08.2074728Z words generated:                1000000
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:32:08.2075599Z interpreter unimplemented/other (skipped): 143128
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:32:08.2076021Z compared:                       856872 (40658 distinct classes)
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:32:08.2076336Z   tier3 vs interp MISMATCH:     0
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:32:08.2076577Z   tier4 vs interp MISMATCH:     0
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:32:08.2076799Z == host vs tier3
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:32:08.2077091Z fuzz_host seed=20261204 words=1000000 executed=402636 undefined(SIGILL)=597364
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:32:08.2077479Z --- fuzz-replay summary ---
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:32:08.2077700Z engine:                         Tier3
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:32:08.2077949Z host executed (not SIGILL):     402636
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:32:08.2078222Z host UNDEFINED (SIGILL):        597364
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:32:08.2078488Z emulator unimplemented:         0 (0 classes)
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:32:08.2078754Z emulator other errors:          0
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:32:08.2078988Z emulator executed:              402636
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:32:08.2079233Z   exact match (X,V,NZCV,QC):    402636
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:32:08.2079643Z   MISMATCH:                     0 (0 with QC wrong)
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:32:08.2079948Z emulator runs a word the host calls UNDEFINED: 0
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:32:08.2080219Z == host vs tier4
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:32:08.2080508Z fuzz_host seed=20261204 words=1000000 executed=402636 undefined(SIGILL)=597364
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:32:08.2080871Z --- fuzz-replay summary ---
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:32:08.2081086Z engine:                         Tier4
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:32:08.2081323Z host executed (not SIGILL):     402636
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:32:08.2081570Z host UNDEFINED (SIGILL):        597364
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:32:08.2081830Z emulator unimplemented:         0 (0 classes)
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:32:08.2082109Z emulator other errors:          0
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:32:08.2082343Z emulator executed:              402636
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:32:08.2082586Z   exact match (X,V,NZCV,QC):    402636
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:32:08.2082844Z   MISMATCH:                     0 (0 with QC wrong)
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:32:08.2083143Z emulator runs a word the host calls UNDEFINED: 0
+Fresh-seed fuzz (ubuntu-24.04-arm)	Compare the engines with each other and with this hardware	2026-12-04T20:32:08.2083713Z ##[endgroup]
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	﻿2026-12-04T20:32:08.2181305Z ##[group]Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-04T20:32:08.2181775Z with:
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-04T20:32:08.2181959Z   name: nightly-fuzz-20261204
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-04T20:32:08.2182184Z   path: fuzz-results/run.log
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-04T20:32:08.2182406Z   if-no-files-found: warn
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-04T20:32:08.2182612Z   retention-days: 30
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-04T20:32:08.2182809Z   compression-level: 6
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-04T20:32:08.2183004Z   overwrite: false
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-04T20:32:08.2183193Z   include-hidden-files: false
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-04T20:32:08.2183413Z   archive: true
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-04T20:32:08.2183584Z env:
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-04T20:32:08.2183752Z   CARGO_HOME: /home/runner/.cargo
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-04T20:32:08.2183983Z   CARGO_INCREMENTAL: 0
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-04T20:32:08.2184185Z   CARGO_TERM_COLOR: always
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-04T20:32:08.2184394Z   CACHE_ON_FAILURE: false
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-04T20:32:08.2184588Z ##[endgroup]
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-04T20:32:08.3414875Z With the provided path, there will be 1 file uploaded
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-04T20:32:08.3432004Z Artifact name is valid!
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-04T20:32:08.3432303Z Root directory input is valid!
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-04T20:32:08.5604780Z Uploading artifact: nightly-fuzz-20261204.zip
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-04T20:32:08.5638788Z Beginning upload of artifact content to blob storage
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-04T20:32:08.6753758Z Uploaded bytes 743
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-04T20:32:08.7278165Z Finished uploading artifact content to blob storage!
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-04T20:32:08.7278788Z SHA256 digest of uploaded artifact is dc3eb962a564ab33025390b6298f55acbdf9f430460b36620843cfac874fe2bf
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-04T20:32:08.7279275Z Finalizing artifact upload
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-04T20:32:09.1557712Z Artifact nightly-fuzz-20261204 successfully finalized. Artifact ID 15885576684
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-04T20:32:09.1558448Z Artifact nightly-fuzz-20261204 has been successfully uploaded! Final size is 743 bytes. Artifact ID is 15885576684
+Fresh-seed fuzz (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-04T20:32:09.1562487Z Artifact download URL: https://github.com/hffgzktbcc-blip/ounce-core/actions/runs/47418850386/artifacts/15885576684
+Fresh-seed fuzz (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	﻿2026-12-04T20:32:09.1758623Z Post job cleanup.
+Fresh-seed fuzz (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:32:09.2859082Z ##[group]Cache Configuration
+Fresh-seed fuzz (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:32:09.2859396Z Cache Provider:
+Fresh-seed fuzz (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:32:09.2859954Z     github
+Fresh-seed fuzz (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:32:09.2860144Z Workspaces:
+Fresh-seed fuzz (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:32:09.2860395Z     /home/runner/work/ounce-core/ounce-core
+Fresh-seed fuzz (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:32:09.2860663Z Cache Paths:
+Fresh-seed fuzz (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:32:09.2860852Z     /home/runner/.cargo/bin
+Fresh-seed fuzz (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:32:09.2870417Z     /home/runner/.cargo/.crates.toml
+Fresh-seed fuzz (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:32:09.2870732Z     /home/runner/.cargo/.crates2.json
+Fresh-seed fuzz (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:32:09.2870997Z     /home/runner/.cargo/registry
+Fresh-seed fuzz (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:32:09.2871237Z     /home/runner/.cargo/git
+Fresh-seed fuzz (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:32:09.2871493Z     /home/runner/work/ounce-core/ounce-core/target
+Fresh-seed fuzz (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:32:09.2871775Z Restore Key:
+Fresh-seed fuzz (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:32:09.2871980Z     v0-rust-fuzz-Linux-arm64-e3140d2f
+Fresh-seed fuzz (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:32:09.2872227Z Cache Key:
+Fresh-seed fuzz (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:32:09.2872436Z     v0-rust-fuzz-Linux-arm64-e3140d2f-d4396b6b
+Fresh-seed fuzz (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:32:09.2872720Z .. Prefix:
+Fresh-seed fuzz (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:32:09.2872916Z   - v0-rust-fuzz-Linux-arm64
+Fresh-seed fuzz (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:32:09.2873218Z .. Environment considered:
+Fresh-seed fuzz (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:32:09.2873434Z   - Rust Versions:
+Fresh-seed fuzz (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:32:09.2873760Z     - 1.100.1 aarch64-unknown-linux-gnu 20ddd01716a87c0fcf06ae4752d85a4abc15bcdf
+Fresh-seed fuzz (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:32:09.2874144Z   - CARGO_HOME
+Fresh-seed fuzz (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:32:09.2874333Z   - CARGO_INCREMENTAL
+Fresh-seed fuzz (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:32:09.2874537Z   - CARGO_TERM_COLOR
+Fresh-seed fuzz (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:32:09.2874739Z .. Lockfiles considered:
+Fresh-seed fuzz (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:32:09.2875006Z   - /home/runner/work/ounce-core/ounce-core/Cargo.lock
+Fresh-seed fuzz (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:32:09.2875342Z   - /home/runner/work/ounce-core/ounce-core/Cargo.toml
+Fresh-seed fuzz (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:32:09.2875730Z   - /home/runner/work/ounce-core/ounce-core/crates/ounce-nce/Cargo.toml
+Fresh-seed fuzz (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:32:09.2876201Z   - /home/runner/work/ounce-core/ounce-core/crates/ounce-recompiler/Cargo.toml
+Fresh-seed fuzz (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:32:09.2876776Z ##[endgroup]
+Fresh-seed fuzz (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:32:09.2876886Z 
+Fresh-seed fuzz (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:32:09.5546774Z ... Cleaning /home/runner/work/ounce-core/ounce-core/target ...
+Fresh-seed fuzz (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:32:09.5645307Z ... Cleaning cargo registry (cache-all-crates: false) ...
+Fresh-seed fuzz (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:32:09.7270768Z ... Cleaning cargo/bin ...
+Fresh-seed fuzz (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:32:09.7280687Z ... Cleaning cargo git cache ...
+Fresh-seed fuzz (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:32:09.7286107Z ... Saving cache ...
+Fresh-seed fuzz (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:32:09.7456837Z [command]/usr/bin/tar --posix -cf cache.tzst --exclude cache.tzst -P -C /home/runner/work/ounce-core/ounce-core --files-from manifest.txt --use-compress-program zstdmt
+Fresh-seed fuzz (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:32:11.2333761Z Sent 57606144 of 70596773 (81.6%), 54.9 MBs/sec
+Fresh-seed fuzz (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-04T20:32:12.0422138Z Sent 70596773 of 70596773 (100.0%), 37.2 MBs/sec
+Fresh-seed fuzz (ubuntu-24.04-arm)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	﻿2026-12-04T20:32:12.2683618Z Post job cleanup.
+Fresh-seed fuzz (ubuntu-24.04-arm)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:32:12.3473898Z [command]/usr/bin/git version
+Fresh-seed fuzz (ubuntu-24.04-arm)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:32:12.3515003Z git version 2.56.1
+Fresh-seed fuzz (ubuntu-24.04-arm)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:32:12.3555571Z Temporarily overriding HOME='/home/runner/work/_temp/64b6d418-9633-4011-95d4-668f2321e5dc' before making global git config changes
+Fresh-seed fuzz (ubuntu-24.04-arm)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:32:12.3556335Z Adding repository directory to the temporary git global config as a safe directory
+Fresh-seed fuzz (ubuntu-24.04-arm)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:32:12.3565264Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/ounce-core/ounce-core
+Fresh-seed fuzz (ubuntu-24.04-arm)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:32:12.3602584Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+Fresh-seed fuzz (ubuntu-24.04-arm)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:32:12.3637355Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Fresh-seed fuzz (ubuntu-24.04-arm)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:32:12.3876773Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Fresh-seed fuzz (ubuntu-24.04-arm)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:32:12.3915460Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Fresh-seed fuzz (ubuntu-24.04-arm)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:32:12.4135713Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+Fresh-seed fuzz (ubuntu-24.04-arm)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-04T20:32:12.4173569Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Fresh-seed fuzz (ubuntu-24.04-arm)	Complete job	﻿2026-12-04T20:32:12.4524724Z Cleaning up orphan processes
+Fresh-seed fuzz (ubuntu-24.04-arm)	Complete job	2026-12-04T20:32:12.4904769Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@11d5960a326750d5838078e36cf38b85af677262. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

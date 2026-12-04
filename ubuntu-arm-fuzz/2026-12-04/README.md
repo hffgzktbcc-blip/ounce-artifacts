@@ -1,0 +1,8 @@
+# Ubuntu 24.04 ARM64 (`ubuntu-24.04-arm`) Nightly Instruction Fuzz & TestFloat Runs (2026-12-04)
+
+Hardware-verified `nightly-fuzz.yml` dispatches against `hffgzktbcc-blip/ounce-core` `main` (`013f94e3`):
+
+| Run | Mode | Runner | Conclusion | Log |
+|---|---|---|---|---|
+| [47418842476](https://github.com/hffgzktbcc-blip/ounce-core/actions/runs/47418842476) | Berkeley TestFloat 3e (`testfloat=true`, `testfloat_ops=all`) | `ubuntu-24.04-arm` | `success` | `testfloat-47418842476.log` |
+| [47418850386](https://github.com/hffgzktbcc-blip/ounce-core/actions/runs/47418850386) | Random instruction fuzz (`words=1000000`) | `ubuntu-24.04-arm` | `success` | `fuzz-1m-47418850386.log` |
