@@ -1,0 +1,4 @@
+sizes (stat, bytes):
+secp_native 48358792
+secp_O2 51426928
+secp_O3 51140776

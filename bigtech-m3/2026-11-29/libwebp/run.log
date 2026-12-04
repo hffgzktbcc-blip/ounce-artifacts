@@ -1,0 +1,77 @@
+2026-11-29 12:28:44 SAST start libwebp benchmark
+2026-11-29 12:28:44 SAST worktree=6124d860814f (ci: add a reusable GitHub Action (action.yml) and a self-test workflow (#628))
+2026-11-29 12:28:44 SAST full_sha=6124d860814f794be0d35e4f0d510f4ef91ab8f8
+free_gib=6.18
+2026-11-29 12:28:44 SAST building ounce-core --release --locked --features native-jit
+2026-11-29 12:29:19 SAST build finished
+2026-11-29 12:29:19 SAST Tier-4 enabled
+free_gib=5.73
+2026-11-29 12:29:19 SAST reusing existing libwebp checkout at 5eddebf239648449cbf97dc73ede61e4eddf58ae
+Note: switching to '5eddebf239648449cbf97dc73ede61e4eddf58ae'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+2026-11-29 12:29:19 SAST libwebp at 5eddebf239648449cbf97dc73ede61e4eddf58ae
+2026-11-29 12:29:19 SAST running run_webp.sh (native oracle + O2/O3 guest ELFs)
+2026-11-29 12:29:33 SAST native oracle: 57 lines (expect 57)
+6.6 128x96 enc=26792 b91fa6484abcd998 dec=128x96 cd5d540bf4f726cc
+6.7 128x96 enc=25222 adc13a2afe4e707d dec=128x96 cd5d540bf4f726cc
+cases=56
+3.7M webp_O2
+3.5M webp_O3
+578K webp_native
+2026-11-29 12:29:33 SAST START webp_O2-tier4
+free_gib=5.70
+wall_s=135.972
+2026-11-29 12:31:49 SAST webp_O2 tier4 rc=0 lines=57/57 wall=135.972s match instructions=14429300726 [run-elf] engine=Tier-4 instructions=14429300726 syscalls=1183
+2026-11-29 12:31:49 SAST cool-down 30s after Tier-4 O2
+2026-11-29 12:32:19 SAST START webp_O3-tier4
+free_gib=5.69
+wall_s=134.765
+2026-11-29 12:34:34 SAST webp_O3 tier4 rc=0 lines=57/57 wall=134.765s match instructions=14417547857 [run-elf] engine=Tier-4 instructions=14417547857 syscalls=1183
+2026-11-29 12:34:34 SAST cool-down 120s before interpreter
+2026-11-29 12:36:34 SAST START webp_O2-interpreter
+free_gib=5.85
+wall_s=550.012
+2026-11-29 12:45:44 SAST webp_O2 interpreter rc=0 lines=57/57 wall=550.012s match instructions=14429300726 [run-elf] engine=Interpreter instructions=14429300726 syscalls=1183
+2026-11-29 12:45:44 SAST cool-down 120s before interpreter O3
+2026-11-29 12:47:44 SAST START webp_O3-interpreter
+free_gib=6.04
+wall_s=550.160
+2026-11-29 12:56:54 SAST webp_O3 interpreter rc=0 lines=57/57 wall=550.160s match instructions=14417547857 [run-elf] engine=Interpreter instructions=14417547857 syscalls=1183
+2026-11-29 12:56:54 SAST cool-down 120s before Tier-3
+2026-11-29 12:58:54 SAST START webp_O2-tier3
+free_gib=6.04
+wall_s=342.676
+2026-11-29 13:04:37 SAST webp_O2 tier3 rc=0 lines=57/57 wall=342.676s match instructions=14429300726 [run-elf] engine=Tier-3 instructions=14429300726 syscalls=1183
+2026-11-29 13:04:37 SAST cool-down 120s before Tier-3 O3
+2026-11-29 13:06:37 SAST START webp_O3-tier3
+free_gib=6.04
+wall_s=344.132
+2026-11-29 13:12:21 SAST webp_O3 tier3 rc=0 lines=57/57 wall=344.132s match instructions=14417547857 [run-elf] engine=Tier-3 instructions=14417547857 syscalls=1183
+2026-11-29 13:12:21 SAST all engine runs finished
+
+==== results ====
+ELF        ENGINE           RC    LINES     WALL_S        INSNS VERDICT
+elf=webp_O2 cpu=tier4 rc=0 lines=57/57 common=57 wall_s=135.972 verdict=match instructions=14429300726
+elf=webp_O2 cpu=interpreter rc=0 lines=57/57 common=57 wall_s=550.012 verdict=match instructions=14429300726
+elf=webp_O2 cpu=tier3 rc=0 lines=57/57 common=57 wall_s=342.676 verdict=match instructions=14429300726
+elf=webp_O3 cpu=tier4 rc=0 lines=57/57 common=57 wall_s=134.765 verdict=match instructions=14417547857
+elf=webp_O3 cpu=interpreter rc=0 lines=57/57 common=57 wall_s=550.160 verdict=match instructions=14417547857
+elf=webp_O3 cpu=tier3 rc=0 lines=57/57 common=57 wall_s=344.132 verdict=match instructions=14417547857
+2026-11-29 13:12:21 SAST RESULT: libwebp 5eddebf239648449cbf97dc73ede61e4eddf58ae: all 6 runs (2 builds x 3 engines) printed 57 lines and matched the native oracle
+free_gib=6.03
+2026-11-29 13:12:21 SAST done

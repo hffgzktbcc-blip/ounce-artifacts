@@ -1,0 +1,36 @@
+=== strlen (interpreter, rc=0) ===
+PASS strlen
+PASS __strlen_aarch64
+PASS __strlen_aarch64_mte
+[run-elf] engine=Interpreter instructions=23667650 syscalls=8
+
+=== strlen (tier3, rc=0) ===
+PASS strlen
+PASS __strlen_aarch64
+PASS __strlen_aarch64_mte
+[run-elf] engine=Tier-3 instructions=23667650 syscalls=8
+
+=== strlen (tier4, rc=0) ===
+PASS strlen
+PASS __strlen_aarch64
+PASS __strlen_aarch64_mte
+[run-elf] engine=Tier-4 instructions=23667650 syscalls=8
+
+=== memcmp (tier4, rc=73) ===
+[run-elf] engine=Tier-4 instructions=5000000000 syscalls=3
+run-elf: DIAGNOSIS: instruction budget of 5000000000 exhausted at pc=0x1012da8 (raise with --max-insns=N)
+
+=== strcpy (tier4, rc=0) ===
+PASS strcpy
+PASS __strcpy_aarch64
+[run-elf] engine=Tier-4 instructions=3909502150 syscalls=8
+
+=== stpcpy (tier4, rc=0) ===
+PASS stpcpy
+PASS __stpcpy_aarch64
+[run-elf] engine=Tier-4 instructions=4046603462 syscalls=8
+
+=== strcmp (tier4, rc=73) ===
+[run-elf] engine=Tier-4 instructions=5000000000 syscalls=3
+run-elf: DIAGNOSIS: instruction budget of 5000000000 exhausted at pc=0x1012cd8 (raise with --max-insns=N)
+

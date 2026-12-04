@@ -1,0 +1,483 @@
+=== cpufeatures-0.3.1 loongarch64-31e9acfeef11e2fb (interpreter, rc=0) ===
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+[run-elf] engine=Interpreter instructions=98541 syscalls=48
+
+=== cpufeatures-0.3.1 loongarch64-31e9acfeef11e2fb (tier3, rc=0) ===
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+[run-elf] engine=Tier-3 instructions=98541 syscalls=48
+
+=== cpufeatures-0.3.1 loongarch64-31e9acfeef11e2fb (tier4, rc=0) ===
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+[run-elf] engine=Tier-4 instructions=99063 syscalls=48
+
+=== cpufeatures-0.3.1 x86-e8d343adbe2e56d9 (interpreter, rc=0) ===
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+[run-elf] engine=Interpreter instructions=96294 syscalls=46
+
+=== cpufeatures-0.3.1 x86-e8d343adbe2e56d9 (tier3, rc=0) ===
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+[run-elf] engine=Tier-3 instructions=96294 syscalls=46
+
+=== cpufeatures-0.3.1 x86-e8d343adbe2e56d9 (tier4, rc=0) ===
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+[run-elf] engine=Tier-4 instructions=96294 syscalls=46
+
+=== cpufeatures-0.3.1 aarch64-69eae83975fcfb1d (interpreter, rc=0) ===
+
+running 2 tests
+test init ... ok
+test init_get ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+[run-elf] engine=Interpreter instructions=133768 syscalls=88
+
+=== cpufeatures-0.3.1 aarch64-69eae83975fcfb1d (tier3, rc=0) ===
+
+running 2 tests
+test init ... ok
+test init_get ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+[run-elf] engine=Tier-3 instructions=133886 syscalls=90
+
+=== cpufeatures-0.3.1 aarch64-69eae83975fcfb1d (tier4, rc=0) ===
+
+running 2 tests
+test init ... ok
+test init_get ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+[run-elf] engine=Tier-4 instructions=134009 syscalls=90
+
+=== cpufeatures-0.3.1 cpufeatures-a457e59eb71ab00c (interpreter, rc=0) ===
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+[run-elf] engine=Interpreter instructions=98541 syscalls=48
+
+=== cpufeatures-0.3.1 cpufeatures-a457e59eb71ab00c (tier3, rc=0) ===
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+[run-elf] engine=Tier-3 instructions=98541 syscalls=48
+
+=== cpufeatures-0.3.1 cpufeatures-a457e59eb71ab00c (tier4, rc=0) ===
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+[run-elf] engine=Tier-4 instructions=99063 syscalls=48
+
+=== fnv-1.0.7 fnv-bac567cf84d77c98 (interpreter, rc=0) ===
+
+running 1 test
+test test::basic_tests ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.05s
+
+[run-elf] engine=Interpreter instructions=2225048 syscalls=74
+
+=== fnv-1.0.7 fnv-bac567cf84d77c98 (tier3, rc=0) ===
+
+running 1 test
+test test::basic_tests ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+
+[run-elf] engine=Tier-3 instructions=2225107 syscalls=75
+
+=== fnv-1.0.7 fnv-bac567cf84d77c98 (tier4, rc=0) ===
+
+running 1 test
+test test::basic_tests ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.28s
+
+[run-elf] engine=Tier-4 instructions=2225029 syscalls=75
+
+=== scopeguard-1.2.0 scopeguard-b57387c7f976b456 (interpreter, rc=0) ===
+
+running 8 tests
+test tests::test_defer ... ok
+test tests::test_defer_success_1 ... ok
+test tests::test_defer_success_2 ... ok
+test tests::test_defer_unwind_1 ... ok
+test tests::test_defer_unwind_2 ... ok
+test tests::test_dropped_once_when_not_run ... ok
+test tests::test_into_inner ... ok
+test tests::test_only_dropped_by_closure_when_run ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+[run-elf] engine=Interpreter instructions=453967 syscalls=196
+
+=== scopeguard-1.2.0 scopeguard-b57387c7f976b456 (tier3, rc=0) ===
+
+running 8 tests
+test tests::test_defer ... ok
+test tests::test_defer_success_1 ... ok
+test tests::test_defer_success_2 ... ok
+test tests::test_defer_unwind_1 ... ok
+test tests::test_defer_unwind_2 ... ok
+test tests::test_dropped_once_when_not_run ... ok
+test tests::test_into_inner ... ok
+test tests::test_only_dropped_by_closure_when_run ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+[run-elf] engine=Tier-3 instructions=454439 syscalls=204
+
+=== scopeguard-1.2.0 scopeguard-b57387c7f976b456 (tier4, rc=0) ===
+
+running 8 tests
+test tests::test_defer ... ok
+test tests::test_defer_success_1 ... ok
+test tests::test_defer_success_2 ... ok
+test tests::test_defer_unwind_1 ... ok
+test tests::test_defer_unwind_2 ... ok
+test tests::test_dropped_once_when_not_run ... ok
+test tests::test_into_inner ... ok
+test tests::test_only_dropped_by_closure_when_run ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.33s
+
+[run-elf] engine=Tier-4 instructions=454400 syscalls=204
+
+=== scopeguard-1.2.0 readme (interpreter, rc=101) ===
+
+thread 'main' (1) panicked at examples/readme.rs:10:5:
+explicit panic
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+Called at return or panic
+[run-elf] engine=Interpreter instructions=117783 syscalls=26
+
+=== scopeguard-1.2.0 readme (tier3, rc=101) ===
+
+thread 'main' (1) panicked at examples/readme.rs:10:5:
+explicit panic
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+Called at return or panic
+[run-elf] engine=Tier-3 instructions=117783 syscalls=26
+
+=== scopeguard-1.2.0 readme (tier4, rc=101) ===
+
+thread 'main' (1) panicked at examples/readme.rs:10:5:
+explicit panic
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+Called at return or panic
+[run-elf] engine=Tier-4 instructions=117783 syscalls=26
+
+=== subtle-2.6.1 subtle-881645e0aa2822b0 (interpreter, rc=0) ===
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+[run-elf] engine=Interpreter instructions=96275 syscalls=46
+
+=== subtle-2.6.1 subtle-881645e0aa2822b0 (tier3, rc=0) ===
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+[run-elf] engine=Tier-3 instructions=96275 syscalls=46
+
+=== subtle-2.6.1 subtle-881645e0aa2822b0 (tier4, rc=0) ===
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+[run-elf] engine=Tier-4 instructions=96258 syscalls=46
+
+=== subtle-2.6.1 mod-8a48aa7d6f9f5a65 (interpreter, rc=0) ===
+
+running 28 tests
+test black_box_round_trip ... ok
+test choice_equal ... ok
+test choice_into_bool ... ok
+test conditional_assign_i32 ... ok
+test conditional_assign_i64 ... ok
+test conditional_select_choice ... ok
+test custom_conditional_select_i16 ... ok
+test greater_than_ordering ... ok
+test greater_than_u128 ... ok
+test greater_than_u16 ... ok
+test greater_than_u32 ... ok
+test greater_than_u64 ... ok
+test greater_than_u8 ... ok
+test integer_conditional_select ... ok
+test integer_equal ... ok
+test less_than_ordering ... ok
+test less_than_twos_compliment_minmax ... ok
+test less_than_u128 ... ok
+test less_than_u16 ... ok
+test less_than_u32 ... ok
+test less_than_u64 ... ok
+test less_than_u8 ... ok
+test ordering_conditional_select ... ok
+test ordering_equal ... ok
+test slices_equal ... ok
+test slices_equal_different_lengths - should panic ... ok
+test test_ctoption ... ok
+test unwrap_none_ctoption - should panic ... ok
+
+test result: ok. 28 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.27s
+
+[run-elf] engine=Interpreter instructions=3939742 syscalls=2617
+
+=== subtle-2.6.1 mod-8a48aa7d6f9f5a65 (tier3, rc=0) ===
+
+running 28 tests
+test black_box_round_trip ... ok
+test choice_equal ... ok
+test choice_into_bool ... ok
+test conditional_assign_i32 ... ok
+test conditional_assign_i64 ... ok
+test conditional_select_choice ... ok
+test custom_conditional_select_i16 ... ok
+test greater_than_ordering ... ok
+test greater_than_u128 ... ok
+test greater_than_u16 ... ok
+test greater_than_u32 ... ok
+test greater_than_u64 ... ok
+test greater_than_u8 ... ok
+test integer_conditional_select ... ok
+test integer_equal ... ok
+test less_than_ordering ... ok
+test less_than_twos_compliment_minmax ... ok
+test less_than_u128 ... ok
+test less_than_u16 ... ok
+test less_than_u32 ... ok
+test less_than_u64 ... ok
+test less_than_u8 ... ok
+test ordering_conditional_select ... ok
+test ordering_equal ... ok
+test slices_equal ... ok
+test slices_equal_different_lengths - should panic ... ok
+test test_ctoption ... ok
+test unwrap_none_ctoption - should panic ... ok
+
+test result: ok. 28 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.22s
+
+[run-elf] engine=Tier-3 instructions=3941350 syscalls=2645
+
+=== subtle-2.6.1 mod-8a48aa7d6f9f5a65 (tier4, rc=0) ===
+
+running 28 tests
+test black_box_round_trip ... ok
+test choice_equal ... ok
+test choice_into_bool ... ok
+test conditional_assign_i32 ... ok
+test conditional_assign_i64 ... ok
+test conditional_select_choice ... ok
+test custom_conditional_select_i16 ... ok
+test greater_than_ordering ... ok
+test greater_than_u128 ... ok
+test greater_than_u16 ... ok
+test greater_than_u32 ... ok
+test greater_than_u64 ... ok
+test greater_than_u8 ... ok
+test integer_conditional_select ... ok
+test integer_equal ... ok
+test less_than_ordering ... ok
+test less_than_twos_compliment_minmax ... ok
+test less_than_u128 ... ok
+test less_than_u16 ... ok
+test less_than_u32 ... ok
+test less_than_u64 ... ok
+test less_than_u8 ... ok
+test ordering_conditional_select ... ok
+test ordering_equal ... ok
+test slices_equal ... ok
+test slices_equal_different_lengths - should panic ... ok
+test test_ctoption ... ok
+test unwrap_none_ctoption - should panic ... ok
+
+test result: ok. 28 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.94s
+
+[run-elf] engine=Tier-4 instructions=3941477 syscalls=2645
+
+=== zeroize-1.9.0 zeroize_derive-9e0021e7e3823232 (interpreter, rc=0) ===
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+[run-elf] engine=Interpreter instructions=98523 syscalls=48
+
+=== zeroize-1.9.0 zeroize_derive-9e0021e7e3823232 (tier3, rc=0) ===
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+[run-elf] engine=Tier-3 instructions=98540 syscalls=48
+
+=== zeroize-1.9.0 zeroize_derive-9e0021e7e3823232 (tier4, rc=0) ===
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+[run-elf] engine=Tier-4 instructions=98607 syscalls=48
+
+=== zeroize-1.9.0 zeroize-17f9973ce00960cb (interpreter, rc=0) ===
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+[run-elf] engine=Interpreter instructions=96311 syscalls=46
+
+=== zeroize-1.9.0 zeroize-17f9973ce00960cb (tier3, rc=0) ===
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+[run-elf] engine=Tier-3 instructions=96311 syscalls=46
+
+=== zeroize-1.9.0 zeroize-17f9973ce00960cb (tier4, rc=0) ===
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+[run-elf] engine=Tier-4 instructions=96294 syscalls=46
+
+=== zeroize-1.9.0 alloc-687ac4b45f57d306 (interpreter, rc=0) ===
+
+running 2 tests
+test observe_secret_box_alloc_test ... ok
+test secret_box_alloc_test ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+[run-elf] engine=Interpreter instructions=286564 syscalls=88
+
+=== zeroize-1.9.0 alloc-687ac4b45f57d306 (tier3, rc=0) ===
+
+running 2 tests
+test observe_secret_box_alloc_test ... ok
+test secret_box_alloc_test ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+[run-elf] engine=Tier-3 instructions=286682 syscalls=90
+
+=== zeroize-1.9.0 alloc-687ac4b45f57d306 (tier4, rc=0) ===
+
+running 2 tests
+test observe_secret_box_alloc_test ... ok
+test secret_box_alloc_test ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.15s
+
+[run-elf] engine=Tier-4 instructions=286643 syscalls=90
+
+=== zeroize-1.9.0 zeroize-dce267ca0143b482 (interpreter, rc=0) ===
+
+running 16 tests
+test arc_unsized_zeroizing ... ok
+test asref ... ok
+test box_unsized_zeroizing ... ok
+test non_zero ... ok
+test zeroize_box ... ok
+test zeroize_byte_arrays ... ok
+test zeroize_check_tuple ... ok
+test zeroize_check_zerosize_types ... ok
+test zeroize_maybeuninit_byte_arrays ... ok
+test zeroize_on_drop_byte_arrays ... ok
+test zeroize_on_drop_check_tuple ... ok
+test zeroize_string ... ok
+test zeroize_string_entire_capacity ... ok
+test zeroize_vec ... ok
+test zeroize_vec_entire_capacity ... ok
+test zeroizing_dyn_trait ... ok
+
+test result: ok. 16 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.08s
+
+[run-elf] engine=Interpreter instructions=428814 syscalls=340
+
+=== zeroize-1.9.0 zeroize-dce267ca0143b482 (tier3, rc=0) ===
+
+running 16 tests
+test arc_unsized_zeroizing ... ok
+test asref ... ok
+test box_unsized_zeroizing ... ok
+test non_zero ... ok
+test zeroize_box ... ok
+test zeroize_byte_arrays ... ok
+test zeroize_check_tuple ... ok
+test zeroize_check_zerosize_types ... ok
+test zeroize_maybeuninit_byte_arrays ... ok
+test zeroize_on_drop_byte_arrays ... ok
+test zeroize_on_drop_check_tuple ... ok
+test zeroize_string ... ok
+test zeroize_string_entire_capacity ... ok
+test zeroize_vec ... ok
+test zeroize_vec_entire_capacity ... ok
+test zeroizing_dyn_trait ... ok
+
+test result: ok. 16 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+[run-elf] engine=Tier-3 instructions=429758 syscalls=356
+
+=== zeroize-1.9.0 zeroize-dce267ca0143b482 (tier4, rc=0) ===
+
+running 16 tests
+test arc_unsized_zeroizing ... ok
+test asref ... ok
+test box_unsized_zeroizing ... ok
+test non_zero ... ok
+test zeroize_box ... ok
+test zeroize_byte_arrays ... ok
+test zeroize_check_tuple ... ok
+test zeroize_check_zerosize_types ... ok
+test zeroize_maybeuninit_byte_arrays ... ok
+test zeroize_on_drop_byte_arrays ... ok
+test zeroize_on_drop_check_tuple ... ok
+test zeroize_string ... ok
+test zeroize_string_entire_capacity ... ok
+test zeroize_vec ... ok
+test zeroize_vec_entire_capacity ... ok
+test zeroizing_dyn_trait ... ok
+
+test result: ok. 16 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.48s
+
+[run-elf] engine=Tier-4 instructions=429768 syscalls=356
+

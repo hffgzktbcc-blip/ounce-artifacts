@@ -1,0 +1,8 @@
+External third-party validation runs on ounce-core a5dad958 (4 Dec 2026). sha256 of every file:
+bcf178893b69ecffa48f497cc5c66b607f73f544a6262bc08a981f746a9ba012  RESULTS.md
+4ac6eb6ee798ad385cbca8fa2098b30882a12d7d84acb8d817cf3df6a9cf526b  arm-optimized-routines/runs.log
+47b4c430d136c5340e51322d519a88a123bcc5bb4136ef61684dc243597008a4  arm-optimized-routines/summary.txt
+80de6faef6d4fa5e9b1390435882ae9a52ab162923fadd7018375d1807b824a5  crates-cross-runner/runs.log
+9ed72f894575eff42f9b1d55b188e239efea4469d33880b756292ac1c031490b  crates-cross-runner/summary.txt
+d24d354552923ed46fb1f33c64c14d80e3297665a97264f82d86c30faab2a4e0  qemu-tcg-aarch64/runs.log
+e0290f050ee6f13d7d7c9d11f5edb030adeceb9baa74e926e37a85fc9e54d306  qemu-tcg-aarch64/summary.txt

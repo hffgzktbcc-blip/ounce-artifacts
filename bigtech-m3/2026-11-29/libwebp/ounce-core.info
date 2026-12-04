@@ -1,0 +1,24 @@
+╭──────────────────────────────────────────────────────────────────────────────────────────╮
+│  OUNCE-CORE v0.12.0 — ARM64 EXECUTION & VERIFICATION RUNTIME                             │
+╰──────────────────────────────────────────────────────────────────────────────────────────╯
+
+  Target Architecture: ARMv8.5-A AArch64 (PAC + BTI)
+  Execution Model   : ARM64 Multi-Engine Execution & Differential Verification
+  Host Environment  : aarch64-macos-64bit (Release [Optimized])
+  Optional Engines  : native-jit (Tier-4): enabled
+  Project Notice    : No proprietary material distributed
+
+┌── [ CPU Subsystem: ARMv8.5-A AArch64 (PAC + BTI) ] ──────────────────────────────────────┐
+│  Architecture        : Bounded program testing; guest threads run one at a time          │
+│  Security Features   : ARMv8.3-A Pointer Authentication (PAC) + ARMv8.5-A BTI            │
+│  Vector Engine       : 128-bit ARM NEON Advanced SIMD & IEEE-754 FP Single/Double        │
+│  Execution Engines   : Tier-1/2/3 interpreter & super-blocks; Tier-4 JIT (enabled)       │
+└──────────────────────────────────────────────────────────────────────────────────────────┘
+
+┌── [ Compliance & Security Verification ] ────────────────────────────────────────────────┐
+│  Distribution Status: No proprietary code or content is distributed                      │
+│  Validation Status   : Run cargo test --release for current results                      │
+│  Official Source     : https://github.com/hffgzktbcc-blip/ounce-core                     │
+│  Security Notice     : Reject third-party binaries; build only from official source      │
+└──────────────────────────────────────────────────────────────────────────────────────────┘
+

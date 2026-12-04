@@ -1,0 +1,17 @@
+free_gib=8.03
+2026-11-29 13:31:09 SAST start secp256k1 default run (secp_O2 / Tier-4 only)
+2026-11-29 13:31:09 SAST worktree=801536a75a714c3c2e3cc779d9e8d7b76daf6f2e
+2026-11-29 13:31:09 SAST worktree_subject=Remove the release step that runs the deleted test command (#632)
+2026-11-29 13:31:09 SAST building ounce-core --release --locked --features native-jit
+2026-11-29 13:31:48 SAST build finished
+2026-11-29 13:31:49 SAST Tier-4 enabled
+2026-11-29 13:31:49 SAST running scripts/verify/secp256k1.sh (default coverage)
+2026-11-29 14:28:11 SAST script exit=0
+native_stdout_lines=245
+native_PASSED=119
+native_FAILED=0
+native_has_iterations=1
+native_has_seed=1
+native_has_total=1
+2026-11-29 14:28:11 SAST no account-name or home-path leaks in text results
+2026-11-29 14:28:11 SAST done script_rc=0

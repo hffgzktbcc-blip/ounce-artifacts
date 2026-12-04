@@ -1,0 +1,30 @@
+upstream: https://github.com/qemu/qemu (tests/tcg/aarch64)
+upstream_sha: f210851c088e477e9b79fa906b60c4f15a8bb011
+ounce_core_sha: a5dad958addc5d09c76061cf0e87c026e3f0dd9c
+compiler: zig cc 0.17.1 -target aarch64-linux-musl -O2
+
+dcpop: COMPILE_SKIP (dcpop.c:46:18: error: DC CVAP requires: ccpp)
+dcpodp: COMPILE_SKIP (dcpodp.c:46:18: error: DC CVADP requires: ccdp)
+lse2-fault     interpreter  rc=70
+lse2-fault     tier3        rc=70
+lse2-fault     tier4        rc=70
+pcalign-a64    interpreter  rc=71
+pcalign-a64    tier3        rc=71
+pcalign-a64    tier4        rc=71
+sysregs        interpreter  rc=1
+sysregs        tier3        rc=1
+sysregs        tier4        rc=1
+test-826: COMPILE_SKIP (test-826.c:42:9: error: instruction requires: sve or sme)
+test-2150      interpreter  rc=0
+test-2150      tier3        rc=0
+test-2150      tier4        rc=0
+test-2248      interpreter  rc=0
+test-2248      tier3        rc=0
+test-2248      tier4        rc=0
+test-2375      interpreter  rc=0
+test-2375      tier3        rc=0
+test-2375      tier4        rc=0
+test-aes: COMPILE_SKIP (test-aes.c:3:10: fatal error: '../multiarch/test-aes-main.c.inc' file not found)
+test-aes       interpreter  rc=0
+test-aes       tier3        rc=0
+test-aes       tier4        rc=0

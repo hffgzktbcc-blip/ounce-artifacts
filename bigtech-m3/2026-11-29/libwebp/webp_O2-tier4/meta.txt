@@ -1,0 +1,2 @@
+elf=webp_O2 cpu=tier4 rc=0 lines=57/57 common=57 wall_s=135.972 verdict=match instructions=14429300726
+stderr: [run-elf] engine=Tier-4 instructions=14429300726 syscalls=1183|

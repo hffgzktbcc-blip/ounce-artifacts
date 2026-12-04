@@ -1,0 +1,13 @@
+date: Sun Nov 29 13:31:09 SAST 2026
+uname: Darwin arm64
+macos: 26.6.2 (25G83)
+ncpu: 8
+memsize_bytes: 17179869184
+rustc: rustc 1.98.0 (88d9e12ae 2026-08-18)
+zig: 0.17.1
+clang: Apple clang version 21.0.0 (clang-2100.4.1.1)
+origin_main: 801536a75a714c3c2e3cc779d9e8d7b76daf6f2e
+secp256k1_pin: 7a4bb01c9ca138decbb029aff4324cf063856217
+zig_tarball_sha256: 75f1bc7a1e9852f17ec9a0c1895f767c4ec56d46bc8a834920eece1d0359dd8d
+script: Repro da7e6f90 scripts/verify/secp256k1.sh (defaults: secp_O2, tier4)
+args: -log=1 -iterations=1 -seed=0123456789abcdef0123456789abcdef

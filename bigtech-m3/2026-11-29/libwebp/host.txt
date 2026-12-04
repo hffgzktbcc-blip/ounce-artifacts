@@ -1,0 +1,10 @@
+date: Sun Nov 29 12:28:44 SAST 2026
+uname: Darwin arm64
+macos: 26.6.2 (25G83)
+ncpu: 8
+memsize_bytes: 17179869184
+rustc: rustc 1.98.0 (88d9e12ae 2026-08-18)
+zig: 0.17.1
+clang: Apple clang version 21.0.0 (clang-2100.4.1.1)
+origin_main: 6124d860814f794be0d35e4f0d510f4ef91ab8f8
+libwebp_pin: 5eddebf239648449cbf97dc73ede61e4eddf58ae

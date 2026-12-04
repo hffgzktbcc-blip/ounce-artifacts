@@ -1,0 +1,12 @@
+upstream: https://github.com/ARM-software/optimized-routines
+upstream_sha: 18338174d3812d660564e7660a3dc4537252262b
+ounce_core_sha: a5dad958addc5d09c76061cf0e87c026e3f0dd9c
+compiler: zig cc 0.17.1 -target aarch64-linux-musl -O2
+
+strlen     interpreter  rc=0
+strlen     tier3        rc=0
+strlen     tier4        rc=0
+memcmp     tier4        rc=73
+strcpy     tier4        rc=0
+stpcpy     tier4        rc=0
+strcmp     tier4        rc=73

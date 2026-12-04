@@ -1,0 +1,150 @@
+=== lse2-fault (interpreter, rc=70) ===
+[run-elf] engine=Interpreter instructions=712 syscalls=2
+run-elf: DIAGNOSIS: unimplemented Linux syscall 194; args x0..x5 = 0x0, 0x2000, 0x380, 0x101190c, 0x1011c08, 0x0 at pc=0x1011d08
+
+=== lse2-fault (tier3, rc=70) ===
+[run-elf] engine=Tier-3 instructions=712 syscalls=2
+run-elf: DIAGNOSIS: unimplemented Linux syscall 194; args x0..x5 = 0x0, 0x2000, 0x380, 0x101190c, 0x1011c08, 0x0 at pc=0x1011d08
+
+=== lse2-fault (tier4, rc=70) ===
+[run-elf] engine=Tier-4 instructions=712 syscalls=2
+run-elf: DIAGNOSIS: unimplemented Linux syscall 194; args x0..x5 = 0x0, 0x2000, 0x380, 0x101190c, 0x1011c08, 0x0 at pc=0x1011d08
+
+=== pcalign-a64 (interpreter, rc=71) ===
+[run-elf] engine=Interpreter instructions=848 syscalls=3
+run-elf: DIAGNOSIS: fault at pc=0x1011511 (main+0x89), instruction word 0xc0940001: Unimplemented instruction 0xC0940001 at PC: 0x0000000001011511
+
+=== pcalign-a64 (tier3, rc=71) ===
+[run-elf] engine=Tier-3 instructions=848 syscalls=3
+run-elf: DIAGNOSIS: fault at pc=0x1011511 (main+0x89), instruction word 0xc0940001: Unimplemented instruction 0xC0940001 at PC: 0x0000000001011511
+
+=== pcalign-a64 (tier4, rc=71) ===
+[run-elf] engine=Tier-4 instructions=848 syscalls=3
+run-elf: DIAGNOSIS: fault at pc=0x1011511 (main+0x89), instruction word 0xc0940001: Unimplemented instruction 0xC0940001 at PC: 0x0000000001011511
+
+=== sysregs (interpreter, rc=1) ===
+Checking Counter registers
+ctr_el0             : 0x000000008444c004
+cntvct_el0          : 0x00000000000588d5
+cntfrq_el0          : 0x000000003b9aca00
+Checking CPUID registers
+id_aa64isar0_el1    : 0x0000011110212120
+id_aa64isar1_el1    : 0x0010100000010000
+S3_0_C0_C6_2        : 0x0000000000000000
+id_aa64mmfr0_el1    : 0x0000000000000000
+  !!fixed mismatch!!: 0x0000000000000000 (expected fixed 0x00000111ff000000)
+id_aa64mmfr1_el1    : 0x0000000000000000
+S3_0_C0_C7_2        : 0x0000000000000000
+id_aa64pfr0_el1     : 0x0000000000110011
+id_aa64pfr1_el1     : 0x0000000000000000
+id_aa64dfr0_el1     : 0x0000000000000000
+S3_0_C0_C4_4        : 0x0000000000000000
+S3_0_C0_C4_5        : 0x0000000000000000
+midr_el1            : 0x00000000000f0000
+mpidr_el1           : 0x0000000080000000
+Remaining registers should fail
+id_mmfr0_el1        : 0x000000000000001f
+id_mmfr1_el1        : 0x0000000000000001
+id_mmfr2_el1        : 0x0000000000000001
+id_mmfr3_el1        : 0x0000000000000001
+mvfr0_el1           : 0x0000000000000000
+mvfr1_el1           : 0x0000000000000000
+Bit check failure or extra info leaked to user-space!
+[run-elf] engine=Interpreter instructions=41218 syscalls=12
+
+=== sysregs (tier3, rc=1) ===
+Checking Counter registers
+ctr_el0             : 0x000000008444c004
+cntvct_el0          : 0x000000000006bd96
+cntfrq_el0          : 0x000000003b9aca00
+Checking CPUID registers
+id_aa64isar0_el1    : 0x0000011110212120
+id_aa64isar1_el1    : 0x0010100000010000
+S3_0_C0_C6_2        : 0x0000000000000000
+id_aa64mmfr0_el1    : 0x0000000000000000
+  !!fixed mismatch!!: 0x0000000000000000 (expected fixed 0x00000111ff000000)
+id_aa64mmfr1_el1    : 0x0000000000000000
+S3_0_C0_C7_2        : 0x0000000000000000
+id_aa64pfr0_el1     : 0x0000000000110011
+id_aa64pfr1_el1     : 0x0000000000000000
+id_aa64dfr0_el1     : 0x0000000000000000
+S3_0_C0_C4_4        : 0x0000000000000000
+S3_0_C0_C4_5        : 0x0000000000000000
+midr_el1            : 0x00000000000f0000
+mpidr_el1           : 0x0000000080000000
+Remaining registers should fail
+id_mmfr0_el1        : 0x000000000000001f
+id_mmfr1_el1        : 0x0000000000000001
+id_mmfr2_el1        : 0x0000000000000001
+id_mmfr3_el1        : 0x0000000000000001
+mvfr0_el1           : 0x0000000000000000
+mvfr1_el1           : 0x0000000000000000
+Bit check failure or extra info leaked to user-space!
+[run-elf] engine=Tier-3 instructions=41218 syscalls=12
+
+=== sysregs (tier4, rc=1) ===
+Checking Counter registers
+ctr_el0             : 0x000000008444c004
+cntvct_el0          : 0x0000000000091997
+cntfrq_el0          : 0x000000003b9aca00
+Checking CPUID registers
+id_aa64isar0_el1    : 0x0000011110212120
+id_aa64isar1_el1    : 0x0010100000010000
+S3_0_C0_C6_2        : 0x0000000000000000
+id_aa64mmfr0_el1    : 0x0000000000000000
+  !!fixed mismatch!!: 0x0000000000000000 (expected fixed 0x00000111ff000000)
+id_aa64mmfr1_el1    : 0x0000000000000000
+S3_0_C0_C7_2        : 0x0000000000000000
+id_aa64pfr0_el1     : 0x0000000000110011
+id_aa64pfr1_el1     : 0x0000000000000000
+id_aa64dfr0_el1     : 0x0000000000000000
+S3_0_C0_C4_4        : 0x0000000000000000
+S3_0_C0_C4_5        : 0x0000000000000000
+midr_el1            : 0x00000000000f0000
+mpidr_el1           : 0x0000000080000000
+Remaining registers should fail
+id_mmfr0_el1        : 0x000000000000001f
+id_mmfr1_el1        : 0x0000000000000001
+id_mmfr2_el1        : 0x0000000000000001
+id_mmfr3_el1        : 0x0000000000000001
+mvfr0_el1           : 0x0000000000000000
+mvfr1_el1           : 0x0000000000000000
+Bit check failure or extra info leaked to user-space!
+[run-elf] engine=Tier-4 instructions=41218 syscalls=12
+
+=== test-2150 (interpreter, rc=0) ===
+[run-elf] engine=Interpreter instructions=720 syscalls=2
+
+=== test-2150 (tier3, rc=0) ===
+[run-elf] engine=Tier-3 instructions=720 syscalls=2
+
+=== test-2150 (tier4, rc=0) ===
+[run-elf] engine=Tier-4 instructions=720 syscalls=2
+
+=== test-2248 (interpreter, rc=0) ===
+[run-elf] engine=Interpreter instructions=732 syscalls=2
+
+=== test-2248 (tier3, rc=0) ===
+[run-elf] engine=Tier-3 instructions=732 syscalls=2
+
+=== test-2248 (tier4, rc=0) ===
+[run-elf] engine=Tier-4 instructions=732 syscalls=2
+
+=== test-2375 (interpreter, rc=0) ===
+[run-elf] engine=Interpreter instructions=717 syscalls=2
+
+=== test-2375 (tier3, rc=0) ===
+[run-elf] engine=Tier-3 instructions=717 syscalls=2
+
+=== test-2375 (tier4, rc=0) ===
+[run-elf] engine=Tier-4 instructions=717 syscalls=2
+
+=== test-aes (interpreter, rc=0) ===
+[run-elf] engine=Interpreter instructions=984 syscalls=2
+
+=== test-aes (tier3, rc=0) ===
+[run-elf] engine=Tier-3 instructions=984 syscalls=2
+
+=== test-aes (tier4, rc=0) ===
+[run-elf] engine=Tier-4 instructions=984 syscalls=2
+

@@ -1,0 +1,2 @@
+elf=webp_O3 cpu=interpreter rc=0 lines=57/57 common=57 wall_s=550.160 verdict=match instructions=14417547857
+stderr: [run-elf] engine=Interpreter instructions=14417547857 syscalls=1183|

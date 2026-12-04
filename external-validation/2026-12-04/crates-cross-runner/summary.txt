@@ -1,0 +1,51 @@
+ounce_core_sha: a5dad958addc5d09c76061cf0e87c026e3f0dd9c
+
+=== Crate cpufeatures-0.3.1 ===
+  host: rc=0 test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+  loongarch64-31e9acfeef11e2fb     interpreter  rc=0  test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+  loongarch64-31e9acfeef11e2fb     tier3        rc=0  test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+  loongarch64-31e9acfeef11e2fb     tier4        rc=0  test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+  x86-e8d343adbe2e56d9             interpreter  rc=0  test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+  x86-e8d343adbe2e56d9             tier3        rc=0  test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+  x86-e8d343adbe2e56d9             tier4        rc=0  test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+  aarch64-69eae83975fcfb1d         interpreter  rc=0  test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+  aarch64-69eae83975fcfb1d         tier3        rc=0  test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+  aarch64-69eae83975fcfb1d         tier4        rc=0  test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+  cpufeatures-a457e59eb71ab00c     interpreter  rc=0  test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+  cpufeatures-a457e59eb71ab00c     tier3        rc=0  test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+  cpufeatures-a457e59eb71ab00c     tier4        rc=0  test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+=== Crate fnv-1.0.7 ===
+  host: rc=0 test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.98s
+  fnv-bac567cf84d77c98             interpreter  rc=0  test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.05s
+  fnv-bac567cf84d77c98             tier3        rc=0  test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+  fnv-bac567cf84d77c98             tier4        rc=0  test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.28s
+=== Crate scopeguard-1.2.0 ===
+  host: rc=0 test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.87s
+  scopeguard-b57387c7f976b456      interpreter  rc=0  test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+  scopeguard-b57387c7f976b456      tier3        rc=0  test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+  scopeguard-b57387c7f976b456      tier4        rc=0  test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.33s
+  readme                           interpreter  rc=101  
+  readme                           tier3        rc=101  
+  readme                           tier4        rc=101  
+=== Crate subtle-2.6.1 ===
+  host: rc=0 test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.08s
+  subtle-881645e0aa2822b0          interpreter  rc=0  test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+  subtle-881645e0aa2822b0          tier3        rc=0  test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+  subtle-881645e0aa2822b0          tier4        rc=0  test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+  mod-8a48aa7d6f9f5a65             interpreter  rc=0  test result: ok. 28 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.27s
+  mod-8a48aa7d6f9f5a65             tier3        rc=0  test result: ok. 28 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.22s
+  mod-8a48aa7d6f9f5a65             tier4        rc=0  test result: ok. 28 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.94s
+=== Crate zeroize-1.9.0 ===
+  host: rc=0 test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+  zeroize_derive-9e0021e7e3823232  interpreter  rc=0  test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+  zeroize_derive-9e0021e7e3823232  tier3        rc=0  test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+  zeroize_derive-9e0021e7e3823232  tier4        rc=0  test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+  zeroize-17f9973ce00960cb         interpreter  rc=0  test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+  zeroize-17f9973ce00960cb         tier3        rc=0  test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+  zeroize-17f9973ce00960cb         tier4        rc=0  test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+  alloc-687ac4b45f57d306           interpreter  rc=0  test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+  alloc-687ac4b45f57d306           tier3        rc=0  test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+  alloc-687ac4b45f57d306           tier4        rc=0  test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.15s
+  zeroize-dce267ca0143b482         interpreter  rc=0  test result: ok. 16 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.08s
+  zeroize-dce267ca0143b482         tier3        rc=0  test result: ok. 16 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+  zeroize-dce267ca0143b482         tier4        rc=0  test result: ok. 16 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.48s
