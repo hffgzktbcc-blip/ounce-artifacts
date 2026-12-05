@@ -1,0 +1,1021 @@
+On-demand arm-routines (ubuntu-24.04-arm)	Set up job	﻿2026-12-05T06:06:40.4510425Z Current runner version: '2.338.2'
+On-demand arm-routines (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:40.4545814Z ##[group]Runner Image Provisioner
+On-demand arm-routines (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:40.4547597Z Hosted Compute Agent
+On-demand arm-routines (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:40.4548330Z Version: 20261111.635
+On-demand arm-routines (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:40.4549221Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+On-demand arm-routines (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:40.4549986Z Build Date: 2026-11-11T01:49:01Z
+On-demand arm-routines (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:40.4550694Z Worker ID: {4731bc48-1b37-4a1a-bd38-f90ce3f3a1eb}
+On-demand arm-routines (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:40.4551559Z Region: eastus2
+On-demand arm-routines (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:40.4552194Z Cloud: Azure
+On-demand arm-routines (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:40.4553430Z ##[endgroup]
+On-demand arm-routines (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:40.4555563Z ##[group]Operating System
+On-demand arm-routines (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:40.4556620Z Ubuntu
+On-demand arm-routines (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:40.4557396Z 24.04.5
+On-demand arm-routines (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:40.4558030Z LTS
+On-demand arm-routines (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:40.4558667Z ##[endgroup]
+On-demand arm-routines (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:40.4559376Z ##[group]Runner Image
+On-demand arm-routines (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:40.4560013Z Image: ubuntu-24.04-arm
+On-demand arm-routines (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:40.4560824Z Version: 20261129.199.1
+On-demand arm-routines (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:40.4562047Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24-arm64/20261129.199/images/ubuntu/Ubuntu2404-Arm64-Readme.md
+On-demand arm-routines (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:40.4564098Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24-arm64%2F20261129.199
+On-demand arm-routines (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:40.4565190Z ##[endgroup]
+On-demand arm-routines (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:40.4566711Z ##[group]GITHUB_TOKEN Permissions
+On-demand arm-routines (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:40.4570207Z Contents: read
+On-demand arm-routines (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:40.4570887Z Metadata: read
+On-demand arm-routines (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:40.4571458Z ##[endgroup]
+On-demand arm-routines (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:40.4574664Z Secret source: Actions
+On-demand arm-routines (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:40.4576832Z Cache mode: write
+On-demand arm-routines (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:40.4577851Z Prepare workflow directory
+On-demand arm-routines (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:40.5249944Z Prepare all required actions
+On-demand arm-routines (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:40.5331144Z Getting action download info
+On-demand arm-routines (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:40.7331096Z Download action repository 'actions/checkout@11d5960a326750d5838078e36cf38b85af677262' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+On-demand arm-routines (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:40.8364904Z Download action repository 'actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0' (SHA:6d4fd22b20465ccc0f7354476588e8df7c9ca0e0)
+On-demand arm-routines (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:40.9068283Z Download action repository 'dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca' (SHA:39008827e6b4319a349e9a42dfc90579dd25f1ca)
+On-demand arm-routines (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:41.0092182Z Download action repository 'Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0' (SHA:d1527c8f67ef9af357290475d4af4b0fab8f12e0)
+On-demand arm-routines (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:41.1852604Z Download action repository 'actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9' (SHA:cf430e030ddbb5b0abf93d22962f4752f3646cd9)
+On-demand arm-routines (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:41.4171097Z Complete job name: On-demand arm-routines (ubuntu-24.04-arm)
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	﻿2026-12-05T06:06:41.5189567Z ##[group]Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:41.5191452Z with:
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:41.5192160Z   persist-credentials: false
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:41.5192861Z   repository: hffgzktbcc-blip/ounce-core
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:41.5197211Z   token: ***
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:41.5197813Z   ssh-strict: true
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:41.5198530Z   ssh-user: git
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:41.5199105Z   clean: true
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:41.5199768Z   sparse-checkout-cone-mode: true
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:41.5200620Z   fetch-depth: 1
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:41.5201227Z   fetch-tags: false
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:41.5201825Z   show-progress: true
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:41.5202528Z   lfs: false
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:41.5203090Z   submodules: false
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:41.5203838Z   set-safe-directory: true
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:41.5204748Z   allow-unsafe-pr-checkout: false
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:41.5206547Z env:
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:41.5207401Z   CARGO_TERM_COLOR: always
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:41.5208050Z   TARGET: arm-routines
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:41.5208783Z   ENGINES: interpreter tier3 tier4
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:41.5209619Z   RUNNERS: linux-arm
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:41.5210228Z   OPT: O1
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:41.5210789Z   SGP4_TLE_URL: 
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:41.5211428Z   SGP4_TLE_SHA256: 
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:41.5212054Z ##[endgroup]
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:41.6210337Z Syncing repository: hffgzktbcc-blip/ounce-core
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:41.6213349Z ##[group]Getting Git version info
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:41.6214406Z Working directory is '/home/runner/work/ounce-core/ounce-core'
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:41.6217170Z [command]/usr/bin/git version
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:41.6266743Z git version 2.56.1
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:41.6288084Z ##[endgroup]
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:41.6303457Z Temporarily overriding HOME='/home/runner/work/_temp/df8b0e83-59f8-42a2-9337-62b1b5777606' before making global git config changes
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:41.6305826Z Adding repository directory to the temporary git global config as a safe directory
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:41.6308842Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/ounce-core/ounce-core
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:41.6353549Z Deleting the contents of '/home/runner/work/ounce-core/ounce-core'
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:41.6359233Z ##[group]Initializing the repository
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:41.6364365Z [command]/usr/bin/git init /home/runner/work/ounce-core/ounce-core
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:41.6489294Z hint: Using 'master' as the name for the initial branch. This default branch name
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:41.6491778Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:41.6493141Z hint: to use in all of your new repositories, which will suppress this warning,
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:41.6494211Z hint: call:
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:41.6494775Z hint:
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:41.6495536Z hint: 	git config --global init.defaultBranch <name>
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:41.6496598Z hint:
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:41.6497430Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:41.6498572Z hint: 'development'. The just-created branch can be renamed via this command:
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:41.6499427Z hint:
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:41.6500006Z hint: 	git branch -m <name>
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:41.6500734Z hint:
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:41.6501561Z hint: Disable this message with "git config set advice.defaultBranchName false"
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:41.6502923Z Initialized empty Git repository in /home/runner/work/ounce-core/ounce-core/.git/
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:41.6522941Z [command]/usr/bin/git remote add origin https://github.com/hffgzktbcc-blip/ounce-core
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:41.6579157Z ##[endgroup]
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:41.6581092Z ##[group]Disabling automatic garbage collection
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:41.6582062Z [command]/usr/bin/git config --local gc.auto 0
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:41.6610352Z ##[endgroup]
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:41.6611986Z ##[group]Setting up auth
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:41.6627773Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:41.6678595Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:41.7070588Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:41.7111555Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:41.7369963Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:41.7411626Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:41.7742556Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:41.7746719Z ##[endgroup]
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:41.7748119Z ##[group]Fetching the repository
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:41.7749884Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +bee80e4f766e58d80aa6e23a3ea33e757ccb9140:refs/remotes/origin/main
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:42.3518651Z From https://github.com/hffgzktbcc-blip/ounce-core
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:42.3519739Z  * [new ref]         bee80e4f766e58d80aa6e23a3ea33e757ccb9140 -> origin/main
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:42.3522003Z ##[endgroup]
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:42.3522993Z ##[group]Determining the checkout info
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:42.3524378Z ##[endgroup]
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:42.3531123Z [command]/usr/bin/git sparse-checkout disable
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:42.3579954Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:42.3614029Z ##[group]Checking out the ref
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:42.3618847Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:42.4690609Z Switched to a new branch 'main'
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:42.4692364Z branch 'main' set up to track 'origin/main'.
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:42.4700294Z ##[endgroup]
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:42.4745134Z [command]/usr/bin/git log -1 --format=%H
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:42.4774336Z bee80e4f766e58d80aa6e23a3ea33e757ccb9140
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:42.4789396Z ##[group]Removing auth
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:42.4790557Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:42.4825921Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:42.5071822Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:42.5107224Z http.https://github.com/.extraheader
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:42.5120640Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:42.5150913Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:42.5392529Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:42.5425596Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:42.5666471Z ##[endgroup]
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	﻿2026-12-05T06:06:42.5963051Z ##[group]Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-05T06:06:42.5963977Z with:
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-05T06:06:42.5964594Z   python-version: 3.12
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-05T06:06:42.5965039Z   check-latest: false
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-05T06:06:42.5968321Z   token: ***
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-05T06:06:42.5969015Z   mirror: https://raw.githubusercontent.com/actions/python-versions/main
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-05T06:06:42.5969604Z   update-environment: true
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-05T06:06:42.5970154Z   allow-prereleases: false
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-05T06:06:42.5970666Z   freethreaded: false
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-05T06:06:42.5971120Z env:
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-05T06:06:42.5971564Z   CARGO_TERM_COLOR: always
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-05T06:06:42.5971973Z   TARGET: arm-routines
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-05T06:06:42.5972381Z   ENGINES: interpreter tier3 tier4
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-05T06:06:42.5972981Z   RUNNERS: linux-arm
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-05T06:06:42.5973442Z   OPT: O1
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-05T06:06:42.5973855Z   SGP4_TLE_URL: 
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-05T06:06:42.5974253Z   SGP4_TLE_SHA256: 
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-05T06:06:42.5974643Z ##[endgroup]
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-05T06:06:42.7039611Z ##[group]Installed versions
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-05T06:06:42.7141309Z Successfully set up CPython (3.12.16)
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-05T06:06:42.7142826Z ##[endgroup]
+On-demand arm-routines (ubuntu-24.04-arm)	Resolve target	﻿2026-12-05T06:06:42.7309346Z ##[group]Run set -euo pipefail
+On-demand arm-routines (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:42.7310394Z ^[[36;1mset -euo pipefail^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:42.7310920Z ^[[36;1mcase "$TARGET" in^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:42.7311655Z ^[[36;1m  ''|*[!A-Za-z0-9._-]*) echo "::error::target must be a plain name (got '$TARGET')"; exit 1;;^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:42.7312260Z ^[[36;1mesac^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:42.7312700Z ^[[36;1mharness="$TARGET"^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:42.7313178Z ^[[36;1mif [ "${TARGET#harness-}" != "$TARGET" ]; then^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:42.7313900Z ^[[36;1m  harness="${TARGET#harness-}"  # harness-<name>: the harness even when a suite has the same name^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:42.7314613Z ^[[36;1m  kind=harness^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:42.7315082Z ^[[36;1melif [ -f "scripts/verify/$TARGET.sh" ]; then^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:42.7315582Z ^[[36;1m  kind=suite^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:42.7316413Z ^[[36;1melif [ "${TARGET#crate-}" != "$TARGET" ]; then^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:42.7317123Z ^[[36;1m  kind=suite  # crate-<name>: scripts/verify/crates.sh rejects names outside its table^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:42.7318456Z ^[[36;1melse^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:42.7318841Z ^[[36;1m  kind=harness^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:42.7319321Z ^[[36;1mfi^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:42.7320307Z ^[[36;1mif [ "$kind" = harness ] && ! python3 -c "import json,sys; d=json.load(open('docs/verify/differential.json')); h=d.get('harnesses', d); sys.exit(0 if any(x.get('name') == sys.argv[1] for x in h) else 1)" "$harness"; then^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:42.7321599Z ^[[36;1m  echo "::error::unknown target '$TARGET': not scripts/verify/$TARGET.sh and not a harness in docs/verify/differential.json"; exit 1^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:42.7322482Z ^[[36;1mfi^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:42.7322873Z ^[[36;1mfor e in $ENGINES; do^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:42.7323371Z ^[[36;1m  case "$e" in^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:42.7323847Z ^[[36;1m    interpreter|tier3|tier4) ;;^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:42.7324284Z ^[[36;1m    native)^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:42.7325105Z ^[[36;1m      if [ "$RUNNERS" != linux-arm ]; then echo "::error::engine 'native' runs only on an AArch64 Linux host; set runners=linux-arm (got '$RUNNERS')"; exit 1; fi^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:42.7326358Z ^[[36;1m      echo "NATIVE=1" >> "$GITHUB_ENV";;^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:42.7327078Z ^[[36;1m    *) echo "::error::unknown engine '$e'"; exit 1;;^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:42.7327570Z ^[[36;1m  esac^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:42.7327919Z ^[[36;1mdone^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:42.7328511Z ^[[36;1mevidence="$RUNNER_TEMP/ounce-dispatch-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:42.7329121Z ^[[36;1mmkdir -p "$evidence"^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:42.7329584Z ^[[36;1m{^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:42.7330024Z ^[[36;1m  echo "KIND=$kind"^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:42.7330463Z ^[[36;1m  echo "HARNESS=$harness"^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:42.7330996Z ^[[36;1m  echo "EVIDENCE_ROOT=$evidence"^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:42.7331485Z ^[[36;1m} >> "$GITHUB_ENV"^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:42.7332132Z ^[[36;1m# The bigtech suites build a native oracle with clang and POSIX tools, and blake3's oracle^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:42.7332993Z ^[[36;1m# needs an AArch64 host; windows-latest is x86-64, so only harness targets run there.^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:42.7333818Z ^[[36;1mif [ "$kind" = suite ] && [ "$RUNNER_OS" = Windows ]; then^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:42.7334755Z ^[[36;1m  echo "UNSUPPORTED=scripts/verify suites need clang, POSIX tools and an AArch64 native oracle; use linux-arm or macos-arm" >> "$GITHUB_ENV"^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:42.7335553Z ^[[36;1mfi^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:42.7336366Z ^[[36;1mecho "target=$TARGET kind=$kind os=$RUNNER_OS/$RUNNER_ARCH"^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:42.7392611Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+On-demand arm-routines (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:42.7393681Z env:
+On-demand arm-routines (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:42.7394118Z   CARGO_TERM_COLOR: always
+On-demand arm-routines (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:42.7394598Z   TARGET: arm-routines
+On-demand arm-routines (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:42.7395065Z   ENGINES: interpreter tier3 tier4
+On-demand arm-routines (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:42.7395494Z   RUNNERS: linux-arm
+On-demand arm-routines (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:42.7396257Z   OPT: O1
+On-demand arm-routines (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:42.7396680Z   SGP4_TLE_URL: 
+On-demand arm-routines (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:42.7397190Z   SGP4_TLE_SHA256: 
+On-demand arm-routines (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:42.7397664Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:42.7398996Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib/pkgconfig
+On-demand arm-routines (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:42.7399740Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:42.7400314Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:42.7400945Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:42.7401615Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib
+On-demand arm-routines (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:42.7402158Z ##[endgroup]
+On-demand arm-routines (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:42.7524452Z target=arm-routines kind=suite os=Linux/ARM64
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	﻿2026-12-05T06:06:42.7787150Z ##[group]Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.7788187Z with:
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.7788609Z   toolchain: stable
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.7789144Z env:
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.7789731Z   CARGO_TERM_COLOR: always
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.7790271Z   TARGET: arm-routines
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.7790767Z   ENGINES: interpreter tier3 tier4
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.7791225Z   RUNNERS: linux-arm
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.7792176Z   OPT: O1
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.7792597Z   SGP4_TLE_URL: 
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.7793054Z   SGP4_TLE_SHA256: 
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.7793548Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.7794178Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib/pkgconfig
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.7794909Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.7795489Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.7796535Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.7797444Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.7797962Z   KIND: suite
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.7798521Z   HARNESS: arm-routines
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.7799028Z   EVIDENCE_ROOT: /home/runner/work/_temp/ounce-dispatch-47487206207-1
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.7799642Z ##[endgroup]
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.7889922Z ##[start-action display=Parse toolchain version;id=__dtolnay_rust-toolchain.parse]
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.7941168Z ##[group]Run if [[ -z $toolchain ]]; then
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.7941855Z ^[[36;1mif [[ -z $toolchain ]]; then^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.7942714Z ^[[36;1m  # GitHub does not enforce `required: true` inputs itself. https://github.com/actions/runner/issues/1070^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.7943501Z ^[[36;1m  echo "'toolchain' is a required input" >&2^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.7943982Z ^[[36;1m  exit 1^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.7944707Z ^[[36;1melif [[ $toolchain =~ ^stable' '[0-9]+' '(year|month|week|day)s?' 'ago$ ]]; then^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.7945304Z ^[[36;1m  if [[ Linux == macOS ]]; then^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.7946450Z ^[[36;1m    echo "toolchain=1.$((($(date -v-$(sed 's/stable \([0-9]*\) \(.\).*/\1\2/' <<< $toolchain) +%s)/60/60/24-16569)/7/6))" >> $GITHUB_OUTPUT^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.7947214Z ^[[36;1m  else^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.7947786Z ^[[36;1m    echo "toolchain=1.$((($(date --date "${toolchain#stable }" +%s)/60/60/24-16569)/7/6))" >> $GITHUB_OUTPUT^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.7948594Z ^[[36;1m  fi^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.7949059Z ^[[36;1melif [[ $toolchain =~ ^stable' 'minus' '[0-9]+' 'releases?$ ]]; then^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.7949817Z ^[[36;1m  echo "toolchain=1.$((($(date +%s)/60/60/24-16569)/7/6-${toolchain//[^0-9]/}))" >> $GITHUB_OUTPUT^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.7950503Z ^[[36;1melif [[ $toolchain =~ ^1\.[0-9]+$ ]]; then^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.7951216Z ^[[36;1m  echo "toolchain=1.$((i=${toolchain#1.}, c=($(date +%s)/60/60/24-16569)/7/6, i+9*i*(10*i<=c)+90*i*(100*i<=c)))" >> $GITHUB_OUTPUT^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.7952002Z ^[[36;1melse^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.7952390Z ^[[36;1m  delimiter=EOF^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.7953030Z ^[[36;1m  while [[ $toolchain == *$delimiter* ]]; do delimiter+=_; done^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.7953751Z ^[[36;1m  printf 'toolchain<<%s\n%s\n%s\n' "$delimiter" "$toolchain" "$delimiter" >> $GITHUB_OUTPUT^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.7954369Z ^[[36;1mfi^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.7987834Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.7988681Z env:
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.7989125Z   CARGO_TERM_COLOR: always
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.7989597Z   TARGET: arm-routines
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.7990085Z   ENGINES: interpreter tier3 tier4
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.7990550Z   RUNNERS: linux-arm
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.7991026Z   OPT: O1
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.7991456Z   SGP4_TLE_URL: 
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.7991846Z   SGP4_TLE_SHA256: 
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.7992400Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.7993035Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib/pkgconfig
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.7993642Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.7994981Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.7995585Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.7996773Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.7997314Z   KIND: suite
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.7997658Z   HARNESS: arm-routines
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.7998665Z   EVIDENCE_ROOT: /home/runner/work/_temp/ounce-dispatch-47487206207-1
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.7999194Z   toolchain: stable
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.7999617Z ##[endgroup]
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8101364Z ##[end-action id=__dtolnay_rust-toolchain.parse;outcome=success;conclusion=success;duration_ms=20]
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8109745Z ##[start-action display=Set $CARGO_HOME;id=__dtolnay_rust-toolchain.__run]
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8148190Z ##[group]Run echo CARGO_HOME=${CARGO_HOME:-"$HOME/.cargo"} >> $GITHUB_ENV
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8149082Z ^[[36;1mecho CARGO_HOME=${CARGO_HOME:-"$HOME/.cargo"} >> $GITHUB_ENV^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8181603Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8182203Z env:
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8182696Z   CARGO_TERM_COLOR: always
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8183126Z   TARGET: arm-routines
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8183588Z   ENGINES: interpreter tier3 tier4
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8184095Z   RUNNERS: linux-arm
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8184488Z   OPT: O1
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8184870Z   SGP4_TLE_URL: 
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8185363Z   SGP4_TLE_SHA256: 
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8185925Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8186944Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib/pkgconfig
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8187571Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8188126Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8188775Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8189405Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8190007Z   KIND: suite
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8190462Z   HARNESS: arm-routines
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8190960Z   EVIDENCE_ROOT: /home/runner/work/_temp/ounce-dispatch-47487206207-1
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8191639Z ##[endgroup]
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8268440Z ##[end-action id=__dtolnay_rust-toolchain.__run;outcome=success;conclusion=success;duration_ms=15]
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8272938Z ##[start-action display=Install rustup if needed;id=__dtolnay_rust-toolchain.__run_2]
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8322024Z ##[group]Run if ! command -v rustup &>/dev/null; then
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8322727Z ^[[36;1mif ! command -v rustup &>/dev/null; then^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8323768Z ^[[36;1m  curl --proto '=https' --tlsv1.2 --retry 10 --retry-connrefused --location --silent --show-error --fail https://sh.rustup.rs | sh -s -- --default-toolchain none -y^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8324724Z ^[[36;1m  echo "$CARGO_HOME/bin" >> $GITHUB_PATH^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8325169Z ^[[36;1mfi^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8357304Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8358129Z env:
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8358651Z   CARGO_TERM_COLOR: always
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8359113Z   TARGET: arm-routines
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8359638Z   ENGINES: interpreter tier3 tier4
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8360069Z   RUNNERS: linux-arm
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8360498Z   OPT: O1
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8360907Z   SGP4_TLE_URL: 
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8361337Z   SGP4_TLE_SHA256: 
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8361885Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8362491Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib/pkgconfig
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8363094Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8363867Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8364448Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8365110Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8366597Z   KIND: suite
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8367021Z   HARNESS: arm-routines
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8367636Z   EVIDENCE_ROOT: /home/runner/work/_temp/ounce-dispatch-47487206207-1
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8368172Z   CARGO_HOME: /home/runner/.cargo
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8368653Z ##[endgroup]
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8444195Z ##[end-action id=__dtolnay_rust-toolchain.__run_2;outcome=success;conclusion=success;duration_ms=17]
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8449688Z ##[start-action display=Install rustup if needed on windows;id=__dtolnay_rust-toolchain.__run_3]
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8461729Z ##[end-action id=__dtolnay_rust-toolchain.__run_3;outcome=skipped;conclusion=skipped;duration_ms=0]
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8472038Z ##[start-action display=rustup toolchain install stable;id=__dtolnay_rust-toolchain.__run_4]
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8508294Z ##[group]Run set -f  # split targets and components on commas and whitespace, without glob expansion
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8509364Z ^[[36;1mset -f  # split targets and components on commas and whitespace, without glob expansion^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8510018Z ^[[36;1mflags=()^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8510576Z ^[[36;1mfor t in ${targets//,/ }; do flags+=(--target "$t"); done^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8511174Z ^[[36;1mfor c in ${components//,/ }; do flags+=(--component "$c"); done^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8511859Z ^[[36;1mif [[ $toolchain == nightly && -n $components ]]; then flags+=(--allow-downgrade); fi^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8512600Z ^[[36;1mlog=$(mktemp)^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8513051Z ^[[36;1mtrap 'rm -f "$log"' EXIT^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8513546Z ^[[36;1mfor attempt in 1 2 3 4 5; do^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8514308Z ^[[36;1m  if rustup toolchain install "$toolchain" "${flags[@]}" --profile minimal --no-self-update --force-non-host 2>&1 | tee "$log"; then^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8515051Z ^[[36;1m    break^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8515496Z ^[[36;1m  else^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8515883Z ^[[36;1m    status=$?^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8516923Z ^[[36;1m  fi^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8517444Z ^[[36;1m  if [[ $attempt == 5 ]] || ! grep -Fq 'checksum failed for ' "$log" \^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8518247Z ^[[36;1m      || ! grep -Fq 'this is likely due to an ongoing update of the official release server' "$log"; then^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8519026Z ^[[36;1m    exit "$status"^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8519486Z ^[[36;1m  fi^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8520062Z ^[[36;1m  echo "Retrying rustup toolchain install in 30 seconds (retry $attempt of 4)" >&2^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8520713Z ^[[36;1m  sleep 30^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8521089Z ^[[36;1mdone^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8553693Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8554484Z env:
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8554900Z   CARGO_TERM_COLOR: always
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8555363Z   TARGET: arm-routines
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8556329Z   ENGINES: interpreter tier3 tier4
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8556838Z   RUNNERS: linux-arm
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8557306Z   OPT: O1
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8557695Z   SGP4_TLE_URL: 
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8558074Z   SGP4_TLE_SHA256: 
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8558697Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8559327Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib/pkgconfig
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8559939Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8560597Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8561220Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8561927Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8562450Z   KIND: suite
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8562828Z   HARNESS: arm-routines
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8563405Z   EVIDENCE_ROOT: /home/runner/work/_temp/ounce-dispatch-47487206207-1
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8563950Z   CARGO_HOME: /home/runner/.cargo
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8564469Z   toolchain: stable
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8564851Z   targets: 
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8565189Z   components: 
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8565668Z   RUSTUP_PERMIT_COPY_RENAME: 1
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:42.8566486Z ##[endgroup]
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.0408450Z info: syncing channel updates for stable-aarch64-unknown-linux-gnu
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.1134924Z 
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.1211012Z   stable-aarch64-unknown-linux-gnu unchanged - rustc 1.100.1 (20ddd0171 2026-11-25)
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.1211753Z 
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.1259649Z ##[end-action id=__dtolnay_rust-toolchain.__run_4;outcome=success;conclusion=success;duration_ms=278]
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.1268635Z ##[start-action display=rustup default stable;id=__dtolnay_rust-toolchain.__run_5]
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.1301516Z ##[group]Run rustup default "$toolchain" --force-non-host
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.1302099Z ^[[36;1mrustup default "$toolchain" --force-non-host^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.1333352Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.1333847Z env:
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.1334408Z   CARGO_TERM_COLOR: always
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.1334776Z   TARGET: arm-routines
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.1335181Z   ENGINES: interpreter tier3 tier4
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.1335598Z   RUNNERS: linux-arm
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.1336208Z   OPT: O1
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.1336677Z   SGP4_TLE_URL: 
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.1337038Z   SGP4_TLE_SHA256: 
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.1337422Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.1338130Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib/pkgconfig
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.1338672Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.1339266Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.1339768Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.1340256Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.1340811Z   KIND: suite
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.1341121Z   HARNESS: arm-routines
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.1341599Z   EVIDENCE_ROOT: /home/runner/work/_temp/ounce-dispatch-47487206207-1
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.1342072Z   CARGO_HOME: /home/runner/.cargo
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.1342414Z   toolchain: stable
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.1342867Z ##[endgroup]
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.1446298Z info: using existing install for stable-aarch64-unknown-linux-gnu
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.1456603Z info: default toolchain set to stable-aarch64-unknown-linux-gnu
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.1457130Z 
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.1533683Z   stable-aarch64-unknown-linux-gnu unchanged - rustc 1.100.1 (20ddd0171 2026-11-25)
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.1534285Z 
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.1553741Z ##[end-action id=__dtolnay_rust-toolchain.__run_5;outcome=success;conclusion=success;duration_ms=28]
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.1560227Z ##[start-action display=Create cachekey;id=__dtolnay_rust-toolchain.rustc-version]
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.1594828Z ##[group]Run DATE=$(rustc +"$toolchain" --version --verbose | sed -ne 's/^commit-date: \(20[0-9][0-9]\)-\([01][0-9]\)-\([0-3][0-9]\)$/\1\2\3/p')
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.1595903Z ^[[36;1mDATE=$(rustc +"$toolchain" --version --verbose | sed -ne 's/^commit-date: \(20[0-9][0-9]\)-\([01][0-9]\)-\([0-3][0-9]\)$/\1\2\3/p')^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.1597347Z ^[[36;1mHASH=$(rustc +"$toolchain" --version --verbose | sed -ne 's/^commit-hash: //p')^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.1598098Z ^[[36;1mecho "cachekey=$(echo $DATE$HASH | head -c12)" >> $GITHUB_OUTPUT^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.1631024Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.1631576Z env:
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.1632197Z   CARGO_TERM_COLOR: always
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.1632564Z   TARGET: arm-routines
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.1632958Z   ENGINES: interpreter tier3 tier4
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.1633410Z   RUNNERS: linux-arm
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.1633754Z   OPT: O1
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.1634123Z   SGP4_TLE_URL: 
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.1634605Z   SGP4_TLE_SHA256: 
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.1634990Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.1635632Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib/pkgconfig
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.1636414Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.1637061Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.1638048Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.1638558Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.1639056Z   KIND: suite
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.1639384Z   HARNESS: arm-routines
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.1639898Z   EVIDENCE_ROOT: /home/runner/work/_temp/ounce-dispatch-47487206207-1
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.1640384Z   CARGO_HOME: /home/runner/.cargo
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.1641009Z   toolchain: stable
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.1641424Z ##[endgroup]
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2021044Z ##[end-action id=__dtolnay_rust-toolchain.rustc-version;outcome=success;conclusion=success;duration_ms=45]
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2025492Z ##[start-action display=Disable incremental compilation;id=__dtolnay_rust-toolchain.__run_6]
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2057620Z ##[group]Run if [ -z "${CARGO_INCREMENTAL+set}" ]; then
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2058166Z ^[[36;1mif [ -z "${CARGO_INCREMENTAL+set}" ]; then^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2058678Z ^[[36;1m  echo CARGO_INCREMENTAL=0 >> $GITHUB_ENV^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2059158Z ^[[36;1mfi^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2090484Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2090970Z env:
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2091396Z   CARGO_TERM_COLOR: always
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2091781Z   TARGET: arm-routines
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2092113Z   ENGINES: interpreter tier3 tier4
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2092542Z   RUNNERS: linux-arm
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2093159Z   OPT: O1
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2093550Z   SGP4_TLE_URL: 
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2093970Z   SGP4_TLE_SHA256: 
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2094485Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2095075Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib/pkgconfig
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2095594Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2096347Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2096931Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2097475Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2097980Z   KIND: suite
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2098309Z   HARNESS: arm-routines
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2098783Z   EVIDENCE_ROOT: /home/runner/work/_temp/ounce-dispatch-47487206207-1
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2099320Z   CARGO_HOME: /home/runner/.cargo
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2099675Z ##[endgroup]
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2171611Z ##[end-action id=__dtolnay_rust-toolchain.__run_6;outcome=success;conclusion=success;duration_ms=14]
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2175645Z ##[start-action display=Enable colors in Cargo output;id=__dtolnay_rust-toolchain.__run_7]
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2208438Z ##[group]Run if [ -z "${CARGO_TERM_COLOR+set}" ]; then
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2209009Z ^[[36;1mif [ -z "${CARGO_TERM_COLOR+set}" ]; then^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2209459Z ^[[36;1m  echo CARGO_TERM_COLOR=always >> $GITHUB_ENV^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2209998Z ^[[36;1mfi^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2242052Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2242616Z env:
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2243126Z   CARGO_TERM_COLOR: always
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2243493Z   TARGET: arm-routines
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2243836Z   ENGINES: interpreter tier3 tier4
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2244263Z   RUNNERS: linux-arm
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2244577Z   OPT: O1
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2244939Z   SGP4_TLE_URL: 
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2245354Z   SGP4_TLE_SHA256: 
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2245743Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2246794Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib/pkgconfig
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2247410Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2247939Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2248512Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2249014Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2249517Z   KIND: suite
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2249855Z   HARNESS: arm-routines
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2250783Z   EVIDENCE_ROOT: /home/runner/work/_temp/ounce-dispatch-47487206207-1
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2251368Z   CARGO_HOME: /home/runner/.cargo
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2251766Z   CARGO_INCREMENTAL: 0
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2252151Z ##[endgroup]
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2325372Z ##[end-action id=__dtolnay_rust-toolchain.__run_7;outcome=success;conclusion=success;duration_ms=14]
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2474277Z ##[start-action display=Enable Cargo sparse registry;id=__dtolnay_rust-toolchain.__run_8]
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2504060Z ##[group]Run # implemented in 1.66, stabilized in 1.68, made default in 1.70
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2504635Z ^[[36;1m# implemented in 1.66, stabilized in 1.68, made default in 1.70^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2505342Z ^[[36;1mif [ -z "${CARGO_REGISTRIES_CRATES_IO_PROTOCOL+set}" -o -f "/home/runner/work/_temp"/.implicit_cargo_registries_crates_io_protocol ]; then^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2506319Z ^[[36;1m  if rustc +"$toolchain" --version --verbose | grep -q '^release: 1\.6[89]\.'; then^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2506951Z ^[[36;1m    touch "/home/runner/work/_temp"/.implicit_cargo_registries_crates_io_protocol || true^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2507503Z ^[[36;1m    echo CARGO_REGISTRIES_CRATES_IO_PROTOCOL=sparse >> $GITHUB_ENV^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2508031Z ^[[36;1m  elif rustc +"$toolchain" --version --verbose | grep -q '^release: 1\.6[67]\.'; then^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2508629Z ^[[36;1m    touch "/home/runner/work/_temp"/.implicit_cargo_registries_crates_io_protocol || true^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2509180Z ^[[36;1m    echo CARGO_REGISTRIES_CRATES_IO_PROTOCOL=git >> $GITHUB_ENV^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2509545Z ^[[36;1m  fi^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2509746Z ^[[36;1mfi^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2541231Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2541621Z env:
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2541842Z   CARGO_TERM_COLOR: always
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2542095Z   TARGET: arm-routines
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2542336Z   ENGINES: interpreter tier3 tier4
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2542603Z   RUNNERS: linux-arm
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2542838Z   OPT: O1
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2543040Z   SGP4_TLE_URL: 
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2543252Z   SGP4_TLE_SHA256: 
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2543541Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2543982Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib/pkgconfig
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2544426Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2544959Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2545372Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2545780Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2546453Z   KIND: suite
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2546691Z   HARNESS: arm-routines
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2547015Z   EVIDENCE_ROOT: /home/runner/work/_temp/ounce-dispatch-47487206207-1
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2547390Z   CARGO_HOME: /home/runner/.cargo
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2547648Z   CARGO_INCREMENTAL: 0
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2547891Z   toolchain: stable
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2548103Z ##[endgroup]
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2860260Z ##[end-action id=__dtolnay_rust-toolchain.__run_8;outcome=success;conclusion=success;duration_ms=38]
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2864937Z ##[start-action display=Work around spurious network errors in curl 8.0;id=__dtolnay_rust-toolchain.__run_9]
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2891072Z ##[group]Run # https://rust-lang.zulipchat.com/#narrow/stream/246057-t-cargo/topic/timeout.20investigation
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2891893Z ^[[36;1m# https://rust-lang.zulipchat.com/#narrow/stream/246057-t-cargo/topic/timeout.20investigation^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2892530Z ^[[36;1mif rustc +"$toolchain" --version --verbose | grep -q '^release: 1\.7[01]\.'; then^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2893015Z ^[[36;1m  echo CARGO_HTTP_MULTIPLEXING=false >> $GITHUB_ENV^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2893341Z ^[[36;1mfi^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2924261Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2924652Z env:
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2924874Z   CARGO_TERM_COLOR: always
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2925491Z   TARGET: arm-routines
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2925745Z   ENGINES: interpreter tier3 tier4
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2926287Z   RUNNERS: linux-arm
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2926535Z   OPT: O1
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2926730Z   SGP4_TLE_URL: 
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2926943Z   SGP4_TLE_SHA256: 
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2927231Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2927950Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib/pkgconfig
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2928395Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2928799Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2929199Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2929614Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2929955Z   KIND: suite
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2930165Z   HARNESS: arm-routines
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2930491Z   EVIDENCE_ROOT: /home/runner/work/_temp/ounce-dispatch-47487206207-1
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2930884Z   CARGO_HOME: /home/runner/.cargo
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2931150Z   CARGO_INCREMENTAL: 0
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2931381Z   toolchain: stable
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.2931597Z ##[endgroup]
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.3121710Z ##[end-action id=__dtolnay_rust-toolchain.__run_9;outcome=success;conclusion=success;duration_ms=25]
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.3128084Z ##[start-action display=rustc +stable --version --verbose;id=__dtolnay_rust-toolchain.__run_10]
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.3153090Z ##[group]Run rustc +"$toolchain" --version --verbose
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.3153523Z ^[[36;1mrustc +"$toolchain" --version --verbose^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.3183712Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.3184097Z env:
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.3184319Z   CARGO_TERM_COLOR: always
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.3184566Z   TARGET: arm-routines
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.3184813Z   ENGINES: interpreter tier3 tier4
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.3185073Z   RUNNERS: linux-arm
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.3185316Z   OPT: O1
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.3185509Z   SGP4_TLE_URL: 
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.3185719Z   SGP4_TLE_SHA256: 
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.3186319Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.3186810Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib/pkgconfig
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.3187267Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.3187693Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.3188097Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.3188506Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.3188843Z   KIND: suite
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.3189052Z   HARNESS: arm-routines
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.3189378Z   EVIDENCE_ROOT: /home/runner/work/_temp/ounce-dispatch-47487206207-1
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.3189755Z   CARGO_HOME: /home/runner/.cargo
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.3190063Z   CARGO_INCREMENTAL: 0
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.3190316Z   toolchain: stable
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.3190530Z ##[endgroup]
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.3351309Z rustc 1.100.1 (20ddd0171 2026-11-25)
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.3351819Z binary: rustc
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.3352130Z commit-hash: 20ddd01716a87c0fcf06ae4752d85a4abc15bcdf
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.3352465Z commit-date: 2026-11-25
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.3352762Z host: aarch64-unknown-linux-gnu
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.3353024Z release: 1.100.1
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.3353303Z LLVM version: 23.1.5
+On-demand arm-routines (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:43.3375413Z ##[end-action id=__dtolnay_rust-toolchain.__run_10;outcome=success;conclusion=success;duration_ms=24]
+On-demand arm-routines (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	﻿2026-12-05T06:06:43.3495481Z ##[group]Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0
+On-demand arm-routines (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:43.3496266Z with:
+On-demand arm-routines (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:43.3496521Z   shared-key: dispatch-native-jit
+On-demand arm-routines (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:43.3496791Z   prefix-key: v0-rust
+On-demand arm-routines (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:43.3497025Z   add-job-id-key: true
+On-demand arm-routines (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:43.3497284Z   add-rust-environment-hash-key: true
+On-demand arm-routines (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:43.3497569Z   cache-targets: true
+On-demand arm-routines (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:43.3497807Z   cache-all-crates: false
+On-demand arm-routines (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:43.3498059Z   cache-workspace-crates: false
+On-demand arm-routines (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:43.3498317Z   save-if: true
+On-demand arm-routines (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:43.3498538Z   cache-provider: github
+On-demand arm-routines (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:43.3498774Z   cache-bin: true
+On-demand arm-routines (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:43.3498994Z   lookup-only: false
+On-demand arm-routines (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:43.3499217Z   cmd-format: {0}
+On-demand arm-routines (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:43.3499424Z env:
+On-demand arm-routines (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:43.3499964Z   CARGO_TERM_COLOR: always
+On-demand arm-routines (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:43.3500221Z   TARGET: arm-routines
+On-demand arm-routines (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:43.3500461Z   ENGINES: interpreter tier3 tier4
+On-demand arm-routines (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:43.3500723Z   RUNNERS: linux-arm
+On-demand arm-routines (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:43.3500997Z   OPT: O1
+On-demand arm-routines (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:43.3501191Z   SGP4_TLE_URL: 
+On-demand arm-routines (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:43.3501404Z   SGP4_TLE_SHA256: 
+On-demand arm-routines (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:43.3501692Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:43.3502135Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib/pkgconfig
+On-demand arm-routines (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:43.3502580Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:43.3502982Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:43.3503387Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:43.3503798Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib
+On-demand arm-routines (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:43.3504144Z   KIND: suite
+On-demand arm-routines (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:43.3504359Z   HARNESS: arm-routines
+On-demand arm-routines (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:43.3504688Z   EVIDENCE_ROOT: /home/runner/work/_temp/ounce-dispatch-47487206207-1
+On-demand arm-routines (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:43.3505083Z   CARGO_HOME: /home/runner/.cargo
+On-demand arm-routines (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:43.3505352Z   CARGO_INCREMENTAL: 0
+On-demand arm-routines (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:43.3505578Z ##[endgroup]
+On-demand arm-routines (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:43.7424981Z ##[group]Cache Configuration
+On-demand arm-routines (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:43.7425494Z Cache Provider:
+On-demand arm-routines (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:43.7425733Z     github
+On-demand arm-routines (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:43.7426160Z Workspaces:
+On-demand arm-routines (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:43.7426456Z     /home/runner/work/ounce-core/ounce-core
+On-demand arm-routines (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:43.7426750Z Cache Paths:
+On-demand arm-routines (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:43.7426980Z     /home/runner/.cargo/bin
+On-demand arm-routines (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:43.7427259Z     /home/runner/.cargo/.crates.toml
+On-demand arm-routines (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:43.7427732Z     /home/runner/.cargo/.crates2.json
+On-demand arm-routines (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:43.7428021Z     /home/runner/.cargo/registry
+On-demand arm-routines (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:43.7428313Z     /home/runner/.cargo/git
+On-demand arm-routines (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:43.7428609Z     /home/runner/work/ounce-core/ounce-core/target
+On-demand arm-routines (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:43.7428917Z Restore Key:
+On-demand arm-routines (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:43.7429202Z     v0-rust-dispatch-native-jit-Linux-arm64-e3140d2f
+On-demand arm-routines (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:43.7429599Z Cache Key:
+On-demand arm-routines (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:43.7429954Z     v0-rust-dispatch-native-jit-Linux-arm64-e3140d2f-d4396b6b
+On-demand arm-routines (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:43.7430319Z .. Prefix:
+On-demand arm-routines (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:43.7430582Z   - v0-rust-dispatch-native-jit-Linux-arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:43.7430916Z .. Environment considered:
+On-demand arm-routines (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:43.7431172Z   - Rust Versions:
+On-demand arm-routines (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:43.7431533Z     - 1.100.1 aarch64-unknown-linux-gnu 20ddd01716a87c0fcf06ae4752d85a4abc15bcdf
+On-demand arm-routines (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:43.7431932Z   - CARGO_HOME
+On-demand arm-routines (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:43.7432170Z   - CARGO_INCREMENTAL
+On-demand arm-routines (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:43.7432415Z   - CARGO_TERM_COLOR
+On-demand arm-routines (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:43.7432655Z .. Lockfiles considered:
+On-demand arm-routines (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:43.7432975Z   - /home/runner/work/ounce-core/ounce-core/Cargo.lock
+On-demand arm-routines (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:43.7433367Z   - /home/runner/work/ounce-core/ounce-core/Cargo.toml
+On-demand arm-routines (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:43.7433831Z   - /home/runner/work/ounce-core/ounce-core/crates/ounce-nce/Cargo.toml
+On-demand arm-routines (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:43.7434375Z   - /home/runner/work/ounce-core/ounce-core/crates/ounce-recompiler/Cargo.toml
+On-demand arm-routines (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:43.7435084Z ##[endgroup]
+On-demand arm-routines (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:43.7435232Z 
+On-demand arm-routines (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:43.7435342Z ... Restoring cache ...
+On-demand arm-routines (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:43.8177621Z Cache hit for restore-key: v0-rust-dispatch-native-jit-Linux-arm64-e3140d2f-8412efd8
+On-demand arm-routines (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:44.4338219Z Received 102256146 of 102256146 (100.0%), 172.3 MBs/sec
+On-demand arm-routines (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:44.4339231Z Cache Size: ~98 MB (102256146 B)
+On-demand arm-routines (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:44.4407569Z [command]/usr/bin/tar -xf /home/runner/work/_temp/1389157a-bd55-40d9-8f9d-83a245882db3/cache.tzst -P -C /home/runner/work/ounce-core/ounce-core --use-compress-program unzstd
+On-demand arm-routines (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:44.8567750Z Cache restored successfully
+On-demand arm-routines (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:44.8611257Z Restored from cache key "v0-rust-dispatch-native-jit-Linux-arm64-e3140d2f-8412efd8" full match: false.
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	﻿2026-12-05T06:06:44.8858843Z ##[group]Run set -euo pipefail
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:44.8859249Z ^[[36;1mset -euo pipefail^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:44.8859514Z ^[[36;1mpython3 -m pip install ziglang==0.17.1^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:44.8860004Z ^[[36;1mzig=$(python3 -c "import os, ziglang; print(os.path.join(os.path.dirname(ziglang.__file__), 'zig'))")^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:44.8860894Z ^[[36;1mecho "ZIG=$zig" >> "$GITHUB_ENV"^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:44.8861171Z ^[[36;1mif [ "$RUNNER_OS" = Linux ]; then^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:44.8861440Z ^[[36;1m  sudo apt-get update -q^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:44.8861723Z ^[[36;1m  sudo apt-get install -y -q clang qemu-user^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:44.8862002Z ^[[36;1mfi^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:44.8894778Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:44.8895172Z env:
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:44.8895366Z   CARGO_TERM_COLOR: always
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:44.8895585Z   TARGET: arm-routines
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:44.8895810Z   ENGINES: interpreter tier3 tier4
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:44.8896330Z   RUNNERS: linux-arm
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:44.8896525Z   OPT: O1
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:44.8896775Z   SGP4_TLE_URL: 
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:44.8896956Z   SGP4_TLE_SHA256: 
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:44.8897229Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:44.8897670Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib/pkgconfig
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:44.8898101Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:44.8898490Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:44.8898869Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:44.8899254Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:44.8899621Z   KIND: suite
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:44.8899836Z   HARNESS: arm-routines
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:44.8900136Z   EVIDENCE_ROOT: /home/runner/work/_temp/ounce-dispatch-47487206207-1
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:44.8900490Z   CARGO_HOME: /home/runner/.cargo
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:44.8900726Z   CARGO_INCREMENTAL: 0
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:44.8900933Z   CACHE_ON_FAILURE: false
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:44.8901159Z ##[endgroup]
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:45.6901907Z Collecting ziglang==0.17.1
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:45.7645540Z   Downloading ziglang-0.17.1-py3-none-manylinux_2_17_aarch64.manylinux2014_aarch64.musllinux_1_1_aarch64.whl.metadata (3.2 kB)
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:45.7775628Z Downloading ziglang-0.17.1-py3-none-manylinux_2_17_aarch64.manylinux2014_aarch64.musllinux_1_1_aarch64.whl (98.1 MB)
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:46.9260218Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 98.1/98.1 MB 87.9 MB/s  0:00:01
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:47.2035342Z Installing collected packages: ziglang
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:49.9569596Z Successfully installed ziglang-0.17.1
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:50.1314470Z Get:1 https://packages.microsoft.com/ubuntu/24.04/prod noble InRelease [3600 B]
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:50.1931849Z Get:2 https://packages.microsoft.com/ubuntu/24.04/prod noble/main arm64 Packages [825 kB]
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:50.2118113Z Get:3 https://packages.microsoft.com/ubuntu/24.04/prod noble/main amd64 Packages [903 kB]
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:50.3126245Z Hit:4 http://ports.ubuntu.com/ubuntu-ports noble InRelease
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:50.3305171Z Get:5 http://ports.ubuntu.com/ubuntu-ports noble-updates InRelease [126 kB]
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:50.4069687Z Get:6 http://ports.ubuntu.com/ubuntu-ports noble-backports InRelease [126 kB]
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:50.4368123Z Get:7 http://ports.ubuntu.com/ubuntu-ports noble-security InRelease [126 kB]
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:50.4654455Z Get:8 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 Packages [1612 kB]
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:50.5459186Z Get:9 http://ports.ubuntu.com/ubuntu-ports noble-updates/main Translation-en [326 kB]
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:50.5660957Z Get:10 http://ports.ubuntu.com/ubuntu-ports noble-updates/universe arm64 Packages [1791 kB]
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:50.5977614Z Get:11 http://ports.ubuntu.com/ubuntu-ports noble-updates/universe Translation-en [348 kB]
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:50.6173977Z Get:12 http://ports.ubuntu.com/ubuntu-ports noble-updates/restricted arm64 Packages [3098 kB]
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:50.6543437Z Get:13 http://ports.ubuntu.com/ubuntu-ports noble-updates/restricted Translation-en [470 kB]
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:50.6743627Z Get:14 http://ports.ubuntu.com/ubuntu-ports noble-updates/multiverse arm64 Packages [101 kB]
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:50.6927134Z Get:15 http://ports.ubuntu.com/ubuntu-ports noble-updates/multiverse Translation-en [15.1 kB]
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:50.7164024Z Get:16 http://ports.ubuntu.com/ubuntu-ports noble-security/main arm64 Packages [1337 kB]
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:50.7343825Z Get:17 http://ports.ubuntu.com/ubuntu-ports noble-security/main Translation-en [250 kB]
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:50.8109422Z Get:18 http://ports.ubuntu.com/ubuntu-ports noble-security/universe arm64 Packages [1349 kB]
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:50.8344875Z Get:19 http://ports.ubuntu.com/ubuntu-ports noble-security/universe Translation-en [257 kB]
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:50.8539550Z Get:20 http://ports.ubuntu.com/ubuntu-ports noble-security/restricted arm64 Packages [2904 kB]
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:50.8829728Z Get:21 http://ports.ubuntu.com/ubuntu-ports noble-security/restricted Translation-en [435 kB]
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:50.9028116Z Get:22 http://ports.ubuntu.com/ubuntu-ports noble-security/multiverse arm64 Packages [97.2 kB]
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:50.9212357Z Get:23 http://ports.ubuntu.com/ubuntu-ports noble-security/multiverse Translation-en [13.2 kB]
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:55.5703951Z Fetched 16.5 MB in 2s (10.8 MB/s)
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:57.5466997Z Reading package lists...
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:57.5849035Z Reading package lists...
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:58.0125191Z Building dependency tree...
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:58.0133694Z Reading state information...
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:58.4914221Z The following additional packages will be installed:
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:58.4914646Z   qemu-user-binfmt
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:58.5197023Z The following NEW packages will be installed:
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:58.5208383Z   clang qemu-user qemu-user-binfmt
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:58.6730285Z 0 upgraded, 3 newly installed, 0 to remove and 56 not upgraded.
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:58.6730744Z Need to get 12.0 MB of archives.
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:58.6731062Z After this operation, 103 MB of additional disk space will be used.
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:58.6731651Z Get:1 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 clang arm64 1:18.0-59~exp2 [5854 B]
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:58.6911694Z Get:2 http://ports.ubuntu.com/ubuntu-ports noble-updates/universe arm64 qemu-user arm64 1:8.2.2+ds-0ubuntu1.20 [12.0 MB]
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:58.8936859Z Get:3 http://ports.ubuntu.com/ubuntu-ports noble-updates/universe arm64 qemu-user-binfmt arm64 1:8.2.2+ds-0ubuntu1.20 [3668 B]
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:59.2043887Z Fetched 12.0 MB in 0s (33.6 MB/s)
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:59.2377642Z Selecting previously unselected package clang.
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:59.2585612Z (Reading database ... 
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:59.2586136Z (Reading database ... 5%
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:59.2586377Z (Reading database ... 10%
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:59.2586592Z (Reading database ... 15%
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:59.2586799Z (Reading database ... 20%
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:59.2587672Z (Reading database ... 25%
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:59.2587892Z (Reading database ... 30%
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:59.2588152Z (Reading database ... 35%
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:59.2588361Z (Reading database ... 40%
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:59.2588570Z (Reading database ... 45%
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:59.2588775Z (Reading database ... 50%
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:59.2743989Z (Reading database ... 55%
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:59.3741420Z (Reading database ... 60%
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:59.5785203Z (Reading database ... 65%
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:59.7693643Z (Reading database ... 70%
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:59.9010445Z (Reading database ... 75%
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:00.0704530Z (Reading database ... 80%
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:00.2887943Z (Reading database ... 85%
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:00.7788976Z (Reading database ... 90%
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:00.9351055Z (Reading database ... 95%
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:00.9351423Z (Reading database ... 100%
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:00.9351740Z (Reading database ... 219969 files and directories currently installed.)
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:00.9403791Z Preparing to unpack .../clang_1%3a18.0-59~exp2_arm64.deb ...
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:01.0092484Z Unpacking clang (1:18.0-59~exp2) ...
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:01.5775408Z Selecting previously unselected package qemu-user.
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:01.5889144Z Preparing to unpack .../qemu-user_1%3a8.2.2+ds-0ubuntu1.20_arm64.deb ...
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:01.6165078Z Unpacking qemu-user (1:8.2.2+ds-0ubuntu1.20) ...
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:02.2046481Z Selecting previously unselected package qemu-user-binfmt.
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:02.2163377Z Preparing to unpack .../qemu-user-binfmt_1%3a8.2.2+ds-0ubuntu1.20_arm64.deb ...
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:02.2242576Z Unpacking qemu-user-binfmt (1:8.2.2+ds-0ubuntu1.20) ...
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:02.3410445Z Setting up qemu-user (1:8.2.2+ds-0ubuntu1.20) ...
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:02.3478989Z Setting up clang (1:18.0-59~exp2) ...
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:02.3939078Z Setting up qemu-user-binfmt (1:8.2.2+ds-0ubuntu1.20) ...
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:02.4138698Z Processing triggers for man-db (2.12.0-4build2) ...
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:02.4193073Z Not building database; man-db/auto-update is not 'true'.
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:02.4249748Z Processing triggers for systemd (255.4-1ubuntu8.19) ...
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:05.5313708Z 
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:05.5314378Z Running kernel seems to be up-to-date.
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:05.5314621Z 
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:05.5314716Z No services need to be restarted.
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:05.5314926Z 
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:05.5315038Z No containers need to be restarted.
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:05.5315206Z 
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:05.5315319Z No user sessions are running outdated binaries.
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:05.5315522Z 
+On-demand arm-routines (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:05.5315707Z No VM guests are running outdated hypervisor (qemu) binaries on this host.
+On-demand arm-routines (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	﻿2026-12-05T06:07:07.4027260Z ##[group]Run set -euo pipefail
+On-demand arm-routines (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:07.4027676Z ^[[36;1mset -euo pipefail^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:07.4027904Z ^[[36;1mfeatures=native-jit^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:07.4028196Z ^[[36;1mif [ "${NATIVE:-}" = 1 ]; then features="nce native-jit"; fi^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:07.4028587Z ^[[36;1mcargo build --release --locked --features "$features"^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:07.4060496Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+On-demand arm-routines (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:07.4060861Z env:
+On-demand arm-routines (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:07.4061039Z   CARGO_TERM_COLOR: always
+On-demand arm-routines (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:07.4061265Z   TARGET: arm-routines
+On-demand arm-routines (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:07.4061490Z   ENGINES: interpreter tier3 tier4
+On-demand arm-routines (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:07.4061720Z   RUNNERS: linux-arm
+On-demand arm-routines (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:07.4061930Z   OPT: O1
+On-demand arm-routines (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:07.4062088Z   SGP4_TLE_URL: 
+On-demand arm-routines (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:07.4062273Z   SGP4_TLE_SHA256: 
+On-demand arm-routines (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:07.4062533Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:07.4062948Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib/pkgconfig
+On-demand arm-routines (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:07.4063421Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:07.4063786Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:07.4064158Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:07.4064539Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib
+On-demand arm-routines (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:07.4064846Z   KIND: suite
+On-demand arm-routines (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:07.4065022Z   HARNESS: arm-routines
+On-demand arm-routines (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:07.4065312Z   EVIDENCE_ROOT: /home/runner/work/_temp/ounce-dispatch-47487206207-1
+On-demand arm-routines (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:07.4065654Z   CARGO_HOME: /home/runner/.cargo
+On-demand arm-routines (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:07.4065884Z   CARGO_INCREMENTAL: 0
+On-demand arm-routines (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:07.4066394Z   CACHE_ON_FAILURE: false
+On-demand arm-routines (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:07.4066775Z   ZIG: /opt/hostedtoolcache/Python/3.12.16/arm64/lib/python3.12/site-packages/ziglang/zig
+On-demand arm-routines (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:07.4067181Z ##[endgroup]
+On-demand arm-routines (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:07.4728735Z ^[[1m^[[92m    Updating^[[0m crates.io index
+On-demand arm-routines (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:07.7125514Z ^[[1m^[[92m   Compiling^[[0m ounce-core v0.13.1 (/home/runner/work/ounce-core/ounce-core)
+On-demand arm-routines (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:07.7126634Z ^[[1m^[[92m   Compiling^[[0m ounce-recompiler v0.1.0 (/home/runner/work/ounce-core/ounce-core/crates/ounce-recompiler)
+On-demand arm-routines (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:17.1752074Z ^[[1m^[[92m    Finished^[[0m `release` profile [optimized] target(s) in 9.75s
+On-demand arm-routines (ubuntu-24.04-arm)	Run arm-routines	﻿2026-12-05T06:07:17.1868236Z ##[group]Run set -uo pipefail
+On-demand arm-routines (ubuntu-24.04-arm)	Run arm-routines	2026-12-05T06:07:17.1868633Z ^[[36;1mset -uo pipefail^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run arm-routines	2026-12-05T06:07:17.1868857Z ^[[36;1moc=target/release/ounce-core^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run arm-routines	2026-12-05T06:07:17.1869153Z ^[[36;1mif [ "$RUNNER_OS" = Windows ]; then oc="$oc.exe"; fi^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run arm-routines	2026-12-05T06:07:17.1869457Z ^[[36;1mstart=$(date +%s); rc=0^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run arm-routines	2026-12-05T06:07:17.1869690Z ^[[36;1mif [ "$KIND" = suite ]; then^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run arm-routines	2026-12-05T06:07:17.1870248Z ^[[36;1m  script="scripts/verify/$TARGET.sh"; args=()^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run arm-routines	2026-12-05T06:07:17.1870715Z ^[[36;1m  case "$TARGET" in crate-*) script=scripts/verify/crates.sh; args=("${TARGET#crate-}");; esac^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run arm-routines	2026-12-05T06:07:17.1871410Z ^[[36;1m  WORK="$EVIDENCE_ROOT/work" OUNCE_CORE="$PWD/$oc" bash "$script" ${args[@]+"${args[@]}"} 2>&1 | tee "$EVIDENCE_ROOT/run.log" || rc=$?^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run arm-routines	2026-12-05T06:07:17.1871917Z ^[[36;1melse^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run arm-routines	2026-12-05T06:07:17.1872086Z ^[[36;1m  qemu=()^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run arm-routines	2026-12-05T06:07:17.1872367Z ^[[36;1m  if [ "$RUNNER_OS" = Linux ]; then qemu=(--qemu qemu-aarch64); fi^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run arm-routines	2026-12-05T06:07:17.1872826Z ^[[36;1m  # shellcheck disable=SC2086 # ENGINES is a validated space-separated list^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run arm-routines	2026-12-05T06:07:17.1873466Z ^[[36;1m  python3 scripts/verify_linux_elf.py --harness "$HARNESS" --engines $ENGINES --opt "$OPT" "${qemu[@]}" \^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run arm-routines	2026-12-05T06:07:17.1873993Z ^[[36;1m    --budget 4000000000 --work "$EVIDENCE_ROOT/work" \^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run arm-routines	2026-12-05T06:07:17.1874487Z ^[[36;1m    --host-cc 'python3 -m ziglang cc' --elf-cc 'python3 -m ziglang cc -target aarch64-linux-musl' \^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run arm-routines	2026-12-05T06:07:17.1874974Z ^[[36;1m    2>&1 | tee "$EVIDENCE_ROOT/run.log" || rc=$?^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run arm-routines	2026-12-05T06:07:17.1875244Z ^[[36;1mfi^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run arm-routines	2026-12-05T06:07:17.1875425Z ^[[36;1mecho "RC=$rc" >> "$GITHUB_ENV"^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run arm-routines	2026-12-05T06:07:17.1875733Z ^[[36;1mecho "WALL=$(( $(date +%s) - start ))" >> "$GITHUB_ENV"^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run arm-routines	2026-12-05T06:07:17.1876542Z ^[[36;1mexit "$rc"^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Run arm-routines	2026-12-05T06:07:17.1897890Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+On-demand arm-routines (ubuntu-24.04-arm)	Run arm-routines	2026-12-05T06:07:17.1898215Z env:
+On-demand arm-routines (ubuntu-24.04-arm)	Run arm-routines	2026-12-05T06:07:17.1898395Z   CARGO_TERM_COLOR: always
+On-demand arm-routines (ubuntu-24.04-arm)	Run arm-routines	2026-12-05T06:07:17.1898606Z   TARGET: arm-routines
+On-demand arm-routines (ubuntu-24.04-arm)	Run arm-routines	2026-12-05T06:07:17.1898829Z   ENGINES: interpreter tier3 tier4
+On-demand arm-routines (ubuntu-24.04-arm)	Run arm-routines	2026-12-05T06:07:17.1899057Z   RUNNERS: linux-arm
+On-demand arm-routines (ubuntu-24.04-arm)	Run arm-routines	2026-12-05T06:07:17.1899242Z   OPT: O1
+On-demand arm-routines (ubuntu-24.04-arm)	Run arm-routines	2026-12-05T06:07:17.1899399Z   SGP4_TLE_URL: 
+On-demand arm-routines (ubuntu-24.04-arm)	Run arm-routines	2026-12-05T06:07:17.1899573Z   SGP4_TLE_SHA256: 
+On-demand arm-routines (ubuntu-24.04-arm)	Run arm-routines	2026-12-05T06:07:17.1899823Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Run arm-routines	2026-12-05T06:07:17.1900247Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib/pkgconfig
+On-demand arm-routines (ubuntu-24.04-arm)	Run arm-routines	2026-12-05T06:07:17.1900656Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Run arm-routines	2026-12-05T06:07:17.1901022Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Run arm-routines	2026-12-05T06:07:17.1901389Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Run arm-routines	2026-12-05T06:07:17.1901761Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib
+On-demand arm-routines (ubuntu-24.04-arm)	Run arm-routines	2026-12-05T06:07:17.1902094Z   KIND: suite
+On-demand arm-routines (ubuntu-24.04-arm)	Run arm-routines	2026-12-05T06:07:17.1902269Z   HARNESS: arm-routines
+On-demand arm-routines (ubuntu-24.04-arm)	Run arm-routines	2026-12-05T06:07:17.1902558Z   EVIDENCE_ROOT: /home/runner/work/_temp/ounce-dispatch-47487206207-1
+On-demand arm-routines (ubuntu-24.04-arm)	Run arm-routines	2026-12-05T06:07:17.1902905Z   CARGO_HOME: /home/runner/.cargo
+On-demand arm-routines (ubuntu-24.04-arm)	Run arm-routines	2026-12-05T06:07:17.1903133Z   CARGO_INCREMENTAL: 0
+On-demand arm-routines (ubuntu-24.04-arm)	Run arm-routines	2026-12-05T06:07:17.1903332Z   CACHE_ON_FAILURE: false
+On-demand arm-routines (ubuntu-24.04-arm)	Run arm-routines	2026-12-05T06:07:17.1903688Z   ZIG: /opt/hostedtoolcache/Python/3.12.16/arm64/lib/python3.12/site-packages/ziglang/zig
+On-demand arm-routines (ubuntu-24.04-arm)	Run arm-routines	2026-12-05T06:07:17.1904089Z ##[endgroup]
+On-demand arm-routines (ubuntu-24.04-arm)	Run arm-routines	2026-12-05T06:07:17.2029166Z ==> Fetching ARM-software/optimized-routines (414526d7a12976a70f882082ed25d8c8752fea35)
+On-demand arm-routines (ubuntu-24.04-arm)	Run arm-routines	2026-12-05T06:07:17.5852227Z ==> Building static AArch64 optimized-routines test binaries
+On-demand arm-routines (ubuntu-24.04-arm)	Run arm-routines	2026-12-05T06:07:38.5609049Z ==> Verifying fast string/MTE suite on interpreter
+On-demand arm-routines (ubuntu-24.04-arm)	Run arm-routines	2026-12-05T06:07:39.4135144Z ==> Verifying fast string/MTE suite on tier3
+On-demand arm-routines (ubuntu-24.04-arm)	Run arm-routines	2026-12-05T06:07:40.1059591Z ==> Verifying fast string/MTE suite on tier4
+On-demand arm-routines (ubuntu-24.04-arm)	Run arm-routines	2026-12-05T06:07:40.6739390Z ==> Verifying memset and chksum (simple/scalar/simd) on tier3
+On-demand arm-routines (ubuntu-24.04-arm)	Run arm-routines	2026-12-05T06:16:37.8720732Z ==> Verifying memset and chksum (simple/scalar/simd) on tier4
+On-demand arm-routines (ubuntu-24.04-arm)	Run arm-routines	2026-12-05T06:27:00.2332336Z PASS: ARM-software/optimized-routines verification passed across interpreter, tier3, and tier4
+On-demand arm-routines (ubuntu-24.04-arm)	Write verdict	﻿2026-12-05T06:27:00.2781771Z ##[group]Run python3 - <<'PY_VERDICT'
+On-demand arm-routines (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:27:00.2782208Z ^[[36;1mpython3 - <<'PY_VERDICT'^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:27:00.2782451Z ^[[36;1mimport json, os, pathlib^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:27:00.2783102Z ^[[36;1mroot = pathlib.Path(os.environ.get('EVIDENCE_ROOT') or os.environ['RUNNER_TEMP'])^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:27:00.2783823Z ^[[36;1mroot.mkdir(parents=True, exist_ok=True)^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:27:00.2784153Z ^[[36;1munsupported = os.environ.get('UNSUPPORTED', '')^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:27:00.2784454Z ^[[36;1mrc = os.environ.get('RC', '')^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:27:00.2784835Z ^[[36;1mverdict = 'unsupported' if unsupported else ('pass' if rc == '0' else 'fail')^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:27:00.2785227Z ^[[36;1mlog = root / 'run.log'^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:27:00.2785447Z ^[[36;1mresult = ''^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:27:00.2785641Z ^[[36;1mif log.exists():^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:27:00.2786554Z ^[[36;1m    lines = [l for l in log.read_text(errors='replace').splitlines() if l.startswith('RESULT:')]^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:27:00.2787022Z ^[[36;1m    result = lines[-1] if lines else ''^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:27:00.2787329Z ^[[36;1mdata = {^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:27:00.2787619Z ^[[36;1m    'target': os.environ['TARGET'], 'kind': os.environ.get('KIND', ''),^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:27:00.2788074Z ^[[36;1m    'runner': os.environ['RUNNER_OS'] + '/' + os.environ['RUNNER_ARCH'],^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:27:00.2788607Z ^[[36;1m    'sha': os.environ['GITHUB_SHA'], 'engines': os.environ['ENGINES'], 'opt': os.environ['OPT'],^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:27:00.2789135Z ^[[36;1m    'rc': rc, 'wall_seconds': os.environ.get('WALL', ''), 'verdict': verdict,^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:27:00.2789545Z ^[[36;1m    'result_line': result, 'note': unsupported,^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:27:00.2789824Z ^[[36;1m}^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:27:00.2790098Z ^[[36;1m(root / 'verdict.json').write_text(json.dumps(data, indent=2) + '\n')^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:27:00.2790572Z ^[[36;1mwith open(os.environ['GITHUB_STEP_SUMMARY'], 'a', encoding='utf-8') as out:^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:27:00.2791044Z ^[[36;1m    out.write(f"### {data['target']} on {data['runner']}: {verdict}\n\n")^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:27:00.2791488Z ^[[36;1m    for k in ('kind', 'sha', 'rc', 'wall_seconds', 'result_line', 'note'):^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:27:00.2791828Z ^[[36;1m        if data[k]:^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:27:00.2792071Z ^[[36;1m            out.write(f"- {k}: `{data[k]}`\n")^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:27:00.2792357Z ^[[36;1mprint(json.dumps(data))^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:27:00.2792593Z ^[[36;1mPY_VERDICT^[[0m
+On-demand arm-routines (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:27:00.2813853Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+On-demand arm-routines (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:27:00.2814179Z env:
+On-demand arm-routines (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:27:00.2814362Z   CARGO_TERM_COLOR: always
+On-demand arm-routines (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:27:00.2814574Z   TARGET: arm-routines
+On-demand arm-routines (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:27:00.2814966Z   ENGINES: interpreter tier3 tier4
+On-demand arm-routines (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:27:00.2815364Z   RUNNERS: linux-arm
+On-demand arm-routines (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:27:00.2815552Z   OPT: O1
+On-demand arm-routines (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:27:00.2815711Z   SGP4_TLE_URL: 
+On-demand arm-routines (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:27:00.2815890Z   SGP4_TLE_SHA256: 
+On-demand arm-routines (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:27:00.2816350Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:27:00.2816768Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib/pkgconfig
+On-demand arm-routines (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:27:00.2817194Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:27:00.2817567Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:27:00.2817936Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:27:00.2818329Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib
+On-demand arm-routines (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:27:00.2818632Z   KIND: suite
+On-demand arm-routines (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:27:00.2818808Z   HARNESS: arm-routines
+On-demand arm-routines (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:27:00.2819096Z   EVIDENCE_ROOT: /home/runner/work/_temp/ounce-dispatch-47487206207-1
+On-demand arm-routines (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:27:00.2819443Z   CARGO_HOME: /home/runner/.cargo
+On-demand arm-routines (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:27:00.2819673Z   CARGO_INCREMENTAL: 0
+On-demand arm-routines (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:27:00.2819876Z   CACHE_ON_FAILURE: false
+On-demand arm-routines (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:27:00.2820234Z   ZIG: /opt/hostedtoolcache/Python/3.12.16/arm64/lib/python3.12/site-packages/ziglang/zig
+On-demand arm-routines (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:27:00.2820635Z   RC: 0
+On-demand arm-routines (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:27:00.2820794Z   WALL: 1183
+On-demand arm-routines (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:27:00.2820971Z ##[endgroup]
+On-demand arm-routines (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:27:00.3076211Z {"target": "arm-routines", "kind": "suite", "runner": "Linux/ARM64", "sha": "bee80e4f766e58d80aa6e23a3ea33e757ccb9140", "engines": "interpreter tier3 tier4", "opt": "O1", "rc": "0", "wall_seconds": "1183", "verdict": "pass", "result_line": "", "note": ""}
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	﻿2026-12-05T06:27:00.3199764Z ##[group]Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:27:00.3200462Z with:
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:27:00.3200691Z   name: dispatch-arm-routines-ubuntu-24.04-arm
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:27:00.3202424Z   path: /home/runner/work/_temp/ounce-dispatch-47487206207-1/verdict.json
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	/home/runner/work/_temp/ounce-dispatch-47487206207-1/run.log
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	/home/runner/work/_temp/ounce-dispatch-47487206207-1/work/**/report.json
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	/home/runner/work/_temp/ounce-dispatch-47487206207-1/work/**/out.*
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	/home/runner/work/_temp/ounce-dispatch-47487206207-1/work/**/err.*
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	/home/runner/work/_temp/ounce-dispatch-47487206207-1/work/**/*.stdout
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	/home/runner/work/_temp/ounce-dispatch-47487206207-1/work/**/*.stderr
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:27:00.3204146Z   if-no-files-found: warn
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:27:00.3204358Z   retention-days: 30
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:27:00.3204554Z   compression-level: 6
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:27:00.3204749Z   overwrite: false
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:27:00.3204942Z   include-hidden-files: false
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:27:00.3205157Z   archive: true
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:27:00.3205367Z env:
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:27:00.3205539Z   CARGO_TERM_COLOR: always
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:27:00.3205751Z   TARGET: arm-routines
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:27:00.3206272Z   ENGINES: interpreter tier3 tier4
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:27:00.3206533Z   RUNNERS: linux-arm
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:27:00.3206718Z   OPT: O1
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:27:00.3206877Z   SGP4_TLE_URL: 
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:27:00.3207058Z   SGP4_TLE_SHA256: 
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:27:00.3207314Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:27:00.3207726Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib/pkgconfig
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:27:00.3208137Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:27:00.3208512Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:27:00.3208884Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:27:00.3209259Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:27:00.3209570Z   KIND: suite
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:27:00.3209746Z   HARNESS: arm-routines
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:27:00.3210053Z   EVIDENCE_ROOT: /home/runner/work/_temp/ounce-dispatch-47487206207-1
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:27:00.3210398Z   CARGO_HOME: /home/runner/.cargo
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:27:00.3210632Z   CARGO_INCREMENTAL: 0
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:27:00.3210832Z   CACHE_ON_FAILURE: false
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:27:00.3211192Z   ZIG: /opt/hostedtoolcache/Python/3.12.16/arm64/lib/python3.12/site-packages/ziglang/zig
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:27:00.3211590Z   RC: 0
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:27:00.3211747Z   WALL: 1183
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:27:00.3211922Z ##[endgroup]
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:27:00.4576775Z Multiple search paths detected. Calculating the least common ancestor of all paths
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:27:00.4580328Z The least common ancestor is /home/runner/work/_temp/ounce-dispatch-47487206207-1. This will be the root directory of the artifact
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:27:00.4581094Z With the provided path, there will be 2 files uploaded
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:27:00.4582704Z Artifact name is valid!
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:27:00.4584227Z Root directory input is valid!
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:27:00.6632397Z Uploading artifact: dispatch-arm-routines-ubuntu-24.04-arm.zip
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:27:00.6668927Z Beginning upload of artifact content to blob storage
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:27:00.7331280Z Uploaded bytes 668
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:27:00.7477127Z Finished uploading artifact content to blob storage!
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:27:00.7477982Z SHA256 digest of uploaded artifact is 2cdc4aad352b8d4f9f4e65c5ba331e8c84d726ffe8778773bb51cc45461450be
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:27:00.7478641Z Finalizing artifact upload
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:27:01.1321284Z Artifact dispatch-arm-routines-ubuntu-24.04-arm successfully finalized. Artifact ID 15919747095
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:27:01.1322132Z Artifact dispatch-arm-routines-ubuntu-24.04-arm has been successfully uploaded! Final size is 668 bytes. Artifact ID is 15919747095
+On-demand arm-routines (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:27:01.1326166Z Artifact download URL: https://github.com/hffgzktbcc-blip/ounce-core/actions/runs/47487206207/artifacts/15919747095
+On-demand arm-routines (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	﻿2026-12-05T06:27:01.1537567Z Post job cleanup.
+On-demand arm-routines (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:27:01.2744821Z ##[group]Cache Configuration
+On-demand arm-routines (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:27:01.2745214Z Cache Provider:
+On-demand arm-routines (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:27:01.2746243Z     github
+On-demand arm-routines (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:27:01.2746418Z Workspaces:
+On-demand arm-routines (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:27:01.2746644Z     /home/runner/work/ounce-core/ounce-core
+On-demand arm-routines (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:27:01.2746904Z Cache Paths:
+On-demand arm-routines (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:27:01.2747088Z     /home/runner/.cargo/bin
+On-demand arm-routines (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:27:01.2747320Z     /home/runner/.cargo/.crates.toml
+On-demand arm-routines (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:27:01.2747571Z     /home/runner/.cargo/.crates2.json
+On-demand arm-routines (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:27:01.2757111Z     /home/runner/.cargo/registry
+On-demand arm-routines (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:27:01.2757424Z     /home/runner/.cargo/git
+On-demand arm-routines (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:27:01.2757692Z     /home/runner/work/ounce-core/ounce-core/target
+On-demand arm-routines (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:27:01.2757974Z Restore Key:
+On-demand arm-routines (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:27:01.2758218Z     v0-rust-dispatch-native-jit-Linux-arm64-e3140d2f
+On-demand arm-routines (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:27:01.2758506Z Cache Key:
+On-demand arm-routines (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:27:01.2758767Z     v0-rust-dispatch-native-jit-Linux-arm64-e3140d2f-d4396b6b
+On-demand arm-routines (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:27:01.2759089Z .. Prefix:
+On-demand arm-routines (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:27:01.2759397Z   - v0-rust-dispatch-native-jit-Linux-arm64
+On-demand arm-routines (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:27:01.2759682Z .. Environment considered:
+On-demand arm-routines (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:27:01.2759894Z   - Rust Versions:
+On-demand arm-routines (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:27:01.2760223Z     - 1.100.1 aarch64-unknown-linux-gnu 20ddd01716a87c0fcf06ae4752d85a4abc15bcdf
+On-demand arm-routines (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:27:01.2760598Z   - CARGO_HOME
+On-demand arm-routines (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:27:01.2760781Z   - CARGO_INCREMENTAL
+On-demand arm-routines (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:27:01.2760977Z   - CARGO_TERM_COLOR
+On-demand arm-routines (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:27:01.2761184Z .. Lockfiles considered:
+On-demand arm-routines (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:27:01.2761449Z   - /home/runner/work/ounce-core/ounce-core/Cargo.lock
+On-demand arm-routines (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:27:01.2761790Z   - /home/runner/work/ounce-core/ounce-core/Cargo.toml
+On-demand arm-routines (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:27:01.2762174Z   - /home/runner/work/ounce-core/ounce-core/crates/ounce-nce/Cargo.toml
+On-demand arm-routines (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:27:01.2762644Z   - /home/runner/work/ounce-core/ounce-core/crates/ounce-recompiler/Cargo.toml
+On-demand arm-routines (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:27:01.2763273Z ##[endgroup]
+On-demand arm-routines (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:27:01.2763384Z 
+On-demand arm-routines (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:27:01.3403555Z ... Cleaning /home/runner/work/ounce-core/ounce-core/target ...
+On-demand arm-routines (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:27:01.3547741Z ... Cleaning cargo registry (cache-all-crates: false) ...
+On-demand arm-routines (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:27:01.5537968Z ... Cleaning cargo/bin ...
+On-demand arm-routines (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:27:01.5549037Z ... Cleaning cargo git cache ...
+On-demand arm-routines (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:27:01.5553582Z ... Saving cache ...
+On-demand arm-routines (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:27:01.5745686Z [command]/usr/bin/tar --posix -cf cache.tzst --exclude cache.tzst -P -C /home/runner/work/ounce-core/ounce-core --files-from manifest.txt --use-compress-program zstdmt
+On-demand arm-routines (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:27:02.2482090Z Failed to save: Unable to reserve cache with key v0-rust-dispatch-native-jit-Linux-arm64-e3140d2f-d4396b6b, another job may be creating this cache.
+On-demand arm-routines (ubuntu-24.04-arm)	Post Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	﻿2026-12-05T06:27:02.2694624Z Post job cleanup.
+On-demand arm-routines (ubuntu-24.04-arm)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	﻿2026-12-05T06:27:02.3940303Z Post job cleanup.
+On-demand arm-routines (ubuntu-24.04-arm)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:27:02.4789346Z [command]/usr/bin/git version
+On-demand arm-routines (ubuntu-24.04-arm)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:27:02.4831583Z git version 2.56.1
+On-demand arm-routines (ubuntu-24.04-arm)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:27:02.4871083Z Temporarily overriding HOME='/home/runner/work/_temp/01ea0525-400a-46d4-a6be-781e6a878d95' before making global git config changes
+On-demand arm-routines (ubuntu-24.04-arm)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:27:02.4871993Z Adding repository directory to the temporary git global config as a safe directory
+On-demand arm-routines (ubuntu-24.04-arm)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:27:02.4877517Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/ounce-core/ounce-core
+On-demand arm-routines (ubuntu-24.04-arm)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:27:02.4926397Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+On-demand arm-routines (ubuntu-24.04-arm)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:27:02.4971162Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+On-demand arm-routines (ubuntu-24.04-arm)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:27:02.5275341Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+On-demand arm-routines (ubuntu-24.04-arm)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:27:02.5326928Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+On-demand arm-routines (ubuntu-24.04-arm)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:27:02.5621772Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+On-demand arm-routines (ubuntu-24.04-arm)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:27:02.5670208Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+On-demand arm-routines (ubuntu-24.04-arm)	Complete job	﻿2026-12-05T06:27:02.6082526Z Cleaning up orphan processes
+On-demand arm-routines (ubuntu-24.04-arm)	Complete job	2026-12-05T06:27:02.6510227Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@11d5960a326750d5838078e36cf38b85af677262. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

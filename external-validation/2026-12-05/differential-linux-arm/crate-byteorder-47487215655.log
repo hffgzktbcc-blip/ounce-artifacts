@@ -1,0 +1,1019 @@
+On-demand crate-byteorder (ubuntu-24.04-arm)	Set up job	﻿2026-12-05T06:06:47.1793999Z Current runner version: '2.338.2'
+On-demand crate-byteorder (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:47.1829006Z ##[group]Runner Image Provisioner
+On-demand crate-byteorder (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:47.1830554Z Hosted Compute Agent
+On-demand crate-byteorder (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:47.1831367Z Version: 20261111.635
+On-demand crate-byteorder (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:47.1832108Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+On-demand crate-byteorder (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:47.1833001Z Build Date: 2026-11-11T01:49:01Z
+On-demand crate-byteorder (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:47.1833755Z Worker ID: {b3b4801a-967f-4b53-ad5d-e8ddfd48bf24}
+On-demand crate-byteorder (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:47.1834488Z Region: eastus2
+On-demand crate-byteorder (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:47.1835203Z Cloud: Azure
+On-demand crate-byteorder (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:47.1835771Z ##[endgroup]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:47.1837960Z ##[group]Operating System
+On-demand crate-byteorder (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:47.1838902Z Ubuntu
+On-demand crate-byteorder (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:47.1839812Z 24.04.5
+On-demand crate-byteorder (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:47.1841341Z LTS
+On-demand crate-byteorder (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:47.1842019Z ##[endgroup]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:47.1842589Z ##[group]Runner Image
+On-demand crate-byteorder (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:47.1843385Z Image: ubuntu-24.04-arm
+On-demand crate-byteorder (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:47.1844013Z Version: 20261129.199.1
+On-demand crate-byteorder (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:47.1845208Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24-arm64/20261129.199/images/ubuntu/Ubuntu2404-Arm64-Readme.md
+On-demand crate-byteorder (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:47.1847192Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24-arm64%2F20261129.199
+On-demand crate-byteorder (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:47.1848294Z ##[endgroup]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:47.1849858Z ##[group]GITHUB_TOKEN Permissions
+On-demand crate-byteorder (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:47.1853425Z Contents: read
+On-demand crate-byteorder (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:47.1854171Z Metadata: read
+On-demand crate-byteorder (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:47.1854933Z ##[endgroup]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:47.1857944Z Secret source: Actions
+On-demand crate-byteorder (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:47.1859623Z Cache mode: write
+On-demand crate-byteorder (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:47.1860961Z Prepare workflow directory
+On-demand crate-byteorder (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:47.2517323Z Prepare all required actions
+On-demand crate-byteorder (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:47.2594088Z Getting action download info
+On-demand crate-byteorder (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:47.4521331Z Download action repository 'actions/checkout@11d5960a326750d5838078e36cf38b85af677262' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+On-demand crate-byteorder (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:47.5501149Z Download action repository 'actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0' (SHA:6d4fd22b20465ccc0f7354476588e8df7c9ca0e0)
+On-demand crate-byteorder (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:47.6166590Z Download action repository 'dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca' (SHA:39008827e6b4319a349e9a42dfc90579dd25f1ca)
+On-demand crate-byteorder (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:47.7094174Z Download action repository 'Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0' (SHA:d1527c8f67ef9af357290475d4af4b0fab8f12e0)
+On-demand crate-byteorder (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:47.8819733Z Download action repository 'actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9' (SHA:cf430e030ddbb5b0abf93d22962f4752f3646cd9)
+On-demand crate-byteorder (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:48.1097934Z Complete job name: On-demand crate-byteorder (ubuntu-24.04-arm)
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	﻿2026-12-05T06:06:48.2157102Z ##[group]Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:48.2158948Z with:
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:48.2160097Z   persist-credentials: false
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:48.2160986Z   repository: hffgzktbcc-blip/ounce-core
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:48.2164903Z   token: ***
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:48.2165607Z   ssh-strict: true
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:48.2166245Z   ssh-user: git
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:48.2166838Z   clean: true
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:48.2167540Z   sparse-checkout-cone-mode: true
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:48.2168228Z   fetch-depth: 1
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:48.2168808Z   fetch-tags: false
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:48.2169776Z   show-progress: true
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:48.2170489Z   lfs: false
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:48.2171198Z   submodules: false
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:48.2171847Z   set-safe-directory: true
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:48.2172492Z   allow-unsafe-pr-checkout: false
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:48.2173985Z env:
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:48.2174605Z   CARGO_TERM_COLOR: always
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:48.2175383Z   TARGET: crate-byteorder
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:48.2176140Z   ENGINES: interpreter tier3 tier4
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:48.2177005Z   RUNNERS: linux-arm
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:48.2177602Z   OPT: O1
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:48.2178142Z   SGP4_TLE_URL: 
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:48.2178761Z   SGP4_TLE_SHA256: 
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:48.2179765Z ##[endgroup]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:48.3133409Z Syncing repository: hffgzktbcc-blip/ounce-core
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:48.3136322Z ##[group]Getting Git version info
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:48.3137450Z Working directory is '/home/runner/work/ounce-core/ounce-core'
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:48.3139676Z [command]/usr/bin/git version
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:48.3238380Z git version 2.56.1
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:48.3292707Z ##[endgroup]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:48.3300809Z Temporarily overriding HOME='/home/runner/work/_temp/12b4bf74-b690-40e3-ad32-6dd9de009892' before making global git config changes
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:48.3302534Z Adding repository directory to the temporary git global config as a safe directory
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:48.3304121Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/ounce-core/ounce-core
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:48.3390986Z Deleting the contents of '/home/runner/work/ounce-core/ounce-core'
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:48.3393838Z ##[group]Initializing the repository
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:48.3395385Z [command]/usr/bin/git init /home/runner/work/ounce-core/ounce-core
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:48.3477757Z hint: Using 'master' as the name for the initial branch. This default branch name
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:48.3479086Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:48.3480537Z hint: to use in all of your new repositories, which will suppress this warning,
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:48.3481633Z hint: call:
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:48.3482191Z hint:
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:48.3482973Z hint: 	git config --global init.defaultBranch <name>
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:48.3483788Z hint:
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:48.3484525Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:48.3485687Z hint: 'development'. The just-created branch can be renamed via this command:
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:48.3486584Z hint:
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:48.3487242Z hint: 	git branch -m <name>
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:48.3487959Z hint:
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:48.3488764Z hint: Disable this message with "git config set advice.defaultBranchName false"
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:48.3495208Z Initialized empty Git repository in /home/runner/work/ounce-core/ounce-core/.git/
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:48.3509093Z [command]/usr/bin/git remote add origin https://github.com/hffgzktbcc-blip/ounce-core
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:48.3560389Z ##[endgroup]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:48.3561748Z ##[group]Disabling automatic garbage collection
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:48.3563741Z [command]/usr/bin/git config --local gc.auto 0
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:48.3604299Z ##[endgroup]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:48.3605723Z ##[group]Setting up auth
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:48.3611313Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:48.3657367Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:48.4037556Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:48.4074931Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:48.4309949Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:48.4349613Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:48.4595452Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:48.4642377Z ##[endgroup]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:48.4643505Z ##[group]Fetching the repository
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:48.4652058Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +bee80e4f766e58d80aa6e23a3ea33e757ccb9140:refs/remotes/origin/main
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:49.0449016Z From https://github.com/hffgzktbcc-blip/ounce-core
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:49.0451489Z  * [new ref]         bee80e4f766e58d80aa6e23a3ea33e757ccb9140 -> origin/main
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:49.0456229Z ##[endgroup]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:49.0458248Z ##[group]Determining the checkout info
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:49.0460514Z ##[endgroup]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:49.0462593Z [command]/usr/bin/git sparse-checkout disable
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:49.0513394Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:49.0554345Z ##[group]Checking out the ref
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:49.0558633Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:49.1634246Z Switched to a new branch 'main'
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:49.1635875Z branch 'main' set up to track 'origin/main'.
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:49.1652229Z ##[endgroup]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:49.1693881Z [command]/usr/bin/git log -1 --format=%H
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:49.1720703Z bee80e4f766e58d80aa6e23a3ea33e757ccb9140
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:49.1729502Z ##[group]Removing auth
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:49.1732681Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:49.1765559Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:49.1997011Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:49.2023645Z http.https://github.com/.extraheader
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:49.2033316Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:49.2071209Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:49.2310619Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:49.2345192Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:49.2583788Z ##[endgroup]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	﻿2026-12-05T06:06:49.2960622Z ##[group]Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-05T06:06:49.2962291Z with:
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-05T06:06:49.2963057Z   python-version: 3.12
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-05T06:06:49.2963995Z   check-latest: false
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-05T06:06:49.2971198Z   token: ***
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-05T06:06:49.2972445Z   mirror: https://raw.githubusercontent.com/actions/python-versions/main
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-05T06:06:49.2973830Z   update-environment: true
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-05T06:06:49.2974679Z   allow-prereleases: false
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-05T06:06:49.2975575Z   freethreaded: false
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-05T06:06:49.2976377Z env:
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-05T06:06:49.2977064Z   CARGO_TERM_COLOR: always
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-05T06:06:49.2978043Z   TARGET: crate-byteorder
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-05T06:06:49.2978891Z   ENGINES: interpreter tier3 tier4
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-05T06:06:49.2980165Z   RUNNERS: linux-arm
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-05T06:06:49.2981017Z   OPT: O1
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-05T06:06:49.2981778Z   SGP4_TLE_URL: 
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-05T06:06:49.2982529Z   SGP4_TLE_SHA256: 
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-05T06:06:49.2983277Z ##[endgroup]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-05T06:06:49.4022248Z ##[group]Installed versions
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-05T06:06:49.4122485Z Successfully set up CPython (3.12.16)
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-05T06:06:49.4124319Z ##[endgroup]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Resolve target	﻿2026-12-05T06:06:49.4291869Z ##[group]Run set -euo pipefail
+On-demand crate-byteorder (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:49.4293460Z ^[[36;1mset -euo pipefail^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:49.4294363Z ^[[36;1mcase "$TARGET" in^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:49.4295636Z ^[[36;1m  ''|*[!A-Za-z0-9._-]*) echo "::error::target must be a plain name (got '$TARGET')"; exit 1;;^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:49.4297072Z ^[[36;1mesac^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:49.4297783Z ^[[36;1mharness="$TARGET"^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:49.4298860Z ^[[36;1mif [ "${TARGET#harness-}" != "$TARGET" ]; then^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:49.4300715Z ^[[36;1m  harness="${TARGET#harness-}"  # harness-<name>: the harness even when a suite has the same name^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:49.4302174Z ^[[36;1m  kind=harness^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:49.4303264Z ^[[36;1melif [ -f "scripts/verify/$TARGET.sh" ]; then^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:49.4304285Z ^[[36;1m  kind=suite^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:49.4305324Z ^[[36;1melif [ "${TARGET#crate-}" != "$TARGET" ]; then^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:49.4306815Z ^[[36;1m  kind=suite  # crate-<name>: scripts/verify/crates.sh rejects names outside its table^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:49.4309137Z ^[[36;1melse^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:49.4310120Z ^[[36;1m  kind=harness^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:49.4310975Z ^[[36;1mfi^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:49.4313306Z ^[[36;1mif [ "$kind" = harness ] && ! python3 -c "import json,sys; d=json.load(open('docs/verify/differential.json')); h=d.get('harnesses', d); sys.exit(0 if any(x.get('name') == sys.argv[1] for x in h) else 1)" "$harness"; then^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:49.4316557Z ^[[36;1m  echo "::error::unknown target '$TARGET': not scripts/verify/$TARGET.sh and not a harness in docs/verify/differential.json"; exit 1^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:49.4318343Z ^[[36;1mfi^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:49.4319088Z ^[[36;1mfor e in $ENGINES; do^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:49.4320186Z ^[[36;1m  case "$e" in^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:49.4321142Z ^[[36;1m    interpreter|tier3|tier4) ;;^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:49.4322062Z ^[[36;1m    native)^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:49.4323906Z ^[[36;1m      if [ "$RUNNERS" != linux-arm ]; then echo "::error::engine 'native' runs only on an AArch64 Linux host; set runners=linux-arm (got '$RUNNERS')"; exit 1; fi^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:49.4326036Z ^[[36;1m      echo "NATIVE=1" >> "$GITHUB_ENV";;^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:49.4327228Z ^[[36;1m    *) echo "::error::unknown engine '$e'"; exit 1;;^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:49.4328393Z ^[[36;1m  esac^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:49.4329153Z ^[[36;1mdone^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:49.4330401Z ^[[36;1mevidence="$RUNNER_TEMP/ounce-dispatch-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:49.4331877Z ^[[36;1mmkdir -p "$evidence"^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:49.4332845Z ^[[36;1m{^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:49.4333700Z ^[[36;1m  echo "KIND=$kind"^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:49.4334556Z ^[[36;1m  echo "HARNESS=$harness"^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:49.4335537Z ^[[36;1m  echo "EVIDENCE_ROOT=$evidence"^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:49.4336588Z ^[[36;1m} >> "$GITHUB_ENV"^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:49.4337948Z ^[[36;1m# The bigtech suites build a native oracle with clang and POSIX tools, and blake3's oracle^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:49.4340110Z ^[[36;1m# needs an AArch64 host; windows-latest is x86-64, so only harness targets run there.^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:49.4341818Z ^[[36;1mif [ "$kind" = suite ] && [ "$RUNNER_OS" = Windows ]; then^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:49.4343870Z ^[[36;1m  echo "UNSUPPORTED=scripts/verify suites need clang, POSIX tools and an AArch64 native oracle; use linux-arm or macos-arm" >> "$GITHUB_ENV"^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:49.4345862Z ^[[36;1mfi^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:49.4346861Z ^[[36;1mecho "target=$TARGET kind=$kind os=$RUNNER_OS/$RUNNER_ARCH"^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:49.4407690Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+On-demand crate-byteorder (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:49.4409115Z env:
+On-demand crate-byteorder (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:49.4410494Z   CARGO_TERM_COLOR: always
+On-demand crate-byteorder (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:49.4411429Z   TARGET: crate-byteorder
+On-demand crate-byteorder (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:49.4412400Z   ENGINES: interpreter tier3 tier4
+On-demand crate-byteorder (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:49.4413305Z   RUNNERS: linux-arm
+On-demand crate-byteorder (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:49.4414016Z   OPT: O1
+On-demand crate-byteorder (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:49.4414799Z   SGP4_TLE_URL: 
+On-demand crate-byteorder (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:49.4415533Z   SGP4_TLE_SHA256: 
+On-demand crate-byteorder (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:49.4416570Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:49.4418574Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib/pkgconfig
+On-demand crate-byteorder (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:49.4420296Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:49.4421717Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:49.4423046Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:49.4424446Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib
+On-demand crate-byteorder (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:49.4425608Z ##[endgroup]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:49.4548134Z target=crate-byteorder kind=suite os=Linux/ARM64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	﻿2026-12-05T06:06:49.4979613Z ##[group]Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.4981260Z with:
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.4981990Z   toolchain: stable
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.4982678Z env:
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.4983495Z   CARGO_TERM_COLOR: always
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.4984477Z   TARGET: crate-byteorder
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.4985345Z   ENGINES: interpreter tier3 tier4
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.4986193Z   RUNNERS: linux-arm
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.4987360Z   OPT: O1
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.4988120Z   SGP4_TLE_URL: 
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.4988828Z   SGP4_TLE_SHA256: 
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.4990077Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.4991518Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib/pkgconfig
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.4992892Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.4994129Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.4995313Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.4996728Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.4997770Z   KIND: suite
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.4998523Z   HARNESS: crate-byteorder
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.4999800Z   EVIDENCE_ROOT: /home/runner/work/_temp/ounce-dispatch-47487215655-1
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5000911Z ##[endgroup]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5096840Z ##[start-action display=Parse toolchain version;id=__dtolnay_rust-toolchain.parse]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5157356Z ##[group]Run if [[ -z $toolchain ]]; then
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5158628Z ^[[36;1mif [[ -z $toolchain ]]; then^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5160409Z ^[[36;1m  # GitHub does not enforce `required: true` inputs itself. https://github.com/actions/runner/issues/1070^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5162057Z ^[[36;1m  echo "'toolchain' is a required input" >&2^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5163012Z ^[[36;1m  exit 1^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5164070Z ^[[36;1melif [[ $toolchain =~ ^stable' '[0-9]+' '(year|month|week|day)s?' 'ago$ ]]; then^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5165361Z ^[[36;1m  if [[ Linux == macOS ]]; then^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5166900Z ^[[36;1m    echo "toolchain=1.$((($(date -v-$(sed 's/stable \([0-9]*\) \(.\).*/\1\2/' <<< $toolchain) +%s)/60/60/24-16569)/7/6))" >> $GITHUB_OUTPUT^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5168497Z ^[[36;1m  else^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5170027Z ^[[36;1m    echo "toolchain=1.$((($(date --date "${toolchain#stable }" +%s)/60/60/24-16569)/7/6))" >> $GITHUB_OUTPUT^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5171462Z ^[[36;1m  fi^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5172508Z ^[[36;1melif [[ $toolchain =~ ^stable' 'minus' '[0-9]+' 'releases?$ ]]; then^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5174103Z ^[[36;1m  echo "toolchain=1.$((($(date +%s)/60/60/24-16569)/7/6-${toolchain//[^0-9]/}))" >> $GITHUB_OUTPUT^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5175519Z ^[[36;1melif [[ $toolchain =~ ^1\.[0-9]+$ ]]; then^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5177236Z ^[[36;1m  echo "toolchain=1.$((i=${toolchain#1.}, c=($(date +%s)/60/60/24-16569)/7/6, i+9*i*(10*i<=c)+90*i*(100*i<=c)))" >> $GITHUB_OUTPUT^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5178764Z ^[[36;1melse^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5179734Z ^[[36;1m  delimiter=EOF^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5180812Z ^[[36;1m  while [[ $toolchain == *$delimiter* ]]; do delimiter+=_; done^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5182353Z ^[[36;1m  printf 'toolchain<<%s\n%s\n%s\n' "$delimiter" "$toolchain" "$delimiter" >> $GITHUB_OUTPUT^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5183762Z ^[[36;1mfi^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5215899Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5217084Z env:
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5217903Z   CARGO_TERM_COLOR: always
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5218754Z   TARGET: crate-byteorder
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5219877Z   ENGINES: interpreter tier3 tier4
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5220858Z   RUNNERS: linux-arm
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5221627Z   OPT: O1
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5222268Z   SGP4_TLE_URL: 
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5223086Z   SGP4_TLE_SHA256: 
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5223998Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5225411Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib/pkgconfig
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5226742Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5228531Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5230428Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5231676Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5232889Z   KIND: suite
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5233616Z   HARNESS: crate-byteorder
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5235036Z   EVIDENCE_ROOT: /home/runner/work/_temp/ounce-dispatch-47487215655-1
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5236269Z   toolchain: stable
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5236983Z ##[endgroup]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5351039Z ##[end-action id=__dtolnay_rust-toolchain.parse;outcome=success;conclusion=success;duration_ms=25]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5361512Z ##[start-action display=Set $CARGO_HOME;id=__dtolnay_rust-toolchain.__run]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5412882Z ##[group]Run echo CARGO_HOME=${CARGO_HOME:-"$HOME/.cargo"} >> $GITHUB_ENV
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5414309Z ^[[36;1mecho CARGO_HOME=${CARGO_HOME:-"$HOME/.cargo"} >> $GITHUB_ENV^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5447164Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5448545Z env:
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5449504Z   CARGO_TERM_COLOR: always
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5450403Z   TARGET: crate-byteorder
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5451289Z   ENGINES: interpreter tier3 tier4
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5452143Z   RUNNERS: linux-arm
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5452997Z   OPT: O1
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5453667Z   SGP4_TLE_URL: 
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5454349Z   SGP4_TLE_SHA256: 
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5455377Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5456674Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib/pkgconfig
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5458103Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5459632Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5460877Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5462309Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5463434Z   KIND: suite
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5464229Z   HARNESS: crate-byteorder
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5465263Z   EVIDENCE_ROOT: /home/runner/work/_temp/ounce-dispatch-47487215655-1
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5466421Z ##[endgroup]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5553738Z ##[end-action id=__dtolnay_rust-toolchain.__run;outcome=success;conclusion=success;duration_ms=19]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5561212Z ##[start-action display=Install rustup if needed;id=__dtolnay_rust-toolchain.__run_2]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5622809Z ##[group]Run if ! command -v rustup &>/dev/null; then
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5624151Z ^[[36;1mif ! command -v rustup &>/dev/null; then^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5626187Z ^[[36;1m  curl --proto '=https' --tlsv1.2 --retry 10 --retry-connrefused --location --silent --show-error --fail https://sh.rustup.rs | sh -s -- --default-toolchain none -y^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5628289Z ^[[36;1m  echo "$CARGO_HOME/bin" >> $GITHUB_PATH^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5629511Z ^[[36;1mfi^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5662351Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5663516Z env:
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5664347Z   CARGO_TERM_COLOR: always
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5665182Z   TARGET: crate-byteorder
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5666007Z   ENGINES: interpreter tier3 tier4
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5666915Z   RUNNERS: linux-arm
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5667668Z   OPT: O1
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5668497Z   SGP4_TLE_URL: 
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5669566Z   SGP4_TLE_SHA256: 
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5670537Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5671914Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib/pkgconfig
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5673249Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5674514Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5675857Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5677120Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5679881Z   KIND: suite
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5680706Z   HARNESS: crate-byteorder
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5681690Z   EVIDENCE_ROOT: /home/runner/work/_temp/ounce-dispatch-47487215655-1
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5682876Z   CARGO_HOME: /home/runner/.cargo
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5683688Z ##[endgroup]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5769912Z ##[end-action id=__dtolnay_rust-toolchain.__run_2;outcome=success;conclusion=success;duration_ms=20]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5777408Z ##[start-action display=Install rustup if needed on windows;id=__dtolnay_rust-toolchain.__run_3]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5794213Z ##[end-action id=__dtolnay_rust-toolchain.__run_3;outcome=skipped;conclusion=skipped;duration_ms=0]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5807244Z ##[start-action display=rustup toolchain install stable;id=__dtolnay_rust-toolchain.__run_4]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5855909Z ##[group]Run set -f  # split targets and components on commas and whitespace, without glob expansion
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5857978Z ^[[36;1mset -f  # split targets and components on commas and whitespace, without glob expansion^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5859755Z ^[[36;1mflags=()^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5860730Z ^[[36;1mfor t in ${targets//,/ }; do flags+=(--target "$t"); done^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5862110Z ^[[36;1mfor c in ${components//,/ }; do flags+=(--component "$c"); done^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5863562Z ^[[36;1mif [[ $toolchain == nightly && -n $components ]]; then flags+=(--allow-downgrade); fi^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5864843Z ^[[36;1mlog=$(mktemp)^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5865708Z ^[[36;1mtrap 'rm -f "$log"' EXIT^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5866605Z ^[[36;1mfor attempt in 1 2 3 4 5; do^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5868258Z ^[[36;1m  if rustup toolchain install "$toolchain" "${flags[@]}" --profile minimal --no-self-update --force-non-host 2>&1 | tee "$log"; then^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5870105Z ^[[36;1m    break^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5870819Z ^[[36;1m  else^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5871674Z ^[[36;1m    status=$?^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5872433Z ^[[36;1m  fi^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5873455Z ^[[36;1m  if [[ $attempt == 5 ]] || ! grep -Fq 'checksum failed for ' "$log" \^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5875090Z ^[[36;1m      || ! grep -Fq 'this is likely due to an ongoing update of the official release server' "$log"; then^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5876476Z ^[[36;1m    exit "$status"^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5877495Z ^[[36;1m  fi^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5878576Z ^[[36;1m  echo "Retrying rustup toolchain install in 30 seconds (retry $attempt of 4)" >&2^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5880159Z ^[[36;1m  sleep 30^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5880887Z ^[[36;1mdone^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5915248Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5916458Z env:
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5917352Z   CARGO_TERM_COLOR: always
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5918156Z   TARGET: crate-byteorder
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5918969Z   ENGINES: interpreter tier3 tier4
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5920265Z   RUNNERS: linux-arm
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5921006Z   OPT: O1
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5921782Z   SGP4_TLE_URL: 
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5922582Z   SGP4_TLE_SHA256: 
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5923506Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5924920Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib/pkgconfig
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5926237Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5927453Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5928672Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5930082Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5931250Z   KIND: suite
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5931941Z   HARNESS: crate-byteorder
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5932924Z   EVIDENCE_ROOT: /home/runner/work/_temp/ounce-dispatch-47487215655-1
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5934177Z   CARGO_HOME: /home/runner/.cargo
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5934996Z   toolchain: stable
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5935788Z   targets: 
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5936474Z   components: 
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5937195Z   RUSTUP_PERMIT_COPY_RENAME: 1
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.5938638Z ##[endgroup]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.7782003Z info: syncing channel updates for stable-aarch64-unknown-linux-gnu
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.8427838Z 
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.8505846Z   stable-aarch64-unknown-linux-gnu unchanged - rustc 1.100.1 (20ddd0171 2026-11-25)
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.8507518Z 
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.8552413Z ##[end-action id=__dtolnay_rust-toolchain.__run_4;outcome=success;conclusion=success;duration_ms=274]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.8562939Z ##[start-action display=rustup default stable;id=__dtolnay_rust-toolchain.__run_5]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.8605193Z ##[group]Run rustup default "$toolchain" --force-non-host
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.8606300Z ^[[36;1mrustup default "$toolchain" --force-non-host^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.8637519Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.8638774Z env:
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.8639870Z   CARGO_TERM_COLOR: always
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.8640710Z   TARGET: crate-byteorder
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.8641469Z   ENGINES: interpreter tier3 tier4
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.8642308Z   RUNNERS: linux-arm
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.8643029Z   OPT: O1
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.8643610Z   SGP4_TLE_URL: 
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.8644219Z   SGP4_TLE_SHA256: 
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.8645103Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.8646365Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib/pkgconfig
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.8647606Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.8648726Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.8650137Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.8651384Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.8652360Z   KIND: suite
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.8653029Z   HARNESS: crate-byteorder
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.8654011Z   EVIDENCE_ROOT: /home/runner/work/_temp/ounce-dispatch-47487215655-1
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.8655032Z   CARGO_HOME: /home/runner/.cargo
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.8655848Z   toolchain: stable
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.8656549Z ##[endgroup]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.8765134Z info: using existing install for stable-aarch64-unknown-linux-gnu
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.8774293Z info: default toolchain set to stable-aarch64-unknown-linux-gnu
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.8775128Z 
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.8846844Z   stable-aarch64-unknown-linux-gnu unchanged - rustc 1.100.1 (20ddd0171 2026-11-25)
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.8848157Z 
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.8869648Z ##[end-action id=__dtolnay_rust-toolchain.__run_5;outcome=success;conclusion=success;duration_ms=30]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.8877517Z ##[start-action display=Create cachekey;id=__dtolnay_rust-toolchain.rustc-version]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.8988127Z ##[group]Run DATE=$(rustc +"$toolchain" --version --verbose | sed -ne 's/^commit-date: \(20[0-9][0-9]\)-\([01][0-9]\)-\([0-3][0-9]\)$/\1\2\3/p')
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.8990665Z ^[[36;1mDATE=$(rustc +"$toolchain" --version --verbose | sed -ne 's/^commit-date: \(20[0-9][0-9]\)-\([01][0-9]\)-\([0-3][0-9]\)$/\1\2\3/p')^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.8992505Z ^[[36;1mHASH=$(rustc +"$toolchain" --version --verbose | sed -ne 's/^commit-hash: //p')^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.8993891Z ^[[36;1mecho "cachekey=$(echo $DATE$HASH | head -c12)" >> $GITHUB_OUTPUT^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9024046Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9025254Z env:
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9025967Z   CARGO_TERM_COLOR: always
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9026724Z   TARGET: crate-byteorder
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9027563Z   ENGINES: interpreter tier3 tier4
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9028312Z   RUNNERS: linux-arm
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9029002Z   OPT: O1
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9029903Z   SGP4_TLE_URL: 
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9030560Z   SGP4_TLE_SHA256: 
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9031490Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9032676Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib/pkgconfig
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9033934Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9035125Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9036630Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9037854Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9038796Z   KIND: suite
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9039560Z   HARNESS: crate-byteorder
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9040692Z   EVIDENCE_ROOT: /home/runner/work/_temp/ounce-dispatch-47487215655-1
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9042041Z   CARGO_HOME: /home/runner/.cargo
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9042908Z   toolchain: stable
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9043556Z ##[endgroup]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9418437Z ##[end-action id=__dtolnay_rust-toolchain.rustc-version;outcome=success;conclusion=success;duration_ms=53]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9425353Z ##[start-action display=Disable incremental compilation;id=__dtolnay_rust-toolchain.__run_6]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9468029Z ##[group]Run if [ -z "${CARGO_INCREMENTAL+set}" ]; then
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9469149Z ^[[36;1mif [ -z "${CARGO_INCREMENTAL+set}" ]; then^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9470397Z ^[[36;1m  echo CARGO_INCREMENTAL=0 >> $GITHUB_ENV^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9471281Z ^[[36;1mfi^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9501921Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9503050Z env:
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9503722Z   CARGO_TERM_COLOR: always
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9504517Z   TARGET: crate-byteorder
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9505376Z   ENGINES: interpreter tier3 tier4
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9506168Z   RUNNERS: linux-arm
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9506846Z   OPT: O1
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9507479Z   SGP4_TLE_URL: 
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9508168Z   SGP4_TLE_SHA256: 
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9509047Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9510583Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib/pkgconfig
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9511769Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9512955Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9514134Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9515326Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9516253Z   KIND: suite
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9516852Z   HARNESS: crate-byteorder
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9517949Z   EVIDENCE_ROOT: /home/runner/work/_temp/ounce-dispatch-47487215655-1
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9518981Z   CARGO_HOME: /home/runner/.cargo
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9520018Z ##[endgroup]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9601586Z ##[end-action id=__dtolnay_rust-toolchain.__run_6;outcome=success;conclusion=success;duration_ms=17]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9607572Z ##[start-action display=Enable colors in Cargo output;id=__dtolnay_rust-toolchain.__run_7]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9648389Z ##[group]Run if [ -z "${CARGO_TERM_COLOR+set}" ]; then
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9649951Z ^[[36;1mif [ -z "${CARGO_TERM_COLOR+set}" ]; then^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9651009Z ^[[36;1m  echo CARGO_TERM_COLOR=always >> $GITHUB_ENV^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9651929Z ^[[36;1mfi^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9682356Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9683577Z env:
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9684208Z   CARGO_TERM_COLOR: always
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9684940Z   TARGET: crate-byteorder
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9685726Z   ENGINES: interpreter tier3 tier4
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9686499Z   RUNNERS: linux-arm
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9687208Z   OPT: O1
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9687797Z   SGP4_TLE_URL: 
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9688494Z   SGP4_TLE_SHA256: 
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9689793Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9691008Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib/pkgconfig
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9692335Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9693519Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9694650Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9695857Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9696804Z   KIND: suite
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9697897Z   HARNESS: crate-byteorder
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9698975Z   EVIDENCE_ROOT: /home/runner/work/_temp/ounce-dispatch-47487215655-1
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9700215Z   CARGO_HOME: /home/runner/.cargo
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9701016Z   CARGO_INCREMENTAL: 0
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9701668Z ##[endgroup]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9905838Z ##[end-action id=__dtolnay_rust-toolchain.__run_7;outcome=success;conclusion=success;duration_ms=29]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9913000Z ##[start-action display=Enable Cargo sparse registry;id=__dtolnay_rust-toolchain.__run_8]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9949613Z ##[group]Run # implemented in 1.66, stabilized in 1.68, made default in 1.70
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9950856Z ^[[36;1m# implemented in 1.66, stabilized in 1.68, made default in 1.70^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9952531Z ^[[36;1mif [ -z "${CARGO_REGISTRIES_CRATES_IO_PROTOCOL+set}" -o -f "/home/runner/work/_temp"/.implicit_cargo_registries_crates_io_protocol ]; then^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9954307Z ^[[36;1m  if rustc +"$toolchain" --version --verbose | grep -q '^release: 1\.6[89]\.'; then^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9955738Z ^[[36;1m    touch "/home/runner/work/_temp"/.implicit_cargo_registries_crates_io_protocol || true^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9957051Z ^[[36;1m    echo CARGO_REGISTRIES_CRATES_IO_PROTOCOL=sparse >> $GITHUB_ENV^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9958311Z ^[[36;1m  elif rustc +"$toolchain" --version --verbose | grep -q '^release: 1\.6[67]\.'; then^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9959853Z ^[[36;1m    touch "/home/runner/work/_temp"/.implicit_cargo_registries_crates_io_protocol || true^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9961155Z ^[[36;1m    echo CARGO_REGISTRIES_CRATES_IO_PROTOCOL=git >> $GITHUB_ENV^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9962026Z ^[[36;1m  fi^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9962508Z ^[[36;1mfi^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9993468Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9994300Z env:
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9994778Z   CARGO_TERM_COLOR: always
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9995355Z   TARGET: crate-byteorder
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9995949Z   ENGINES: interpreter tier3 tier4
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9996592Z   RUNNERS: linux-arm
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9997103Z   OPT: O1
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9997553Z   SGP4_TLE_URL: 
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9998030Z   SGP4_TLE_SHA256: 
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9998708Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:49.9999988Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib/pkgconfig
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:50.0001067Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:50.0002012Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:50.0002960Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:50.0003923Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:50.0004719Z   KIND: suite
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:50.0005206Z   HARNESS: crate-byteorder
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:50.0005981Z   EVIDENCE_ROOT: /home/runner/work/_temp/ounce-dispatch-47487215655-1
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:50.0006868Z   CARGO_HOME: /home/runner/.cargo
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:50.0007495Z   CARGO_INCREMENTAL: 0
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:50.0008027Z   toolchain: stable
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:50.0008519Z ##[endgroup]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:50.0315235Z ##[end-action id=__dtolnay_rust-toolchain.__run_8;outcome=success;conclusion=success;duration_ms=40]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:50.0322556Z ##[start-action display=Work around spurious network errors in curl 8.0;id=__dtolnay_rust-toolchain.__run_9]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:50.0358523Z ##[group]Run # https://rust-lang.zulipchat.com/#narrow/stream/246057-t-cargo/topic/timeout.20investigation
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:50.0360877Z ^[[36;1m# https://rust-lang.zulipchat.com/#narrow/stream/246057-t-cargo/topic/timeout.20investigation^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:50.0362393Z ^[[36;1mif rustc +"$toolchain" --version --verbose | grep -q '^release: 1\.7[01]\.'; then^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:50.0363536Z ^[[36;1m  echo CARGO_HTTP_MULTIPLEXING=false >> $GITHUB_ENV^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:50.0364307Z ^[[36;1mfi^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:50.0396026Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:50.0397245Z env:
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:50.0397724Z   CARGO_TERM_COLOR: always
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:50.0398314Z   TARGET: crate-byteorder
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:50.0398899Z   ENGINES: interpreter tier3 tier4
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:50.0399683Z   RUNNERS: linux-arm
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:50.0400199Z   OPT: O1
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:50.0400652Z   SGP4_TLE_URL: 
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:50.0401144Z   SGP4_TLE_SHA256: 
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:50.0402129Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:50.0403185Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib/pkgconfig
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:50.0404237Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:50.0405183Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:50.0406135Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:50.0407102Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:50.0407935Z   KIND: suite
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:50.0408431Z   HARNESS: crate-byteorder
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:50.0409414Z   EVIDENCE_ROOT: /home/runner/work/_temp/ounce-dispatch-47487215655-1
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:50.0410357Z   CARGO_HOME: /home/runner/.cargo
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:50.0410984Z   CARGO_INCREMENTAL: 0
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:50.0411518Z   toolchain: stable
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:50.0412047Z ##[endgroup]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:50.0604494Z ##[end-action id=__dtolnay_rust-toolchain.__run_9;outcome=success;conclusion=success;duration_ms=28]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:50.0612659Z ##[start-action display=rustc +stable --version --verbose;id=__dtolnay_rust-toolchain.__run_10]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:50.0646367Z ##[group]Run rustc +"$toolchain" --version --verbose
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:50.0647250Z ^[[36;1mrustc +"$toolchain" --version --verbose^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:50.0675748Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:50.0676583Z env:
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:50.0677062Z   CARGO_TERM_COLOR: always
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:50.0677644Z   TARGET: crate-byteorder
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:50.0678238Z   ENGINES: interpreter tier3 tier4
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:50.0678886Z   RUNNERS: linux-arm
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:50.0679640Z   OPT: O1
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:50.0680116Z   SGP4_TLE_URL: 
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:50.0680615Z   SGP4_TLE_SHA256: 
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:50.0681276Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:50.0682307Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib/pkgconfig
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:50.0683377Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:50.0684319Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:50.0685265Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:50.0686224Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:50.0687023Z   KIND: suite
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:50.0687515Z   HARNESS: crate-byteorder
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:50.0688283Z   EVIDENCE_ROOT: /home/runner/work/_temp/ounce-dispatch-47487215655-1
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:50.0689263Z   CARGO_HOME: /home/runner/.cargo
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:50.0689954Z   CARGO_INCREMENTAL: 0
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:50.0690487Z   toolchain: stable
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:50.0690987Z ##[endgroup]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:50.0845635Z rustc 1.100.1 (20ddd0171 2026-11-25)
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:50.0846497Z binary: rustc
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:50.0847183Z commit-hash: 20ddd01716a87c0fcf06ae4752d85a4abc15bcdf
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:50.0847957Z commit-date: 2026-11-25
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:50.0848574Z host: aarch64-unknown-linux-gnu
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:50.0849333Z release: 1.100.1
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:50.0849902Z LLVM version: 23.1.5
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:50.0872152Z ##[end-action id=__dtolnay_rust-toolchain.__run_10;outcome=success;conclusion=success;duration_ms=25]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	﻿2026-12-05T06:06:50.1041395Z ##[group]Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:50.1042427Z with:
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:50.1042933Z   shared-key: dispatch-native-jit
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:50.1043556Z   prefix-key: v0-rust
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:50.1044097Z   add-job-id-key: true
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:50.1044680Z   add-rust-environment-hash-key: true
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:50.1045339Z   cache-targets: true
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:50.1045881Z   cache-all-crates: false
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:50.1046461Z   cache-workspace-crates: false
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:50.1047052Z   save-if: true
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:50.1047551Z   cache-provider: github
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:50.1048099Z   cache-bin: true
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:50.1048601Z   lookup-only: false
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:50.1049801Z   cmd-format: {0}
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:50.1050315Z env:
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:50.1050775Z   CARGO_TERM_COLOR: always
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:50.1051354Z   TARGET: crate-byteorder
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:50.1051941Z   ENGINES: interpreter tier3 tier4
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:50.1052556Z   RUNNERS: linux-arm
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:50.1053114Z   OPT: O1
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:50.1053567Z   SGP4_TLE_URL: 
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:50.1054057Z   SGP4_TLE_SHA256: 
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:50.1054724Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:50.1055757Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib/pkgconfig
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:50.1056791Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:50.1057724Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:50.1058667Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:50.1059816Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:50.1060645Z   KIND: suite
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:50.1061157Z   HARNESS: crate-byteorder
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:50.1061929Z   EVIDENCE_ROOT: /home/runner/work/_temp/ounce-dispatch-47487215655-1
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:50.1062807Z   CARGO_HOME: /home/runner/.cargo
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:50.1063427Z   CARGO_INCREMENTAL: 0
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:50.1063956Z ##[endgroup]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:50.4787265Z ##[group]Cache Configuration
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:50.4788255Z Cache Provider:
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:50.4788777Z     github
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:50.4789417Z Workspaces:
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:50.4790017Z     /home/runner/work/ounce-core/ounce-core
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:50.4790488Z Cache Paths:
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:50.4790918Z     /home/runner/.cargo/bin
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:50.4791372Z     /home/runner/.cargo/.crates.toml
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:50.4791833Z     /home/runner/.cargo/.crates2.json
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:50.4792283Z     /home/runner/.cargo/registry
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:50.4792711Z     /home/runner/.cargo/git
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:50.4793164Z     /home/runner/work/ounce-core/ounce-core/target
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:50.4793685Z Restore Key:
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:50.4794132Z     v0-rust-dispatch-native-jit-Linux-arm64-e3140d2f
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:50.4794625Z Cache Key:
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:50.4795079Z     v0-rust-dispatch-native-jit-Linux-arm64-e3140d2f-d4396b6b
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:50.4795619Z .. Prefix:
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:50.4796026Z   - v0-rust-dispatch-native-jit-Linux-arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:50.4796513Z .. Environment considered:
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:50.4796906Z   - Rust Versions:
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:50.4797425Z     - 1.100.1 aarch64-unknown-linux-gnu 20ddd01716a87c0fcf06ae4752d85a4abc15bcdf
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:50.4797986Z   - CARGO_HOME
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:50.4798346Z   - CARGO_INCREMENTAL
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:50.4798723Z   - CARGO_TERM_COLOR
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:50.4799115Z .. Lockfiles considered:
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:50.4800157Z   - /home/runner/work/ounce-core/ounce-core/Cargo.lock
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:50.4800715Z   - /home/runner/work/ounce-core/ounce-core/Cargo.toml
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:50.4801290Z   - /home/runner/work/ounce-core/ounce-core/crates/ounce-nce/Cargo.toml
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:50.4801953Z   - /home/runner/work/ounce-core/ounce-core/crates/ounce-recompiler/Cargo.toml
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:50.4802829Z ##[endgroup]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:50.4803023Z 
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:50.4803174Z ... Restoring cache ...
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:50.5603796Z Cache hit for restore-key: v0-rust-dispatch-native-jit-Linux-arm64-e3140d2f-8412efd8
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:51.1086969Z Received 102256146 of 102256146 (100.0%), 198.2 MBs/sec
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:51.1087833Z Cache Size: ~98 MB (102256146 B)
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:51.1150256Z [command]/usr/bin/tar -xf /home/runner/work/_temp/ceebadc1-5aa6-40cb-b21b-7bb9f26bdffe/cache.tzst -P -C /home/runner/work/ounce-core/ounce-core --use-compress-program unzstd
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:51.5106138Z Cache restored successfully
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:51.5143925Z Restored from cache key "v0-rust-dispatch-native-jit-Linux-arm64-e3140d2f-8412efd8" full match: false.
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	﻿2026-12-05T06:06:51.5390990Z ##[group]Run set -euo pipefail
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:51.5391543Z ^[[36;1mset -euo pipefail^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:51.5392386Z ^[[36;1mpython3 -m pip install ziglang==0.17.1^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:51.5393028Z ^[[36;1mzig=$(python3 -c "import os, ziglang; print(os.path.join(os.path.dirname(ziglang.__file__), 'zig'))")^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:51.5393647Z ^[[36;1mecho "ZIG=$zig" >> "$GITHUB_ENV"^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:51.5394043Z ^[[36;1mif [ "$RUNNER_OS" = Linux ]; then^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:51.5394434Z ^[[36;1m  sudo apt-get update -q^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:51.5394836Z ^[[36;1m  sudo apt-get install -y -q clang qemu-user^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:51.5395236Z ^[[36;1mfi^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:51.5430763Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:51.5431320Z env:
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:51.5431628Z   CARGO_TERM_COLOR: always
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:51.5431970Z   TARGET: crate-byteorder
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:51.5432322Z   ENGINES: interpreter tier3 tier4
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:51.5432690Z   RUNNERS: linux-arm
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:51.5433042Z   OPT: O1
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:51.5433330Z   SGP4_TLE_URL: 
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:51.5433627Z   SGP4_TLE_SHA256: 
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:51.5434038Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:51.5434580Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib/pkgconfig
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:51.5435141Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:51.5435643Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:51.5436155Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:51.5436678Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:51.5437131Z   KIND: suite
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:51.5437432Z   HARNESS: crate-byteorder
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:51.5437881Z   EVIDENCE_ROOT: /home/runner/work/_temp/ounce-dispatch-47487215655-1
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:51.5438403Z   CARGO_HOME: /home/runner/.cargo
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:51.5438793Z   CARGO_INCREMENTAL: 0
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:51.5439119Z   CACHE_ON_FAILURE: false
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:51.5439773Z ##[endgroup]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:52.3234734Z Collecting ziglang==0.17.1
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:52.3970042Z   Downloading ziglang-0.17.1-py3-none-manylinux_2_17_aarch64.manylinux2014_aarch64.musllinux_1_1_aarch64.whl.metadata (3.2 kB)
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:52.4098338Z Downloading ziglang-0.17.1-py3-none-manylinux_2_17_aarch64.manylinux2014_aarch64.musllinux_1_1_aarch64.whl (98.1 MB)
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:53.4078801Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 98.1/98.1 MB 101.0 MB/s  0:00:00
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:53.6796750Z Installing collected packages: ziglang
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:56.3511072Z Successfully installed ziglang-0.17.1
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:56.5113233Z Get:1 https://packages.microsoft.com/ubuntu/24.04/prod noble InRelease [3600 B]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:56.5792553Z Get:2 https://packages.microsoft.com/ubuntu/24.04/prod noble/main amd64 Packages [903 kB]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:56.5953441Z Get:3 https://packages.microsoft.com/ubuntu/24.04/prod noble/main arm64 Packages [825 kB]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:56.8676734Z Hit:4 http://ports.ubuntu.com/ubuntu-ports noble InRelease
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:56.9698344Z Get:5 http://ports.ubuntu.com/ubuntu-ports noble-updates InRelease [126 kB]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:57.4098507Z Get:6 http://ports.ubuntu.com/ubuntu-ports noble-backports InRelease [126 kB]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:57.5856475Z Get:7 http://ports.ubuntu.com/ubuntu-ports noble-security InRelease [126 kB]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:57.7489075Z Get:8 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 Packages [1612 kB]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:58.2114529Z Get:9 http://ports.ubuntu.com/ubuntu-ports noble-updates/main Translation-en [326 kB]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:58.3281690Z Get:10 http://ports.ubuntu.com/ubuntu-ports noble-updates/universe arm64 Packages [1791 kB]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:58.5110658Z Get:11 http://ports.ubuntu.com/ubuntu-ports noble-updates/universe Translation-en [348 kB]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:58.6249053Z Get:12 http://ports.ubuntu.com/ubuntu-ports noble-updates/restricted arm64 Packages [3098 kB]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:58.8423099Z Get:13 http://ports.ubuntu.com/ubuntu-ports noble-updates/restricted Translation-en [470 kB]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:58.9510707Z Get:14 http://ports.ubuntu.com/ubuntu-ports noble-updates/multiverse arm64 Packages [101 kB]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:59.0539656Z Get:15 http://ports.ubuntu.com/ubuntu-ports noble-updates/multiverse Translation-en [15.1 kB]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:59.1567246Z Get:16 http://ports.ubuntu.com/ubuntu-ports noble-security/main arm64 Packages [1337 kB]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:59.2758934Z Get:17 http://ports.ubuntu.com/ubuntu-ports noble-security/main Translation-en [250 kB]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:59.5223890Z Get:18 http://ports.ubuntu.com/ubuntu-ports noble-security/universe arm64 Packages [1349 kB]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:59.6418280Z Get:19 http://ports.ubuntu.com/ubuntu-ports noble-security/universe Translation-en [257 kB]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:59.7473959Z Get:20 http://ports.ubuntu.com/ubuntu-ports noble-security/restricted arm64 Packages [2904 kB]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:59.9526464Z Get:21 http://ports.ubuntu.com/ubuntu-ports noble-security/restricted Translation-en [435 kB]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:00.0600825Z Get:22 http://ports.ubuntu.com/ubuntu-ports noble-security/multiverse arm64 Packages [97.2 kB]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:00.1631825Z Get:23 http://ports.ubuntu.com/ubuntu-ports noble-security/multiverse Translation-en [13.2 kB]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:04.0602754Z Fetched 16.5 MB in 4s (4468 kB/s)
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:05.9115256Z Reading package lists...
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:05.9475204Z Reading package lists...
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:06.3312469Z Building dependency tree...
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:06.3319751Z Reading state information...
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:06.6140702Z The following additional packages will be installed:
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:06.6141288Z   qemu-user-binfmt
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:06.6358958Z The following NEW packages will be installed:
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:06.6366634Z   clang qemu-user qemu-user-binfmt
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:06.7779055Z 0 upgraded, 3 newly installed, 0 to remove and 56 not upgraded.
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:06.7779756Z Need to get 12.0 MB of archives.
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:06.7781015Z After this operation, 103 MB of additional disk space will be used.
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:06.7781618Z Get:1 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 clang arm64 1:18.0-59~exp2 [5854 B]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:06.7976276Z Get:2 http://ports.ubuntu.com/ubuntu-ports noble-updates/universe arm64 qemu-user arm64 1:8.2.2+ds-0ubuntu1.20 [12.0 MB]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:06.9990909Z Get:3 http://ports.ubuntu.com/ubuntu-ports noble-updates/universe arm64 qemu-user-binfmt arm64 1:8.2.2+ds-0ubuntu1.20 [3668 B]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:07.2833372Z Fetched 12.0 MB in 0s (34.1 MB/s)
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:07.3153233Z Selecting previously unselected package clang.
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:07.3396278Z (Reading database ... 
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:07.3396587Z (Reading database ... 5%
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:07.3396818Z (Reading database ... 10%
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:07.3397032Z (Reading database ... 15%
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:07.3397245Z (Reading database ... 20%
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:07.3397454Z (Reading database ... 25%
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:07.3398260Z (Reading database ... 30%
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:07.3398528Z (Reading database ... 35%
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:07.3398739Z (Reading database ... 40%
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:07.3398970Z (Reading database ... 45%
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:07.3399353Z (Reading database ... 50%
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:07.3550608Z (Reading database ... 55%
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:07.4069325Z (Reading database ... 60%
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:07.5124230Z (Reading database ... 65%
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:07.6195715Z (Reading database ... 70%
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:07.6726026Z (Reading database ... 75%
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:07.7627768Z (Reading database ... 80%
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:07.8576845Z (Reading database ... 85%
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:07.9747043Z (Reading database ... 90%
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:08.0716291Z (Reading database ... 95%
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:08.0716610Z (Reading database ... 100%
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:08.0716931Z (Reading database ... 219969 files and directories currently installed.)
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:08.0762497Z Preparing to unpack .../clang_1%3a18.0-59~exp2_arm64.deb ...
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:08.0791604Z Unpacking clang (1:18.0-59~exp2) ...
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:08.1039723Z Selecting previously unselected package qemu-user.
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:08.1146515Z Preparing to unpack .../qemu-user_1%3a8.2.2+ds-0ubuntu1.20_arm64.deb ...
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:08.1158547Z Unpacking qemu-user (1:8.2.2+ds-0ubuntu1.20) ...
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:08.8338215Z Selecting previously unselected package qemu-user-binfmt.
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:08.8450097Z Preparing to unpack .../qemu-user-binfmt_1%3a8.2.2+ds-0ubuntu1.20_arm64.deb ...
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:08.8630119Z Unpacking qemu-user-binfmt (1:8.2.2+ds-0ubuntu1.20) ...
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:09.5377605Z Setting up qemu-user (1:8.2.2+ds-0ubuntu1.20) ...
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:09.6234428Z Setting up clang (1:18.0-59~exp2) ...
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:10.2078179Z Setting up qemu-user-binfmt (1:8.2.2+ds-0ubuntu1.20) ...
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:10.2522128Z Processing triggers for man-db (2.12.0-4build2) ...
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:10.2639573Z Not building database; man-db/auto-update is not 'true'.
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:10.3019873Z Processing triggers for systemd (255.4-1ubuntu8.19) ...
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:13.5322011Z 
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:13.5322843Z Running kernel seems to be up-to-date.
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:13.5323152Z 
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:13.5323260Z No services need to be restarted.
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:13.5323426Z 
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:13.5323515Z No containers need to be restarted.
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:13.5323682Z 
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:13.5323798Z No user sessions are running outdated binaries.
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:13.5323997Z 
+On-demand crate-byteorder (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:13.5324179Z No VM guests are running outdated hypervisor (qemu) binaries on this host.
+On-demand crate-byteorder (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	﻿2026-12-05T06:07:15.1166329Z ##[group]Run set -euo pipefail
+On-demand crate-byteorder (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:15.1166685Z ^[[36;1mset -euo pipefail^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:15.1166907Z ^[[36;1mfeatures=native-jit^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:15.1167203Z ^[[36;1mif [ "${NATIVE:-}" = 1 ]; then features="nce native-jit"; fi^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:15.1167589Z ^[[36;1mcargo build --release --locked --features "$features"^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:15.1196140Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+On-demand crate-byteorder (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:15.1196475Z env:
+On-demand crate-byteorder (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:15.1196654Z   CARGO_TERM_COLOR: always
+On-demand crate-byteorder (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:15.1196869Z   TARGET: crate-byteorder
+On-demand crate-byteorder (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:15.1197131Z   ENGINES: interpreter tier3 tier4
+On-demand crate-byteorder (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:15.1197366Z   RUNNERS: linux-arm
+On-demand crate-byteorder (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:15.1197546Z   OPT: O1
+On-demand crate-byteorder (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:15.1197707Z   SGP4_TLE_URL: 
+On-demand crate-byteorder (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:15.1197882Z   SGP4_TLE_SHA256: 
+On-demand crate-byteorder (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:15.1198138Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:15.1198551Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib/pkgconfig
+On-demand crate-byteorder (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:15.1198993Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:15.1199643Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:15.1200019Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:15.1200395Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib
+On-demand crate-byteorder (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:15.1200698Z   KIND: suite
+On-demand crate-byteorder (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:15.1200877Z   HARNESS: crate-byteorder
+On-demand crate-byteorder (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:15.1201176Z   EVIDENCE_ROOT: /home/runner/work/_temp/ounce-dispatch-47487215655-1
+On-demand crate-byteorder (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:15.1201519Z   CARGO_HOME: /home/runner/.cargo
+On-demand crate-byteorder (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:15.1201754Z   CARGO_INCREMENTAL: 0
+On-demand crate-byteorder (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:15.1201954Z   CACHE_ON_FAILURE: false
+On-demand crate-byteorder (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:15.1202313Z   ZIG: /opt/hostedtoolcache/Python/3.12.16/arm64/lib/python3.12/site-packages/ziglang/zig
+On-demand crate-byteorder (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:15.1202712Z ##[endgroup]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:15.1796406Z ^[[1m^[[92m    Updating^[[0m crates.io index
+On-demand crate-byteorder (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:15.3923115Z ^[[1m^[[92m   Compiling^[[0m ounce-core v0.13.1 (/home/runner/work/ounce-core/ounce-core)
+On-demand crate-byteorder (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:15.3924025Z ^[[1m^[[92m   Compiling^[[0m ounce-recompiler v0.1.0 (/home/runner/work/ounce-core/ounce-core/crates/ounce-recompiler)
+On-demand crate-byteorder (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:24.0112677Z ^[[1m^[[92m    Finished^[[0m `release` profile [optimized] target(s) in 8.87s
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run crate-byteorder	﻿2026-12-05T06:07:24.0223774Z ##[group]Run set -uo pipefail
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run crate-byteorder	2026-12-05T06:07:24.0224151Z ^[[36;1mset -uo pipefail^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run crate-byteorder	2026-12-05T06:07:24.0224382Z ^[[36;1moc=target/release/ounce-core^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run crate-byteorder	2026-12-05T06:07:24.0224684Z ^[[36;1mif [ "$RUNNER_OS" = Windows ]; then oc="$oc.exe"; fi^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run crate-byteorder	2026-12-05T06:07:24.0225308Z ^[[36;1mstart=$(date +%s); rc=0^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run crate-byteorder	2026-12-05T06:07:24.0225543Z ^[[36;1mif [ "$KIND" = suite ]; then^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run crate-byteorder	2026-12-05T06:07:24.0225825Z ^[[36;1m  script="scripts/verify/$TARGET.sh"; args=()^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run crate-byteorder	2026-12-05T06:07:24.0226407Z ^[[36;1m  case "$TARGET" in crate-*) script=scripts/verify/crates.sh; args=("${TARGET#crate-}");; esac^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run crate-byteorder	2026-12-05T06:07:24.0227106Z ^[[36;1m  WORK="$EVIDENCE_ROOT/work" OUNCE_CORE="$PWD/$oc" bash "$script" ${args[@]+"${args[@]}"} 2>&1 | tee "$EVIDENCE_ROOT/run.log" || rc=$?^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run crate-byteorder	2026-12-05T06:07:24.0227620Z ^[[36;1melse^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run crate-byteorder	2026-12-05T06:07:24.0227791Z ^[[36;1m  qemu=()^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run crate-byteorder	2026-12-05T06:07:24.0228074Z ^[[36;1m  if [ "$RUNNER_OS" = Linux ]; then qemu=(--qemu qemu-aarch64); fi^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run crate-byteorder	2026-12-05T06:07:24.0228534Z ^[[36;1m  # shellcheck disable=SC2086 # ENGINES is a validated space-separated list^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run crate-byteorder	2026-12-05T06:07:24.0229478Z ^[[36;1m  python3 scripts/verify_linux_elf.py --harness "$HARNESS" --engines $ENGINES --opt "$OPT" "${qemu[@]}" \^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run crate-byteorder	2026-12-05T06:07:24.0230039Z ^[[36;1m    --budget 4000000000 --work "$EVIDENCE_ROOT/work" \^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run crate-byteorder	2026-12-05T06:07:24.0230549Z ^[[36;1m    --host-cc 'python3 -m ziglang cc' --elf-cc 'python3 -m ziglang cc -target aarch64-linux-musl' \^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run crate-byteorder	2026-12-05T06:07:24.0231038Z ^[[36;1m    2>&1 | tee "$EVIDENCE_ROOT/run.log" || rc=$?^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run crate-byteorder	2026-12-05T06:07:24.0231306Z ^[[36;1mfi^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run crate-byteorder	2026-12-05T06:07:24.0231487Z ^[[36;1mecho "RC=$rc" >> "$GITHUB_ENV"^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run crate-byteorder	2026-12-05T06:07:24.0231796Z ^[[36;1mecho "WALL=$(( $(date +%s) - start ))" >> "$GITHUB_ENV"^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run crate-byteorder	2026-12-05T06:07:24.0232094Z ^[[36;1mexit "$rc"^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run crate-byteorder	2026-12-05T06:07:24.0252860Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run crate-byteorder	2026-12-05T06:07:24.0253180Z env:
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run crate-byteorder	2026-12-05T06:07:24.0253358Z   CARGO_TERM_COLOR: always
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run crate-byteorder	2026-12-05T06:07:24.0253567Z   TARGET: crate-byteorder
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run crate-byteorder	2026-12-05T06:07:24.0253793Z   ENGINES: interpreter tier3 tier4
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run crate-byteorder	2026-12-05T06:07:24.0254043Z   RUNNERS: linux-arm
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run crate-byteorder	2026-12-05T06:07:24.0254228Z   OPT: O1
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run crate-byteorder	2026-12-05T06:07:24.0254389Z   SGP4_TLE_URL: 
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run crate-byteorder	2026-12-05T06:07:24.0254563Z   SGP4_TLE_SHA256: 
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run crate-byteorder	2026-12-05T06:07:24.0254828Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run crate-byteorder	2026-12-05T06:07:24.0255233Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib/pkgconfig
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run crate-byteorder	2026-12-05T06:07:24.0255642Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run crate-byteorder	2026-12-05T06:07:24.0256007Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run crate-byteorder	2026-12-05T06:07:24.0256371Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run crate-byteorder	2026-12-05T06:07:24.0256742Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run crate-byteorder	2026-12-05T06:07:24.0257244Z   KIND: suite
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run crate-byteorder	2026-12-05T06:07:24.0257422Z   HARNESS: crate-byteorder
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run crate-byteorder	2026-12-05T06:07:24.0257721Z   EVIDENCE_ROOT: /home/runner/work/_temp/ounce-dispatch-47487215655-1
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run crate-byteorder	2026-12-05T06:07:24.0258067Z   CARGO_HOME: /home/runner/.cargo
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run crate-byteorder	2026-12-05T06:07:24.0258303Z   CARGO_INCREMENTAL: 0
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run crate-byteorder	2026-12-05T06:07:24.0258501Z   CACHE_ON_FAILURE: false
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run crate-byteorder	2026-12-05T06:07:24.0258857Z   ZIG: /opt/hostedtoolcache/Python/3.12.16/arm64/lib/python3.12/site-packages/ziglang/zig
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run crate-byteorder	2026-12-05T06:07:24.0259464Z ##[endgroup]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run crate-byteorder	2026-12-05T06:07:24.0422096Z host: Linux aarch64; work: /home/runner/work/_temp/ounce-dispatch-47487215655-1/work
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run crate-byteorder	2026-12-05T06:07:24.1059741Z info: downloading component rust-std
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run crate-byteorder	2026-12-05T06:07:26.2345960Z == byteorder 1.5.0 (sha256 1fd0f2584146f6f2ef48085050886acf353beff7305ebd1ae69500e27c67f64b)
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run crate-byteorder	2026-12-05T06:08:23.8155226Z byteorder byteorder(lib): elf ok/failed/ignored 680/0/0 rc=0; native 680/0/0 rc=0; differences 0; arch-only tests 0
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run crate-byteorder	2026-12-05T06:08:23.8155946Z RESULT: crates byteorder: 1 test binaries, 680 tests, run-elf matches native
+On-demand crate-byteorder (ubuntu-24.04-arm)	Write verdict	﻿2026-12-05T06:08:23.8216130Z ##[group]Run python3 - <<'PY_VERDICT'
+On-demand crate-byteorder (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:08:23.8216529Z ^[[36;1mpython3 - <<'PY_VERDICT'^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:08:23.8216775Z ^[[36;1mimport json, os, pathlib^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:08:23.8217164Z ^[[36;1mroot = pathlib.Path(os.environ.get('EVIDENCE_ROOT') or os.environ['RUNNER_TEMP'])^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:08:23.8217604Z ^[[36;1mroot.mkdir(parents=True, exist_ok=True)^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:08:23.8218236Z ^[[36;1munsupported = os.environ.get('UNSUPPORTED', '')^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:08:23.8218542Z ^[[36;1mrc = os.environ.get('RC', '')^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:08:23.8218919Z ^[[36;1mverdict = 'unsupported' if unsupported else ('pass' if rc == '0' else 'fail')^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:08:23.8219583Z ^[[36;1mlog = root / 'run.log'^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:08:23.8219814Z ^[[36;1mresult = ''^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:08:23.8220009Z ^[[36;1mif log.exists():^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:08:23.8220400Z ^[[36;1m    lines = [l for l in log.read_text(errors='replace').splitlines() if l.startswith('RESULT:')]^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:08:23.8220850Z ^[[36;1m    result = lines[-1] if lines else ''^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:08:23.8221153Z ^[[36;1mdata = {^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:08:23.8221437Z ^[[36;1m    'target': os.environ['TARGET'], 'kind': os.environ.get('KIND', ''),^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:08:23.8221883Z ^[[36;1m    'runner': os.environ['RUNNER_OS'] + '/' + os.environ['RUNNER_ARCH'],^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:08:23.8222398Z ^[[36;1m    'sha': os.environ['GITHUB_SHA'], 'engines': os.environ['ENGINES'], 'opt': os.environ['OPT'],^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:08:23.8222925Z ^[[36;1m    'rc': rc, 'wall_seconds': os.environ.get('WALL', ''), 'verdict': verdict,^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:08:23.8223328Z ^[[36;1m    'result_line': result, 'note': unsupported,^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:08:23.8223602Z ^[[36;1m}^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:08:23.8223875Z ^[[36;1m(root / 'verdict.json').write_text(json.dumps(data, indent=2) + '\n')^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:08:23.8224348Z ^[[36;1mwith open(os.environ['GITHUB_STEP_SUMMARY'], 'a', encoding='utf-8') as out:^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:08:23.8224817Z ^[[36;1m    out.write(f"### {data['target']} on {data['runner']}: {verdict}\n\n")^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:08:23.8225262Z ^[[36;1m    for k in ('kind', 'sha', 'rc', 'wall_seconds', 'result_line', 'note'):^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:08:23.8225604Z ^[[36;1m        if data[k]:^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:08:23.8225846Z ^[[36;1m            out.write(f"- {k}: `{data[k]}`\n")^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:08:23.8226127Z ^[[36;1mprint(json.dumps(data))^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:08:23.8226358Z ^[[36;1mPY_VERDICT^[[0m
+On-demand crate-byteorder (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:08:23.8246127Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+On-demand crate-byteorder (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:08:23.8246447Z env:
+On-demand crate-byteorder (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:08:23.8246622Z   CARGO_TERM_COLOR: always
+On-demand crate-byteorder (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:08:23.8246836Z   TARGET: crate-byteorder
+On-demand crate-byteorder (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:08:23.8247054Z   ENGINES: interpreter tier3 tier4
+On-demand crate-byteorder (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:08:23.8247280Z   RUNNERS: linux-arm
+On-demand crate-byteorder (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:08:23.8247462Z   OPT: O1
+On-demand crate-byteorder (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:08:23.8247620Z   SGP4_TLE_URL: 
+On-demand crate-byteorder (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:08:23.8247796Z   SGP4_TLE_SHA256: 
+On-demand crate-byteorder (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:08:23.8248051Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:08:23.8248460Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib/pkgconfig
+On-demand crate-byteorder (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:08:23.8248883Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:08:23.8249450Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:08:23.8249827Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:08:23.8250224Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib
+On-demand crate-byteorder (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:08:23.8250542Z   KIND: suite
+On-demand crate-byteorder (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:08:23.8250718Z   HARNESS: crate-byteorder
+On-demand crate-byteorder (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:08:23.8251016Z   EVIDENCE_ROOT: /home/runner/work/_temp/ounce-dispatch-47487215655-1
+On-demand crate-byteorder (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:08:23.8251356Z   CARGO_HOME: /home/runner/.cargo
+On-demand crate-byteorder (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:08:23.8251585Z   CARGO_INCREMENTAL: 0
+On-demand crate-byteorder (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:08:23.8251788Z   CACHE_ON_FAILURE: false
+On-demand crate-byteorder (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:08:23.8252141Z   ZIG: /opt/hostedtoolcache/Python/3.12.16/arm64/lib/python3.12/site-packages/ziglang/zig
+On-demand crate-byteorder (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:08:23.8252531Z   RC: 0
+On-demand crate-byteorder (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:08:23.8252690Z   WALL: 59
+On-demand crate-byteorder (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:08:23.8252852Z ##[endgroup]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:08:23.8497545Z {"target": "crate-byteorder", "kind": "suite", "runner": "Linux/ARM64", "sha": "bee80e4f766e58d80aa6e23a3ea33e757ccb9140", "engines": "interpreter tier3 tier4", "opt": "O1", "rc": "0", "wall_seconds": "59", "verdict": "pass", "result_line": "RESULT: crates byteorder: 1 test binaries, 680 tests, run-elf matches native", "note": ""}
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	﻿2026-12-05T06:08:23.8616309Z ##[group]Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:08:23.8617020Z with:
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:08:23.8617260Z   name: dispatch-crate-byteorder-ubuntu-24.04-arm
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:08:23.8618945Z   path: /home/runner/work/_temp/ounce-dispatch-47487215655-1/verdict.json
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	/home/runner/work/_temp/ounce-dispatch-47487215655-1/run.log
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	/home/runner/work/_temp/ounce-dispatch-47487215655-1/work/**/report.json
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	/home/runner/work/_temp/ounce-dispatch-47487215655-1/work/**/out.*
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	/home/runner/work/_temp/ounce-dispatch-47487215655-1/work/**/err.*
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	/home/runner/work/_temp/ounce-dispatch-47487215655-1/work/**/*.stdout
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	/home/runner/work/_temp/ounce-dispatch-47487215655-1/work/**/*.stderr
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:08:23.8620855Z   if-no-files-found: warn
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:08:23.8621065Z   retention-days: 30
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:08:23.8621262Z   compression-level: 6
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:08:23.8621459Z   overwrite: false
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:08:23.8621659Z   include-hidden-files: false
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:08:23.8621878Z   archive: true
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:08:23.8622088Z env:
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:08:23.8622260Z   CARGO_TERM_COLOR: always
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:08:23.8622470Z   TARGET: crate-byteorder
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:08:23.8622692Z   ENGINES: interpreter tier3 tier4
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:08:23.8622921Z   RUNNERS: linux-arm
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:08:23.8623104Z   OPT: O1
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:08:23.8623262Z   SGP4_TLE_URL: 
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:08:23.8623438Z   SGP4_TLE_SHA256: 
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:08:23.8623697Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:08:23.8624105Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib/pkgconfig
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:08:23.8624517Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:08:23.8624893Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:08:23.8625261Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:08:23.8625635Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:08:23.8625941Z   KIND: suite
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:08:23.8626132Z   HARNESS: crate-byteorder
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:08:23.8626444Z   EVIDENCE_ROOT: /home/runner/work/_temp/ounce-dispatch-47487215655-1
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:08:23.8626788Z   CARGO_HOME: /home/runner/.cargo
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:08:23.8627017Z   CARGO_INCREMENTAL: 0
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:08:23.8627224Z   CACHE_ON_FAILURE: false
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:08:23.8627588Z   ZIG: /opt/hostedtoolcache/Python/3.12.16/arm64/lib/python3.12/site-packages/ziglang/zig
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:08:23.8627979Z   RC: 0
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:08:23.8628138Z   WALL: 59
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:08:23.8628308Z ##[endgroup]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:08:24.0824084Z Multiple search paths detected. Calculating the least common ancestor of all paths
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:08:24.0826371Z The least common ancestor is /home/runner/work/_temp/ounce-dispatch-47487215655-1. This will be the root directory of the artifact
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:08:24.0826983Z With the provided path, there will be 2 files uploaded
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:08:24.0831401Z Artifact name is valid!
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:08:24.0831924Z Root directory input is valid!
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:08:24.2938399Z Uploading artifact: dispatch-crate-byteorder-ubuntu-24.04-arm.zip
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:08:24.2971237Z Beginning upload of artifact content to blob storage
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:08:24.3534096Z Uploaded bytes 761
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:08:24.3671784Z Finished uploading artifact content to blob storage!
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:08:24.3672572Z SHA256 digest of uploaded artifact is 8ce7e69b3c2679b9a8279e64b4bb80f494a6f48d2d3fd08fd0ab36b30cf916b5
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:08:24.3673802Z Finalizing artifact upload
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:08:24.6958054Z Artifact dispatch-crate-byteorder-ubuntu-24.04-arm successfully finalized. Artifact ID 15919295120
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:08:24.6958929Z Artifact dispatch-crate-byteorder-ubuntu-24.04-arm has been successfully uploaded! Final size is 761 bytes. Artifact ID is 15919295120
+On-demand crate-byteorder (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:08:24.6963076Z Artifact download URL: https://github.com/hffgzktbcc-blip/ounce-core/actions/runs/47487215655/artifacts/15919295120
+On-demand crate-byteorder (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	﻿2026-12-05T06:08:24.7169576Z Post job cleanup.
+On-demand crate-byteorder (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:08:24.8322790Z ##[group]Cache Configuration
+On-demand crate-byteorder (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:08:24.8323170Z Cache Provider:
+On-demand crate-byteorder (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:08:24.8324047Z     github
+On-demand crate-byteorder (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:08:24.8324233Z Workspaces:
+On-demand crate-byteorder (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:08:24.8324445Z     /home/runner/work/ounce-core/ounce-core
+On-demand crate-byteorder (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:08:24.8324715Z Cache Paths:
+On-demand crate-byteorder (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:08:24.8324902Z     /home/runner/.cargo/bin
+On-demand crate-byteorder (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:08:24.8325134Z     /home/runner/.cargo/.crates.toml
+On-demand crate-byteorder (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:08:24.8325408Z     /home/runner/.cargo/.crates2.json
+On-demand crate-byteorder (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:08:24.8326427Z     /home/runner/.cargo/registry
+On-demand crate-byteorder (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:08:24.8326682Z     /home/runner/.cargo/git
+On-demand crate-byteorder (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:08:24.8326939Z     /home/runner/work/ounce-core/ounce-core/target
+On-demand crate-byteorder (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:08:24.8327218Z Restore Key:
+On-demand crate-byteorder (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:08:24.8327460Z     v0-rust-dispatch-native-jit-Linux-arm64-e3140d2f
+On-demand crate-byteorder (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:08:24.8327753Z Cache Key:
+On-demand crate-byteorder (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:08:24.8328019Z     v0-rust-dispatch-native-jit-Linux-arm64-e3140d2f-d4396b6b
+On-demand crate-byteorder (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:08:24.8328341Z .. Prefix:
+On-demand crate-byteorder (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:08:24.8328620Z   - v0-rust-dispatch-native-jit-Linux-arm64
+On-demand crate-byteorder (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:08:24.8328908Z .. Environment considered:
+On-demand crate-byteorder (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:08:24.8329134Z   - Rust Versions:
+On-demand crate-byteorder (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:08:24.8329684Z     - 1.100.1 aarch64-unknown-linux-gnu 20ddd01716a87c0fcf06ae4752d85a4abc15bcdf
+On-demand crate-byteorder (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:08:24.8330058Z   - CARGO_HOME
+On-demand crate-byteorder (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:08:24.8330242Z   - CARGO_INCREMENTAL
+On-demand crate-byteorder (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:08:24.8330441Z   - CARGO_TERM_COLOR
+On-demand crate-byteorder (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:08:24.8330648Z .. Lockfiles considered:
+On-demand crate-byteorder (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:08:24.8330905Z   - /home/runner/work/ounce-core/ounce-core/Cargo.lock
+On-demand crate-byteorder (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:08:24.8331241Z   - /home/runner/work/ounce-core/ounce-core/Cargo.toml
+On-demand crate-byteorder (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:08:24.8331630Z   - /home/runner/work/ounce-core/ounce-core/crates/ounce-nce/Cargo.toml
+On-demand crate-byteorder (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:08:24.8332101Z   - /home/runner/work/ounce-core/ounce-core/crates/ounce-recompiler/Cargo.toml
+On-demand crate-byteorder (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:08:24.8332664Z ##[endgroup]
+On-demand crate-byteorder (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:08:24.8332773Z 
+On-demand crate-byteorder (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:08:24.8936521Z ... Cleaning /home/runner/work/ounce-core/ounce-core/target ...
+On-demand crate-byteorder (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:08:24.9109533Z ... Cleaning cargo registry (cache-all-crates: false) ...
+On-demand crate-byteorder (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:08:25.1133334Z ... Cleaning cargo/bin ...
+On-demand crate-byteorder (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:08:25.1140243Z ... Cleaning cargo git cache ...
+On-demand crate-byteorder (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:08:25.1149696Z ... Saving cache ...
+On-demand crate-byteorder (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:08:25.1319497Z [command]/usr/bin/tar --posix -cf cache.tzst --exclude cache.tzst -P -C /home/runner/work/ounce-core/ounce-core --files-from manifest.txt --use-compress-program zstdmt
+On-demand crate-byteorder (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:08:26.7652218Z Sent 93192192 of 102255909 (91.1%), 88.9 MBs/sec
+On-demand crate-byteorder (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:08:27.0858141Z Sent 102255909 of 102255909 (100.0%), 73.7 MBs/sec
+On-demand crate-byteorder (ubuntu-24.04-arm)	Post Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	﻿2026-12-05T06:08:27.2499762Z Post job cleanup.
+On-demand crate-byteorder (ubuntu-24.04-arm)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	﻿2026-12-05T06:08:27.3652613Z Post job cleanup.
+On-demand crate-byteorder (ubuntu-24.04-arm)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:08:27.4424035Z [command]/usr/bin/git version
+On-demand crate-byteorder (ubuntu-24.04-arm)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:08:27.4462468Z git version 2.56.1
+On-demand crate-byteorder (ubuntu-24.04-arm)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:08:27.4496701Z Temporarily overriding HOME='/home/runner/work/_temp/23a7b3f4-f05d-45f3-a409-8e9c15ef0eb2' before making global git config changes
+On-demand crate-byteorder (ubuntu-24.04-arm)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:08:27.4497700Z Adding repository directory to the temporary git global config as a safe directory
+On-demand crate-byteorder (ubuntu-24.04-arm)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:08:27.4502353Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/ounce-core/ounce-core
+On-demand crate-byteorder (ubuntu-24.04-arm)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:08:27.4541415Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+On-demand crate-byteorder (ubuntu-24.04-arm)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:08:27.4576163Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+On-demand crate-byteorder (ubuntu-24.04-arm)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:08:27.4822394Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+On-demand crate-byteorder (ubuntu-24.04-arm)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:08:27.4859521Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+On-demand crate-byteorder (ubuntu-24.04-arm)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:08:27.5096801Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+On-demand crate-byteorder (ubuntu-24.04-arm)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:08:27.5144129Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+On-demand crate-byteorder (ubuntu-24.04-arm)	Complete job	﻿2026-12-05T06:08:27.5521755Z Cleaning up orphan processes
+On-demand crate-byteorder (ubuntu-24.04-arm)	Complete job	2026-12-05T06:08:27.5963988Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@11d5960a326750d5838078e36cf38b85af677262. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

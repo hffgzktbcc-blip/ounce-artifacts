@@ -1,0 +1,1029 @@
+On-demand xxhash (ubuntu-24.04-arm)	Set up job	﻿2026-12-05T06:06:42.7797901Z Current runner version: '2.338.2'
+On-demand xxhash (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:42.7815191Z ##[group]Runner Image Provisioner
+On-demand xxhash (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:42.7815824Z Hosted Compute Agent
+On-demand xxhash (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:42.7816290Z Version: 20261111.635
+On-demand xxhash (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:42.7816753Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+On-demand xxhash (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:42.7817276Z Build Date: 2026-11-11T01:49:01Z
+On-demand xxhash (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:42.7817808Z Worker ID: {549be0c7-fe29-4791-9728-cf72a0d8bc39}
+On-demand xxhash (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:42.7818300Z Region: westus2
+On-demand xxhash (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:42.7818727Z Cloud: Azure
+On-demand xxhash (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:42.7819142Z ##[endgroup]
+On-demand xxhash (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:42.7820145Z ##[group]Operating System
+On-demand xxhash (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:42.7820594Z Ubuntu
+On-demand xxhash (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:42.7820959Z 24.04.5
+On-demand xxhash (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:42.7821302Z LTS
+On-demand xxhash (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:42.7821957Z ##[endgroup]
+On-demand xxhash (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:42.7822366Z ##[group]Runner Image
+On-demand xxhash (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:42.7822801Z Image: ubuntu-24.04-arm
+On-demand xxhash (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:42.7823221Z Version: 20261129.199.1
+On-demand xxhash (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:42.7824021Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24-arm64/20261129.199/images/ubuntu/Ubuntu2404-Arm64-Readme.md
+On-demand xxhash (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:42.7825283Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24-arm64%2F20261129.199
+On-demand xxhash (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:42.7826024Z ##[endgroup]
+On-demand xxhash (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:42.7826789Z ##[group]GITHUB_TOKEN Permissions
+On-demand xxhash (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:42.7828125Z Contents: read
+On-demand xxhash (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:42.7828525Z Metadata: read
+On-demand xxhash (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:42.7828936Z ##[endgroup]
+On-demand xxhash (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:42.7830431Z Secret source: Actions
+On-demand xxhash (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:42.7831036Z Cache mode: write
+On-demand xxhash (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:42.7831616Z Prepare workflow directory
+On-demand xxhash (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:42.8175090Z Prepare all required actions
+On-demand xxhash (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:42.8223710Z Getting action download info
+On-demand xxhash (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:43.1654010Z Download action repository 'actions/checkout@11d5960a326750d5838078e36cf38b85af677262' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+On-demand xxhash (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:43.2566541Z Download action repository 'actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0' (SHA:6d4fd22b20465ccc0f7354476588e8df7c9ca0e0)
+On-demand xxhash (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:43.3241932Z Download action repository 'dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca' (SHA:39008827e6b4319a349e9a42dfc90579dd25f1ca)
+On-demand xxhash (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:43.4875135Z Download action repository 'Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0' (SHA:d1527c8f67ef9af357290475d4af4b0fab8f12e0)
+On-demand xxhash (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:43.6986841Z Download action repository 'actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9' (SHA:cf430e030ddbb5b0abf93d22962f4752f3646cd9)
+On-demand xxhash (ubuntu-24.04-arm)	Set up job	2026-12-05T06:06:43.8557162Z Complete job name: On-demand xxhash (ubuntu-24.04-arm)
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	﻿2026-12-05T06:06:43.9064424Z ##[group]Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:43.9065236Z with:
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:43.9065635Z   persist-credentials: false
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:43.9066177Z   repository: hffgzktbcc-blip/ounce-core
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:43.9069331Z   token: ***
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:43.9069910Z   ssh-strict: true
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:43.9070320Z   ssh-user: git
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:43.9070710Z   clean: true
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:43.9071179Z   sparse-checkout-cone-mode: true
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:43.9071677Z   fetch-depth: 1
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:43.9072091Z   fetch-tags: false
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:43.9072537Z   show-progress: true
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:43.9072941Z   lfs: false
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:43.9073382Z   submodules: false
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:43.9073821Z   set-safe-directory: true
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:43.9074304Z   allow-unsafe-pr-checkout: false
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:43.9074883Z env:
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:43.9075270Z   CARGO_TERM_COLOR: always
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:43.9075716Z   TARGET: xxhash
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:43.9076218Z   ENGINES: interpreter tier3 tier4
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:43.9076762Z   RUNNERS: linux-arm
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:43.9077165Z   OPT: O1
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:43.9077538Z   SGP4_TLE_URL: 
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:43.9077981Z   SGP4_TLE_SHA256: 
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:43.9078400Z ##[endgroup]
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:43.9718791Z Syncing repository: hffgzktbcc-blip/ounce-core
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:43.9720620Z ##[group]Getting Git version info
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:43.9721277Z Working directory is '/home/runner/work/ounce-core/ounce-core'
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:43.9731354Z [command]/usr/bin/git version
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:43.9799415Z git version 2.56.1
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:43.9809766Z ##[endgroup]
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:43.9817074Z Temporarily overriding HOME='/home/runner/work/_temp/4ec157c8-671f-40dc-a96b-832903c99742' before making global git config changes
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:43.9818318Z Adding repository directory to the temporary git global config as a safe directory
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:43.9820366Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/ounce-core/ounce-core
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:43.9846508Z Deleting the contents of '/home/runner/work/ounce-core/ounce-core'
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:43.9848509Z ##[group]Initializing the repository
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:43.9851329Z [command]/usr/bin/git init /home/runner/work/ounce-core/ounce-core
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:43.9926010Z hint: Using 'master' as the name for the initial branch. This default branch name
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:43.9927252Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:43.9930164Z hint: to use in all of your new repositories, which will suppress this warning,
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:43.9930982Z hint: call:
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:43.9931492Z hint:
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:43.9932077Z hint: 	git config --global init.defaultBranch <name>
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:43.9932703Z hint:
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:43.9933315Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:43.9934242Z hint: 'development'. The just-created branch can be renamed via this command:
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:43.9934976Z hint:
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:43.9935525Z hint: 	git branch -m <name>
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:43.9936486Z hint:
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:43.9937240Z hint: Disable this message with "git config set advice.defaultBranchName false"
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:43.9938260Z Initialized empty Git repository in /home/runner/work/ounce-core/ounce-core/.git/
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:43.9939990Z [command]/usr/bin/git remote add origin https://github.com/hffgzktbcc-blip/ounce-core
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:43.9969430Z ##[endgroup]
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:43.9970326Z ##[group]Disabling automatic garbage collection
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:43.9970924Z [command]/usr/bin/git config --local gc.auto 0
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:43.9992879Z ##[endgroup]
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:43.9993508Z ##[group]Setting up auth
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:43.9996712Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:44.0016460Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:44.0253151Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:44.0268756Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:44.0415246Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:44.0439746Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:44.0579479Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:44.0610242Z ##[endgroup]
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:44.0611079Z ##[group]Fetching the repository
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:44.0615182Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +bee80e4f766e58d80aa6e23a3ea33e757ccb9140:refs/remotes/origin/main
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:44.7754037Z From https://github.com/hffgzktbcc-blip/ounce-core
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:44.7755920Z  * [new ref]         bee80e4f766e58d80aa6e23a3ea33e757ccb9140 -> origin/main
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:44.7759527Z ##[endgroup]
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:44.7760927Z ##[group]Determining the checkout info
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:44.7762478Z ##[endgroup]
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:44.7763623Z [command]/usr/bin/git sparse-checkout disable
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:44.7794903Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:44.7816870Z ##[group]Checking out the ref
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:44.7818945Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:44.8745109Z Switched to a new branch 'main'
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:44.8746817Z branch 'main' set up to track 'origin/main'.
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:44.8753128Z ##[endgroup]
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:44.8782976Z [command]/usr/bin/git log -1 --format=%H
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:44.8800617Z bee80e4f766e58d80aa6e23a3ea33e757ccb9140
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:44.8808934Z ##[group]Removing auth
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:44.8810380Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:44.8833699Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:44.8974855Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:44.8992424Z http.https://github.com/.extraheader
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:44.9000892Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:44.9019679Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:44.9155407Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:44.9178058Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:06:44.9315897Z ##[endgroup]
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	﻿2026-12-05T06:06:44.9556314Z ##[group]Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-05T06:06:44.9557391Z with:
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-05T06:06:44.9557991Z   python-version: 3.12
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-05T06:06:44.9558612Z   check-latest: false
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-05T06:06:44.9563804Z   token: ***
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-05T06:06:44.9564654Z   mirror: https://raw.githubusercontent.com/actions/python-versions/main
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-05T06:06:44.9565667Z   update-environment: true
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-05T06:06:44.9566357Z   allow-prereleases: false
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-05T06:06:44.9567004Z   freethreaded: false
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-05T06:06:44.9567612Z env:
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-05T06:06:44.9568161Z   CARGO_TERM_COLOR: always
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-05T06:06:44.9568791Z   TARGET: xxhash
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-05T06:06:44.9569420Z   ENGINES: interpreter tier3 tier4
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-05T06:06:44.9570145Z   RUNNERS: linux-arm
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-05T06:06:44.9570739Z   OPT: O1
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-05T06:06:44.9571272Z   SGP4_TLE_URL: 
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-05T06:06:44.9571838Z   SGP4_TLE_SHA256: 
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-05T06:06:44.9572414Z ##[endgroup]
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-05T06:06:45.0305401Z ##[group]Installed versions
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-05T06:06:45.0361067Z Successfully set up CPython (3.12.16)
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-05T06:06:45.0362156Z ##[endgroup]
+On-demand xxhash (ubuntu-24.04-arm)	Resolve target	﻿2026-12-05T06:06:45.0485977Z ##[group]Run set -euo pipefail
+On-demand xxhash (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:45.0486853Z ^[[36;1mset -euo pipefail^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:45.0487759Z ^[[36;1mcase "$TARGET" in^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:45.0488782Z ^[[36;1m  ''|*[!A-Za-z0-9._-]*) echo "::error::target must be a plain name (got '$TARGET')"; exit 1;;^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:45.0489950Z ^[[36;1mesac^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:45.0490498Z ^[[36;1mharness="$TARGET"^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:45.0491193Z ^[[36;1mif [ "${TARGET#harness-}" != "$TARGET" ]; then^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:45.0492438Z ^[[36;1m  harness="${TARGET#harness-}"  # harness-<name>: the harness even when a suite has the same name^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:45.0493568Z ^[[36;1m  kind=harness^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:45.0494243Z ^[[36;1melif [ -f "scripts/verify/$TARGET.sh" ]; then^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:45.0495038Z ^[[36;1m  kind=suite^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:45.0495716Z ^[[36;1melif [ "${TARGET#crate-}" != "$TARGET" ]; then^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:45.0496887Z ^[[36;1m  kind=suite  # crate-<name>: scripts/verify/crates.sh rejects names outside its table^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:45.0498199Z ^[[36;1melse^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:45.0498748Z ^[[36;1m  kind=harness^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:45.0499319Z ^[[36;1mfi^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:45.0501119Z ^[[36;1mif [ "$kind" = harness ] && ! python3 -c "import json,sys; d=json.load(open('docs/verify/differential.json')); h=d.get('harnesses', d); sys.exit(0 if any(x.get('name') == sys.argv[1] for x in h) else 1)" "$harness"; then^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:45.0503732Z ^[[36;1m  echo "::error::unknown target '$TARGET': not scripts/verify/$TARGET.sh and not a harness in docs/verify/differential.json"; exit 1^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:45.0505107Z ^[[36;1mfi^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:45.0505656Z ^[[36;1mfor e in $ENGINES; do^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:45.0506291Z ^[[36;1m  case "$e" in^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:45.0506936Z ^[[36;1m    interpreter|tier3|tier4) ;;^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:45.0507652Z ^[[36;1m    native)^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:45.0509029Z ^[[36;1m      if [ "$RUNNERS" != linux-arm ]; then echo "::error::engine 'native' runs only on an AArch64 Linux host; set runners=linux-arm (got '$RUNNERS')"; exit 1; fi^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:45.0510657Z ^[[36;1m      echo "NATIVE=1" >> "$GITHUB_ENV";;^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:45.0511530Z ^[[36;1m    *) echo "::error::unknown engine '$e'"; exit 1;;^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:45.0512287Z ^[[36;1m  esac^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:45.0512828Z ^[[36;1mdone^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:45.0513658Z ^[[36;1mevidence="$RUNNER_TEMP/ounce-dispatch-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:45.0514781Z ^[[36;1mmkdir -p "$evidence"^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:45.0515386Z ^[[36;1m{^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:45.0515933Z ^[[36;1m  echo "KIND=$kind"^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:45.0516580Z ^[[36;1m  echo "HARNESS=$harness"^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:45.0517270Z ^[[36;1m  echo "EVIDENCE_ROOT=$evidence"^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:45.0517977Z ^[[36;1m} >> "$GITHUB_ENV"^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:45.0519029Z ^[[36;1m# The bigtech suites build a native oracle with clang and POSIX tools, and blake3's oracle^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:45.0520623Z ^[[36;1m# needs an AArch64 host; windows-latest is x86-64, so only harness targets run there.^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:45.0521849Z ^[[36;1mif [ "$kind" = suite ] && [ "$RUNNER_OS" = Windows ]; then^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:45.0523442Z ^[[36;1m  echo "UNSUPPORTED=scripts/verify suites need clang, POSIX tools and an AArch64 native oracle; use linux-arm or macos-arm" >> "$GITHUB_ENV"^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:45.0524888Z ^[[36;1mfi^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:45.0525616Z ^[[36;1mecho "target=$TARGET kind=$kind os=$RUNNER_OS/$RUNNER_ARCH"^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:45.0559197Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+On-demand xxhash (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:45.0560315Z env:
+On-demand xxhash (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:45.0560873Z   CARGO_TERM_COLOR: always
+On-demand xxhash (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:45.0561473Z   TARGET: xxhash
+On-demand xxhash (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:45.0562046Z   ENGINES: interpreter tier3 tier4
+On-demand xxhash (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:45.0562761Z   RUNNERS: linux-arm
+On-demand xxhash (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:45.0563295Z   OPT: O1
+On-demand xxhash (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:45.0563810Z   SGP4_TLE_URL: 
+On-demand xxhash (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:45.0564339Z   SGP4_TLE_SHA256: 
+On-demand xxhash (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:45.0565025Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand xxhash (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:45.0566102Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib/pkgconfig
+On-demand xxhash (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:45.0567431Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand xxhash (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:45.0568406Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand xxhash (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:45.0569598Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand xxhash (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:45.0570560Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib
+On-demand xxhash (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:45.0571425Z ##[endgroup]
+On-demand xxhash (ubuntu-24.04-arm)	Resolve target	2026-12-05T06:06:45.0648514Z target=xxhash kind=suite os=Linux/ARM64
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	﻿2026-12-05T06:06:45.0958637Z ##[group]Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.0959647Z with:
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.0960134Z   toolchain: stable
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.0960686Z env:
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.0961203Z   CARGO_TERM_COLOR: always
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.0961816Z   TARGET: xxhash
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.0962371Z   ENGINES: interpreter tier3 tier4
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.0962987Z   RUNNERS: linux-arm
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.0963548Z   OPT: O1
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.0964178Z   SGP4_TLE_URL: 
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.0964704Z   SGP4_TLE_SHA256: 
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.0965358Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.0966313Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib/pkgconfig
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.0967320Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.0968204Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.0969087Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.0970084Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.0970843Z   KIND: suite
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.0971345Z   HARNESS: xxhash
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.0972016Z   EVIDENCE_ROOT: /home/runner/work/_temp/ounce-dispatch-47487209838-1
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.0972829Z ##[endgroup]
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1035970Z ##[start-action display=Parse toolchain version;id=__dtolnay_rust-toolchain.parse]
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1071258Z ##[group]Run if [[ -z $toolchain ]]; then
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1071980Z ^[[36;1mif [[ -z $toolchain ]]; then^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1073094Z ^[[36;1m  # GitHub does not enforce `required: true` inputs itself. https://github.com/actions/runner/issues/1070^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1074237Z ^[[36;1m  echo "'toolchain' is a required input" >&2^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1074896Z ^[[36;1m  exit 1^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1075670Z ^[[36;1melif [[ $toolchain =~ ^stable' '[0-9]+' '(year|month|week|day)s?' 'ago$ ]]; then^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1076563Z ^[[36;1m  if [[ Linux == macOS ]]; then^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1077685Z ^[[36;1m    echo "toolchain=1.$((($(date -v-$(sed 's/stable \([0-9]*\) \(.\).*/\1\2/' <<< $toolchain) +%s)/60/60/24-16569)/7/6))" >> $GITHUB_OUTPUT^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1078816Z ^[[36;1m  else^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1079753Z ^[[36;1m    echo "toolchain=1.$((($(date --date "${toolchain#stable }" +%s)/60/60/24-16569)/7/6))" >> $GITHUB_OUTPUT^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1080773Z ^[[36;1m  fi^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1081454Z ^[[36;1melif [[ $toolchain =~ ^stable' 'minus' '[0-9]+' 'releases?$ ]]; then^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1082574Z ^[[36;1m  echo "toolchain=1.$((($(date +%s)/60/60/24-16569)/7/6-${toolchain//[^0-9]/}))" >> $GITHUB_OUTPUT^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1083588Z ^[[36;1melif [[ $toolchain =~ ^1\.[0-9]+$ ]]; then^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1084730Z ^[[36;1m  echo "toolchain=1.$((i=${toolchain#1.}, c=($(date +%s)/60/60/24-16569)/7/6, i+9*i*(10*i<=c)+90*i*(100*i<=c)))" >> $GITHUB_OUTPUT^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1085843Z ^[[36;1melse^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1086331Z ^[[36;1m  delimiter=EOF^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1087050Z ^[[36;1m  while [[ $toolchain == *$delimiter* ]]; do delimiter+=_; done^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1088138Z ^[[36;1m  printf 'toolchain<<%s\n%s\n%s\n' "$delimiter" "$toolchain" "$delimiter" >> $GITHUB_OUTPUT^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1089082Z ^[[36;1mfi^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1108078Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1108836Z env:
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1109339Z   CARGO_TERM_COLOR: always
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1110022Z   TARGET: xxhash
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1110578Z   ENGINES: interpreter tier3 tier4
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1111173Z   RUNNERS: linux-arm
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1111681Z   OPT: O1
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1112159Z   SGP4_TLE_URL: 
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1112644Z   SGP4_TLE_SHA256: 
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1113295Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1114219Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib/pkgconfig
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1115185Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1116242Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1117101Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1117991Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1118725Z   KIND: suite
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1119183Z   HARNESS: xxhash
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1119941Z   EVIDENCE_ROOT: /home/runner/work/_temp/ounce-dispatch-47487209838-1
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1120822Z   toolchain: stable
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1121355Z ##[endgroup]
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1283475Z ##[end-action id=__dtolnay_rust-toolchain.parse;outcome=success;conclusion=success;duration_ms=24]
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1288737Z ##[start-action display=Set $CARGO_HOME;id=__dtolnay_rust-toolchain.__run]
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1315566Z ##[group]Run echo CARGO_HOME=${CARGO_HOME:-"$HOME/.cargo"} >> $GITHUB_ENV
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1316521Z ^[[36;1mecho CARGO_HOME=${CARGO_HOME:-"$HOME/.cargo"} >> $GITHUB_ENV^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1336090Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1336768Z env:
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1337202Z   CARGO_TERM_COLOR: always
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1337692Z   TARGET: xxhash
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1338170Z   ENGINES: interpreter tier3 tier4
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1338715Z   RUNNERS: linux-arm
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1339164Z   OPT: O1
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1339612Z   SGP4_TLE_URL: 
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1340053Z   SGP4_TLE_SHA256: 
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1340659Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1341540Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib/pkgconfig
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1342431Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1343235Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1344038Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1344854Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1345556Z   KIND: suite
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1345984Z   HARNESS: xxhash
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1346599Z   EVIDENCE_ROOT: /home/runner/work/_temp/ounce-dispatch-47487209838-1
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1347337Z ##[endgroup]
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1393974Z ##[end-action id=__dtolnay_rust-toolchain.__run;outcome=success;conclusion=success;duration_ms=10]
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1397684Z ##[start-action display=Install rustup if needed;id=__dtolnay_rust-toolchain.__run_2]
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1427455Z ##[group]Run if ! command -v rustup &>/dev/null; then
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1428207Z ^[[36;1mif ! command -v rustup &>/dev/null; then^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1429688Z ^[[36;1m  curl --proto '=https' --tlsv1.2 --retry 10 --retry-connrefused --location --silent --show-error --fail https://sh.rustup.rs | sh -s -- --default-toolchain none -y^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1431124Z ^[[36;1m  echo "$CARGO_HOME/bin" >> $GITHUB_PATH^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1431725Z ^[[36;1mfi^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1449015Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1449783Z env:
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1450218Z   CARGO_TERM_COLOR: always
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1450715Z   TARGET: xxhash
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1451196Z   ENGINES: interpreter tier3 tier4
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1451750Z   RUNNERS: linux-arm
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1452212Z   OPT: O1
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1452620Z   SGP4_TLE_URL: 
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1453067Z   SGP4_TLE_SHA256: 
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1453649Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1454544Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib/pkgconfig
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1455423Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1456215Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1457015Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1457828Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1458522Z   KIND: suite
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1459108Z   HARNESS: xxhash
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1459750Z   EVIDENCE_ROOT: /home/runner/work/_temp/ounce-dispatch-47487209838-1
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1460514Z   CARGO_HOME: /home/runner/.cargo
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1461052Z ##[endgroup]
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1505533Z ##[end-action id=__dtolnay_rust-toolchain.__run_2;outcome=success;conclusion=success;duration_ms=10]
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1509486Z ##[start-action display=Install rustup if needed on windows;id=__dtolnay_rust-toolchain.__run_3]
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1517593Z ##[end-action id=__dtolnay_rust-toolchain.__run_3;outcome=skipped;conclusion=skipped;duration_ms=0]
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1523798Z ##[start-action display=rustup toolchain install stable;id=__dtolnay_rust-toolchain.__run_4]
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1547770Z ##[group]Run set -f  # split targets and components on commas and whitespace, without glob expansion
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1549072Z ^[[36;1mset -f  # split targets and components on commas and whitespace, without glob expansion^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1550020Z ^[[36;1mflags=()^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1550598Z ^[[36;1mfor t in ${targets//,/ }; do flags+=(--target "$t"); done^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1551448Z ^[[36;1mfor c in ${components//,/ }; do flags+=(--component "$c"); done^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1552448Z ^[[36;1mif [[ $toolchain == nightly && -n $components ]]; then flags+=(--allow-downgrade); fi^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1553304Z ^[[36;1mlog=$(mktemp)^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1553802Z ^[[36;1mtrap 'rm -f "$log"' EXIT^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1554360Z ^[[36;1mfor attempt in 1 2 3 4 5; do^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1555467Z ^[[36;1m  if rustup toolchain install "$toolchain" "${flags[@]}" --profile minimal --no-self-update --force-non-host 2>&1 | tee "$log"; then^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1556601Z ^[[36;1m    break^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1557051Z ^[[36;1m  else^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1557500Z ^[[36;1m    status=$?^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1557976Z ^[[36;1m  fi^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1558584Z ^[[36;1m  if [[ $attempt == 5 ]] || ! grep -Fq 'checksum failed for ' "$log" \^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1559765Z ^[[36;1m      || ! grep -Fq 'this is likely due to an ongoing update of the official release server' "$log"; then^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1560718Z ^[[36;1m    exit "$status"^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1561211Z ^[[36;1m  fi^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1561929Z ^[[36;1m  echo "Retrying rustup toolchain install in 30 seconds (retry $attempt of 4)" >&2^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1562790Z ^[[36;1m  sleep 30^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1563257Z ^[[36;1mdone^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1580714Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1581386Z env:
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1581813Z   CARGO_TERM_COLOR: always
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1582299Z   TARGET: xxhash
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1582765Z   ENGINES: interpreter tier3 tier4
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1583301Z   RUNNERS: linux-arm
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1583746Z   OPT: O1
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1584145Z   SGP4_TLE_URL: 
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1584576Z   SGP4_TLE_SHA256: 
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1585145Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1586020Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib/pkgconfig
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1586887Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1587677Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1588465Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1589261Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1589978Z   KIND: suite
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1590390Z   HARNESS: xxhash
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1590999Z   EVIDENCE_ROOT: /home/runner/work/_temp/ounce-dispatch-47487209838-1
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1591739Z   CARGO_HOME: /home/runner/.cargo
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1592260Z   toolchain: stable
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1592692Z   targets: 
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1593100Z   components: 
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1593545Z   RUSTUP_PERMIT_COPY_RENAME: 1
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.1594045Z ##[endgroup]
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.3060145Z info: syncing channel updates for stable-aarch64-unknown-linux-gnu
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.3957378Z 
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4008688Z   stable-aarch64-unknown-linux-gnu unchanged - rustc 1.100.1 (20ddd0171 2026-11-25)
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4009543Z 
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4042051Z ##[end-action id=__dtolnay_rust-toolchain.__run_4;outcome=success;conclusion=success;duration_ms=251]
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4048187Z ##[start-action display=rustup default stable;id=__dtolnay_rust-toolchain.__run_5]
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4071975Z ##[group]Run rustup default "$toolchain" --force-non-host
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4072740Z ^[[36;1mrustup default "$toolchain" --force-non-host^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4091718Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4092369Z env:
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4092787Z   CARGO_TERM_COLOR: always
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4093277Z   TARGET: xxhash
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4093741Z   ENGINES: interpreter tier3 tier4
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4094269Z   RUNNERS: linux-arm
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4094707Z   OPT: O1
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4095153Z   SGP4_TLE_URL: 
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4095587Z   SGP4_TLE_SHA256: 
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4096145Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4096989Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib/pkgconfig
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4097859Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4098641Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4099737Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4100534Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4101208Z   KIND: suite
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4101622Z   HARNESS: xxhash
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4102224Z   EVIDENCE_ROOT: /home/runner/work/_temp/ounce-dispatch-47487209838-1
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4102963Z   CARGO_HOME: /home/runner/.cargo
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4103486Z   toolchain: stable
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4103953Z ##[endgroup]
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4170485Z info: using existing install for stable-aarch64-unknown-linux-gnu
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4176020Z info: default toolchain set to stable-aarch64-unknown-linux-gnu
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4176549Z 
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4224772Z   stable-aarch64-unknown-linux-gnu unchanged - rustc 1.100.1 (20ddd0171 2026-11-25)
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4225523Z 
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4239582Z ##[end-action id=__dtolnay_rust-toolchain.__run_5;outcome=success;conclusion=success;duration_ms=18]
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4244688Z ##[start-action display=Create cachekey;id=__dtolnay_rust-toolchain.rustc-version]
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4268679Z ##[group]Run DATE=$(rustc +"$toolchain" --version --verbose | sed -ne 's/^commit-date: \(20[0-9][0-9]\)-\([01][0-9]\)-\([0-3][0-9]\)$/\1\2\3/p')
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4270339Z ^[[36;1mDATE=$(rustc +"$toolchain" --version --verbose | sed -ne 's/^commit-date: \(20[0-9][0-9]\)-\([01][0-9]\)-\([0-3][0-9]\)$/\1\2\3/p')^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4271639Z ^[[36;1mHASH=$(rustc +"$toolchain" --version --verbose | sed -ne 's/^commit-hash: //p')^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4272645Z ^[[36;1mecho "cachekey=$(echo $DATE$HASH | head -c12)" >> $GITHUB_OUTPUT^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4291187Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4291844Z env:
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4292265Z   CARGO_TERM_COLOR: always
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4292750Z   TARGET: xxhash
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4293212Z   ENGINES: interpreter tier3 tier4
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4293741Z   RUNNERS: linux-arm
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4294198Z   OPT: O1
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4294592Z   SGP4_TLE_URL: 
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4295018Z   SGP4_TLE_SHA256: 
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4295579Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4296420Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib/pkgconfig
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4297280Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4298062Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4298842Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4299826Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4300497Z   KIND: suite
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4300907Z   HARNESS: xxhash
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4301501Z   EVIDENCE_ROOT: /home/runner/work/_temp/ounce-dispatch-47487209838-1
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4302237Z   CARGO_HOME: /home/runner/.cargo
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4302748Z   toolchain: stable
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4303179Z ##[endgroup]
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4535344Z ##[end-action id=__dtolnay_rust-toolchain.rustc-version;outcome=success;conclusion=success;duration_ms=28]
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4539586Z ##[start-action display=Disable incremental compilation;id=__dtolnay_rust-toolchain.__run_6]
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4564047Z ##[group]Run if [ -z "${CARGO_INCREMENTAL+set}" ]; then
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4564779Z ^[[36;1mif [ -z "${CARGO_INCREMENTAL+set}" ]; then^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4565442Z ^[[36;1m  echo CARGO_INCREMENTAL=0 >> $GITHUB_ENV^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4566029Z ^[[36;1mfi^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4584222Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4584873Z env:
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4585285Z   CARGO_TERM_COLOR: always
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4585761Z   TARGET: xxhash
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4586224Z   ENGINES: interpreter tier3 tier4
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4586747Z   RUNNERS: linux-arm
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4587184Z   OPT: O1
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4587576Z   SGP4_TLE_URL: 
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4588002Z   SGP4_TLE_SHA256: 
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4588577Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4589447Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib/pkgconfig
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4590299Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4591066Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4591839Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4592623Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4593293Z   KIND: suite
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4593708Z   HARNESS: xxhash
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4594301Z   EVIDENCE_ROOT: /home/runner/work/_temp/ounce-dispatch-47487209838-1
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4595036Z   CARGO_HOME: /home/runner/.cargo
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4595549Z ##[endgroup]
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4640814Z ##[end-action id=__dtolnay_rust-toolchain.__run_6;outcome=success;conclusion=success;duration_ms=9]
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4644661Z ##[start-action display=Enable colors in Cargo output;id=__dtolnay_rust-toolchain.__run_7]
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4667795Z ##[group]Run if [ -z "${CARGO_TERM_COLOR+set}" ]; then
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4668502Z ^[[36;1mif [ -z "${CARGO_TERM_COLOR+set}" ]; then^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4669184Z ^[[36;1m  echo CARGO_TERM_COLOR=always >> $GITHUB_ENV^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4669973Z ^[[36;1mfi^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4686666Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4687308Z env:
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4687710Z   CARGO_TERM_COLOR: always
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4688203Z   TARGET: xxhash
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4688652Z   ENGINES: interpreter tier3 tier4
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4689174Z   RUNNERS: linux-arm
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4689634Z   OPT: O1
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4690022Z   SGP4_TLE_URL: 
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4690441Z   SGP4_TLE_SHA256: 
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4690997Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4691843Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib/pkgconfig
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4692714Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4693485Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4694258Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4695042Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4695706Z   KIND: suite
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4696115Z   HARNESS: xxhash
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4696711Z   EVIDENCE_ROOT: /home/runner/work/_temp/ounce-dispatch-47487209838-1
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4697582Z   CARGO_HOME: /home/runner/.cargo
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4698098Z   CARGO_INCREMENTAL: 0
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4698549Z ##[endgroup]
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4741496Z ##[end-action id=__dtolnay_rust-toolchain.__run_7;outcome=success;conclusion=success;duration_ms=9]
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4746675Z ##[start-action display=Enable Cargo sparse registry;id=__dtolnay_rust-toolchain.__run_8]
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4770478Z ##[group]Run # implemented in 1.66, stabilized in 1.68, made default in 1.70
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4771558Z ^[[36;1m# implemented in 1.66, stabilized in 1.68, made default in 1.70^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4772868Z ^[[36;1mif [ -z "${CARGO_REGISTRIES_CRATES_IO_PROTOCOL+set}" -o -f "/home/runner/work/_temp"/.implicit_cargo_registries_crates_io_protocol ]; then^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4774263Z ^[[36;1m  if rustc +"$toolchain" --version --verbose | grep -q '^release: 1\.6[89]\.'; then^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4775387Z ^[[36;1m    touch "/home/runner/work/_temp"/.implicit_cargo_registries_crates_io_protocol || true^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4776447Z ^[[36;1m    echo CARGO_REGISTRIES_CRATES_IO_PROTOCOL=sparse >> $GITHUB_ENV^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4777447Z ^[[36;1m  elif rustc +"$toolchain" --version --verbose | grep -q '^release: 1\.6[67]\.'; then^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4778581Z ^[[36;1m    touch "/home/runner/work/_temp"/.implicit_cargo_registries_crates_io_protocol || true^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4779678Z ^[[36;1m    echo CARGO_REGISTRIES_CRATES_IO_PROTOCOL=git >> $GITHUB_ENV^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4780390Z ^[[36;1m  fi^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4780796Z ^[[36;1mfi^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4797496Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4798142Z env:
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4798555Z   CARGO_TERM_COLOR: always
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4799024Z   TARGET: xxhash
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4799511Z   ENGINES: interpreter tier3 tier4
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4800029Z   RUNNERS: linux-arm
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4800460Z   OPT: O1
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4800871Z   SGP4_TLE_URL: 
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4801375Z   SGP4_TLE_SHA256: 
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4801922Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4802749Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib/pkgconfig
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4803582Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4804336Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4805100Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4805901Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4806549Z   KIND: suite
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4806953Z   HARNESS: xxhash
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4807530Z   EVIDENCE_ROOT: /home/runner/work/_temp/ounce-dispatch-47487209838-1
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4808252Z   CARGO_HOME: /home/runner/.cargo
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4808757Z   CARGO_INCREMENTAL: 0
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4809200Z   toolchain: stable
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.4809726Z ##[endgroup]
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.5008157Z ##[end-action id=__dtolnay_rust-toolchain.__run_8;outcome=success;conclusion=success;duration_ms=26]
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.5013582Z ##[start-action display=Work around spurious network errors in curl 8.0;id=__dtolnay_rust-toolchain.__run_9]
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.5037598Z ##[group]Run # https://rust-lang.zulipchat.com/#narrow/stream/246057-t-cargo/topic/timeout.20investigation
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.5038963Z ^[[36;1m# https://rust-lang.zulipchat.com/#narrow/stream/246057-t-cargo/topic/timeout.20investigation^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.5040491Z ^[[36;1mif rustc +"$toolchain" --version --verbose | grep -q '^release: 1\.7[01]\.'; then^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.5041420Z ^[[36;1m  echo CARGO_HTTP_MULTIPLEXING=false >> $GITHUB_ENV^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.5042059Z ^[[36;1mfi^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.5060172Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.5060822Z env:
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.5061233Z   CARGO_TERM_COLOR: always
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.5061706Z   TARGET: xxhash
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.5062156Z   ENGINES: interpreter tier3 tier4
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.5062846Z   RUNNERS: linux-arm
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.5063276Z   OPT: O1
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.5063668Z   SGP4_TLE_URL: 
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.5064088Z   SGP4_TLE_SHA256: 
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.5064647Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.5065483Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib/pkgconfig
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.5066336Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.5067199Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.5067971Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.5068758Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.5069448Z   KIND: suite
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.5069859Z   HARNESS: xxhash
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.5070441Z   EVIDENCE_ROOT: /home/runner/work/_temp/ounce-dispatch-47487209838-1
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.5071193Z   CARGO_HOME: /home/runner/.cargo
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.5071714Z   CARGO_INCREMENTAL: 0
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.5072171Z   toolchain: stable
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.5072606Z ##[endgroup]
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.5195731Z ##[end-action id=__dtolnay_rust-toolchain.__run_9;outcome=success;conclusion=success;duration_ms=18]
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.5202060Z ##[start-action display=rustc +stable --version --verbose;id=__dtolnay_rust-toolchain.__run_10]
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.5225463Z ##[group]Run rustc +"$toolchain" --version --verbose
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.5226187Z ^[[36;1mrustc +"$toolchain" --version --verbose^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.5244456Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.5245099Z env:
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.5245516Z   CARGO_TERM_COLOR: always
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.5245989Z   TARGET: xxhash
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.5246444Z   ENGINES: interpreter tier3 tier4
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.5246958Z   RUNNERS: linux-arm
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.5247384Z   OPT: O1
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.5247769Z   SGP4_TLE_URL: 
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.5248186Z   SGP4_TLE_SHA256: 
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.5248764Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.5249633Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib/pkgconfig
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.5250495Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.5251258Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.5252027Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.5252821Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.5253479Z   KIND: suite
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.5253892Z   HARNESS: xxhash
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.5254480Z   EVIDENCE_ROOT: /home/runner/work/_temp/ounce-dispatch-47487209838-1
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.5255201Z   CARGO_HOME: /home/runner/.cargo
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.5255713Z   CARGO_INCREMENTAL: 0
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.5256163Z   toolchain: stable
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.5256587Z ##[endgroup]
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.5358922Z rustc 1.100.1 (20ddd0171 2026-11-25)
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.5359665Z binary: rustc
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.5360222Z commit-hash: 20ddd01716a87c0fcf06ae4752d85a4abc15bcdf
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.5360858Z commit-date: 2026-11-25
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.5361376Z host: aarch64-unknown-linux-gnu
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.5361878Z release: 1.100.1
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.5362318Z LLVM version: 23.1.5
+On-demand xxhash (ubuntu-24.04-arm)	Run dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca	2026-12-05T06:06:45.5377138Z ##[end-action id=__dtolnay_rust-toolchain.__run_10;outcome=success;conclusion=success;duration_ms=17]
+On-demand xxhash (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	﻿2026-12-05T06:06:45.5498083Z ##[group]Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0
+On-demand xxhash (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:45.5498842Z with:
+On-demand xxhash (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:45.5499266Z   shared-key: dispatch-native-jit
+On-demand xxhash (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:45.5499829Z   prefix-key: v0-rust
+On-demand xxhash (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:45.5500278Z   add-job-id-key: true
+On-demand xxhash (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:45.5500761Z   add-rust-environment-hash-key: true
+On-demand xxhash (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:45.5501302Z   cache-targets: true
+On-demand xxhash (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:45.5501757Z   cache-all-crates: false
+On-demand xxhash (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:45.5502245Z   cache-workspace-crates: false
+On-demand xxhash (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:45.5502745Z   save-if: true
+On-demand xxhash (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:45.5503173Z   cache-provider: github
+On-demand xxhash (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:45.5503632Z   cache-bin: true
+On-demand xxhash (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:45.5504056Z   lookup-only: false
+On-demand xxhash (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:45.5504498Z   cmd-format: {0}
+On-demand xxhash (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:45.5504916Z env:
+On-demand xxhash (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:45.5505315Z   CARGO_TERM_COLOR: always
+On-demand xxhash (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:45.5505778Z   TARGET: xxhash
+On-demand xxhash (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:45.5506221Z   ENGINES: interpreter tier3 tier4
+On-demand xxhash (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:45.5506730Z   RUNNERS: linux-arm
+On-demand xxhash (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:45.5507311Z   OPT: O1
+On-demand xxhash (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:45.5507693Z   SGP4_TLE_URL: 
+On-demand xxhash (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:45.5508115Z   SGP4_TLE_SHA256: 
+On-demand xxhash (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:45.5508655Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand xxhash (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:45.5509521Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib/pkgconfig
+On-demand xxhash (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:45.5510357Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand xxhash (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:45.5511107Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand xxhash (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:45.5511864Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand xxhash (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:45.5512636Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib
+On-demand xxhash (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:45.5513278Z   KIND: suite
+On-demand xxhash (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:45.5513676Z   HARNESS: xxhash
+On-demand xxhash (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:45.5514251Z   EVIDENCE_ROOT: /home/runner/work/_temp/ounce-dispatch-47487209838-1
+On-demand xxhash (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:45.5514961Z   CARGO_HOME: /home/runner/.cargo
+On-demand xxhash (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:45.5515457Z   CARGO_INCREMENTAL: 0
+On-demand xxhash (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:45.5515901Z ##[endgroup]
+On-demand xxhash (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:45.7863316Z ##[group]Cache Configuration
+On-demand xxhash (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:45.7863705Z Cache Provider:
+On-demand xxhash (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:45.7863864Z     github
+On-demand xxhash (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:45.7864002Z Workspaces:
+On-demand xxhash (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:45.7864168Z     /home/runner/work/ounce-core/ounce-core
+On-demand xxhash (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:45.7864381Z Cache Paths:
+On-demand xxhash (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:45.7864552Z     /home/runner/.cargo/bin
+On-demand xxhash (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:45.7864735Z     /home/runner/.cargo/.crates.toml
+On-demand xxhash (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:45.7864941Z     /home/runner/.cargo/.crates2.json
+On-demand xxhash (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:45.7865138Z     /home/runner/.cargo/registry
+On-demand xxhash (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:45.7865322Z     /home/runner/.cargo/git
+On-demand xxhash (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:45.7865521Z     /home/runner/work/ounce-core/ounce-core/target
+On-demand xxhash (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:45.7865741Z Restore Key:
+On-demand xxhash (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:45.7865935Z     v0-rust-dispatch-native-jit-Linux-arm64-e3140d2f
+On-demand xxhash (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:45.7866166Z Cache Key:
+On-demand xxhash (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:45.7866390Z     v0-rust-dispatch-native-jit-Linux-arm64-e3140d2f-d4396b6b
+On-demand xxhash (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:45.7866654Z .. Prefix:
+On-demand xxhash (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:45.7866870Z   - v0-rust-dispatch-native-jit-Linux-arm64
+On-demand xxhash (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:45.7867107Z .. Environment considered:
+On-demand xxhash (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:45.7867279Z   - Rust Versions:
+On-demand xxhash (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:45.7867538Z     - 1.100.1 aarch64-unknown-linux-gnu 20ddd01716a87c0fcf06ae4752d85a4abc15bcdf
+On-demand xxhash (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:45.7867826Z   - CARGO_HOME
+On-demand xxhash (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:45.7867972Z   - CARGO_INCREMENTAL
+On-demand xxhash (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:45.7868135Z   - CARGO_TERM_COLOR
+On-demand xxhash (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:45.7868294Z .. Lockfiles considered:
+On-demand xxhash (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:45.7868496Z   - /home/runner/work/ounce-core/ounce-core/Cargo.lock
+On-demand xxhash (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:45.7868754Z   - /home/runner/work/ounce-core/ounce-core/Cargo.toml
+On-demand xxhash (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:45.7869054Z   - /home/runner/work/ounce-core/ounce-core/crates/ounce-nce/Cargo.toml
+On-demand xxhash (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:45.7869492Z   - /home/runner/work/ounce-core/ounce-core/crates/ounce-recompiler/Cargo.toml
+On-demand xxhash (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:45.7869899Z ##[endgroup]
+On-demand xxhash (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:45.7869985Z 
+On-demand xxhash (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:45.7870052Z ... Restoring cache ...
+On-demand xxhash (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:46.0255459Z Cache hit for restore-key: v0-rust-dispatch-native-jit-Linux-arm64-e3140d2f-8412efd8
+On-demand xxhash (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:47.2970492Z Received 41943040 of 102256146 (41.0%), 39.9 MBs/sec
+On-demand xxhash (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:47.7267550Z Received 102256146 of 102256146 (100.0%), 68.0 MBs/sec
+On-demand xxhash (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:47.7268337Z Cache Size: ~98 MB (102256146 B)
+On-demand xxhash (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:47.7310695Z [command]/usr/bin/tar -xf /home/runner/work/_temp/14edc5aa-0154-462d-b936-cd9cdb026dc4/cache.tzst -P -C /home/runner/work/ounce-core/ounce-core --use-compress-program unzstd
+On-demand xxhash (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:48.0563294Z Cache restored successfully
+On-demand xxhash (ubuntu-24.04-arm)	Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:06:48.0591585Z Restored from cache key "v0-rust-dispatch-native-jit-Linux-arm64-e3140d2f-8412efd8" full match: false.
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	﻿2026-12-05T06:06:48.0735098Z ##[group]Run set -euo pipefail
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:48.0735338Z ^[[36;1mset -euo pipefail^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:48.0735531Z ^[[36;1mpython3 -m pip install ziglang==0.17.1^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:48.0735925Z ^[[36;1mzig=$(python3 -c "import os, ziglang; print(os.path.join(os.path.dirname(ziglang.__file__), 'zig'))")^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:48.0736401Z ^[[36;1mecho "ZIG=$zig" >> "$GITHUB_ENV"^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:48.0736612Z ^[[36;1mif [ "$RUNNER_OS" = Linux ]; then^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:48.0736817Z ^[[36;1m  sudo apt-get update -q^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:48.0737027Z ^[[36;1m  sudo apt-get install -y -q clang qemu-user^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:48.0737235Z ^[[36;1mfi^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:48.0752372Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:48.0752606Z env:
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:48.0752740Z   CARGO_TERM_COLOR: always
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:48.0752899Z   TARGET: xxhash
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:48.0753051Z   ENGINES: interpreter tier3 tier4
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:48.0753229Z   RUNNERS: linux-arm
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:48.0753460Z   OPT: O1
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:48.0753626Z   SGP4_TLE_URL: 
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:48.0753762Z   SGP4_TLE_SHA256: 
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:48.0753959Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:48.0754288Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib/pkgconfig
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:48.0754608Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:48.0754885Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:48.0755165Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:48.0755444Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:48.0755693Z   KIND: suite
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:48.0755825Z   HARNESS: xxhash
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:48.0756034Z   EVIDENCE_ROOT: /home/runner/work/_temp/ounce-dispatch-47487209838-1
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:48.0756298Z   CARGO_HOME: /home/runner/.cargo
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:48.0756473Z   CARGO_INCREMENTAL: 0
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:48.0756625Z   CACHE_ON_FAILURE: false
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:48.0756784Z ##[endgroup]
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:48.6042409Z Collecting ziglang==0.17.1
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:48.6643567Z   Downloading ziglang-0.17.1-py3-none-manylinux_2_17_aarch64.manylinux2014_aarch64.musllinux_1_1_aarch64.whl.metadata (3.2 kB)
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:48.6817143Z Downloading ziglang-0.17.1-py3-none-manylinux_2_17_aarch64.manylinux2014_aarch64.musllinux_1_1_aarch64.whl (98.1 MB)
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:49.9859997Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 98.1/98.1 MB 76.4 MB/s  0:00:01
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:50.1968437Z Installing collected packages: ziglang
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:52.0125367Z Successfully installed ziglang-0.17.1
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:52.1208148Z Get:1 https://packages.microsoft.com/ubuntu/24.04/prod noble InRelease [3600 B]
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:52.1618004Z Get:2 https://packages.microsoft.com/ubuntu/24.04/prod noble/main arm64 Packages [825 kB]
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:52.1727995Z Get:3 https://packages.microsoft.com/ubuntu/24.04/prod noble/main amd64 Packages [903 kB]
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:52.7002847Z Hit:4 http://ports.ubuntu.com/ubuntu-ports noble InRelease
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:52.8591542Z Get:5 http://ports.ubuntu.com/ubuntu-ports noble-updates InRelease [126 kB]
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:53.5451735Z Get:6 http://ports.ubuntu.com/ubuntu-ports noble-backports InRelease [126 kB]
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:53.8161905Z Get:7 http://ports.ubuntu.com/ubuntu-ports noble-security InRelease [126 kB]
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:54.0680813Z Get:8 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 Packages [1612 kB]
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:54.7835899Z Get:9 http://ports.ubuntu.com/ubuntu-ports noble-updates/main Translation-en [326 kB]
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:54.9650094Z Get:10 http://ports.ubuntu.com/ubuntu-ports noble-updates/universe arm64 Packages [1791 kB]
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:55.2485844Z Get:11 http://ports.ubuntu.com/ubuntu-ports noble-updates/universe Translation-en [348 kB]
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:55.4263913Z Get:12 http://ports.ubuntu.com/ubuntu-ports noble-updates/restricted arm64 Packages [3098 kB]
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:55.7687560Z Get:13 http://ports.ubuntu.com/ubuntu-ports noble-updates/restricted Translation-en [470 kB]
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:55.9375537Z Get:14 http://ports.ubuntu.com/ubuntu-ports noble-updates/multiverse arm64 Packages [101 kB]
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:56.0987097Z Get:15 http://ports.ubuntu.com/ubuntu-ports noble-updates/multiverse Translation-en [15.1 kB]
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:56.2588135Z Get:16 http://ports.ubuntu.com/ubuntu-ports noble-security/main arm64 Packages [1337 kB]
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:56.4456906Z Get:17 http://ports.ubuntu.com/ubuntu-ports noble-security/main Translation-en [250 kB]
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:56.8099771Z Get:18 http://ports.ubuntu.com/ubuntu-ports noble-security/universe arm64 Packages [1349 kB]
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:56.9967184Z Get:19 http://ports.ubuntu.com/ubuntu-ports noble-security/universe Translation-en [257 kB]
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:57.1606493Z Get:20 http://ports.ubuntu.com/ubuntu-ports noble-security/restricted arm64 Packages [2904 kB]
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:57.4823538Z Get:21 http://ports.ubuntu.com/ubuntu-ports noble-security/restricted Translation-en [435 kB]
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:57.6499915Z Get:22 http://ports.ubuntu.com/ubuntu-ports noble-security/multiverse arm64 Packages [97.2 kB]
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:06:57.8121913Z Get:23 http://ports.ubuntu.com/ubuntu-ports noble-security/multiverse Translation-en [13.2 kB]
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:01.0838637Z Fetched 16.5 MB in 6s (2885 kB/s)
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:02.1236696Z Reading package lists...
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:02.1500869Z Reading package lists...
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:02.4505655Z Building dependency tree...
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:02.4512007Z Reading state information...
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:02.6358813Z The following additional packages will be installed:
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:02.6359134Z   qemu-user-binfmt
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:02.6520336Z The following NEW packages will be installed:
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:02.6526558Z   clang qemu-user qemu-user-binfmt
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:03.1148469Z 0 upgraded, 3 newly installed, 0 to remove and 56 not upgraded.
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:03.1148819Z Need to get 12.0 MB of archives.
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:03.1149074Z After this operation, 103 MB of additional disk space will be used.
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:03.1149634Z Get:1 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 clang arm64 1:18.0-59~exp2 [5854 B]
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:03.2648503Z Get:2 http://ports.ubuntu.com/ubuntu-ports noble-updates/universe arm64 qemu-user arm64 1:8.2.2+ds-0ubuntu1.20 [12.0 MB]
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:05.0505634Z Get:3 http://ports.ubuntu.com/ubuntu-ports noble-updates/universe arm64 qemu-user-binfmt arm64 1:8.2.2+ds-0ubuntu1.20 [3668 B]
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:05.2516462Z Fetched 12.0 MB in 2s (5013 kB/s)
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:05.2716903Z Selecting previously unselected package clang.
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:05.2846058Z (Reading database ... 
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:05.2846684Z (Reading database ... 5%
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:05.2846940Z (Reading database ... 10%
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:05.2847109Z (Reading database ... 15%
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:05.2847279Z (Reading database ... 20%
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:05.2847436Z (Reading database ... 25%
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:05.2847598Z (Reading database ... 30%
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:05.2847754Z (Reading database ... 35%
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:05.2847945Z (Reading database ... 40%
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:05.2848096Z (Reading database ... 45%
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:05.2848253Z (Reading database ... 50%
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:05.2931729Z (Reading database ... 55%
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:05.4220342Z (Reading database ... 60%
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:05.6105711Z (Reading database ... 65%
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:05.8153167Z (Reading database ... 70%
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:05.9353001Z (Reading database ... 75%
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:06.1161953Z (Reading database ... 80%
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:06.3229701Z (Reading database ... 85%
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:06.5142272Z (Reading database ... 90%
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:06.7995422Z (Reading database ... 95%
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:06.7995703Z (Reading database ... 100%
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:06.7995957Z (Reading database ... 219969 files and directories currently installed.)
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:06.8030982Z Preparing to unpack .../clang_1%3a18.0-59~exp2_arm64.deb ...
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:06.9007479Z Unpacking clang (1:18.0-59~exp2) ...
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:07.4505567Z Selecting previously unselected package qemu-user.
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:07.4591325Z Preparing to unpack .../qemu-user_1%3a8.2.2+ds-0ubuntu1.20_arm64.deb ...
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:07.5714657Z Unpacking qemu-user (1:8.2.2+ds-0ubuntu1.20) ...
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:08.2403097Z Selecting previously unselected package qemu-user-binfmt.
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:08.2487340Z Preparing to unpack .../qemu-user-binfmt_1%3a8.2.2+ds-0ubuntu1.20_arm64.deb ...
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:08.2603158Z Unpacking qemu-user-binfmt (1:8.2.2+ds-0ubuntu1.20) ...
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:08.4335340Z Setting up qemu-user (1:8.2.2+ds-0ubuntu1.20) ...
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:08.4603118Z Setting up clang (1:18.0-59~exp2) ...
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:08.5314395Z Setting up qemu-user-binfmt (1:8.2.2+ds-0ubuntu1.20) ...
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:08.5510109Z Processing triggers for man-db (2.12.0-4build2) ...
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:08.5608805Z Not building database; man-db/auto-update is not 'true'.
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:08.5621150Z Processing triggers for systemd (255.4-1ubuntu8.19) ...
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:11.5374584Z 
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:11.5375201Z Running kernel seems to be up-to-date.
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:11.5375445Z 
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:11.5375528Z No services need to be restarted.
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:11.5375654Z 
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:11.5375726Z No containers need to be restarted.
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:11.5375856Z 
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:11.5375958Z No user sessions are running outdated binaries.
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:11.5376124Z 
+On-demand xxhash (ubuntu-24.04-arm)	Install toolchain for guests and oracle	2026-12-05T06:07:11.5376401Z No VM guests are running outdated hypervisor (qemu) binaries on this host.
+On-demand xxhash (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	﻿2026-12-05T06:07:12.6616860Z ##[group]Run set -euo pipefail
+On-demand xxhash (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:12.6617090Z ^[[36;1mset -euo pipefail^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:12.6617263Z ^[[36;1mfeatures=native-jit^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:12.6617491Z ^[[36;1mif [ "${NATIVE:-}" = 1 ]; then features="nce native-jit"; fi^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:12.6617791Z ^[[36;1mcargo build --release --locked --features "$features"^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:12.6632432Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+On-demand xxhash (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:12.6632665Z env:
+On-demand xxhash (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:12.6632809Z   CARGO_TERM_COLOR: always
+On-demand xxhash (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:12.6632966Z   TARGET: xxhash
+On-demand xxhash (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:12.6633119Z   ENGINES: interpreter tier3 tier4
+On-demand xxhash (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:12.6633297Z   RUNNERS: linux-arm
+On-demand xxhash (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:12.6633441Z   OPT: O1
+On-demand xxhash (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:12.6633569Z   SGP4_TLE_URL: 
+On-demand xxhash (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:12.6633703Z   SGP4_TLE_SHA256: 
+On-demand xxhash (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:12.6633920Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand xxhash (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:12.6634237Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib/pkgconfig
+On-demand xxhash (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:12.6634581Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand xxhash (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:12.6634854Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand xxhash (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:12.6635128Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand xxhash (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:12.6635407Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib
+On-demand xxhash (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:12.6635637Z   KIND: suite
+On-demand xxhash (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:12.6635767Z   HARNESS: xxhash
+On-demand xxhash (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:12.6636070Z   EVIDENCE_ROOT: /home/runner/work/_temp/ounce-dispatch-47487209838-1
+On-demand xxhash (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:12.6636331Z   CARGO_HOME: /home/runner/.cargo
+On-demand xxhash (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:12.6636510Z   CARGO_INCREMENTAL: 0
+On-demand xxhash (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:12.6636659Z   CACHE_ON_FAILURE: false
+On-demand xxhash (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:12.6636937Z   ZIG: /opt/hostedtoolcache/Python/3.12.16/arm64/lib/python3.12/site-packages/ziglang/zig
+On-demand xxhash (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:12.6637242Z ##[endgroup]
+On-demand xxhash (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:12.7012966Z ^[[1m^[[92m    Updating^[[0m crates.io index
+On-demand xxhash (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:13.0418452Z ^[[1m^[[92m   Compiling^[[0m ounce-core v0.13.1 (/home/runner/work/ounce-core/ounce-core)
+On-demand xxhash (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:13.0419146Z ^[[1m^[[92m   Compiling^[[0m ounce-recompiler v0.1.0 (/home/runner/work/ounce-core/ounce-core/crates/ounce-recompiler)
+On-demand xxhash (ubuntu-24.04-arm)	Build ounce-core with Tier-4 (and the native engine when requested)	2026-12-05T06:07:18.7484594Z ^[[1m^[[92m    Finished^[[0m `release` profile [optimized] target(s) in 6.07s
+On-demand xxhash (ubuntu-24.04-arm)	Run xxhash	﻿2026-12-05T06:07:18.7558323Z ##[group]Run set -uo pipefail
+On-demand xxhash (ubuntu-24.04-arm)	Run xxhash	2026-12-05T06:07:18.7558565Z ^[[36;1mset -uo pipefail^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run xxhash	2026-12-05T06:07:18.7558738Z ^[[36;1moc=target/release/ounce-core^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run xxhash	2026-12-05T06:07:18.7558970Z ^[[36;1mif [ "$RUNNER_OS" = Windows ]; then oc="$oc.exe"; fi^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run xxhash	2026-12-05T06:07:18.7559209Z ^[[36;1mstart=$(date +%s); rc=0^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run xxhash	2026-12-05T06:07:18.7559596Z ^[[36;1mif [ "$KIND" = suite ]; then^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run xxhash	2026-12-05T06:07:18.7559814Z ^[[36;1m  script="scripts/verify/$TARGET.sh"; args=()^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run xxhash	2026-12-05T06:07:18.7560389Z ^[[36;1m  case "$TARGET" in crate-*) script=scripts/verify/crates.sh; args=("${TARGET#crate-}");; esac^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run xxhash	2026-12-05T06:07:18.7560917Z ^[[36;1m  WORK="$EVIDENCE_ROOT/work" OUNCE_CORE="$PWD/$oc" bash "$script" ${args[@]+"${args[@]}"} 2>&1 | tee "$EVIDENCE_ROOT/run.log" || rc=$?^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run xxhash	2026-12-05T06:07:18.7561294Z ^[[36;1melse^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run xxhash	2026-12-05T06:07:18.7561425Z ^[[36;1m  qemu=()^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run xxhash	2026-12-05T06:07:18.7561644Z ^[[36;1m  if [ "$RUNNER_OS" = Linux ]; then qemu=(--qemu qemu-aarch64); fi^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run xxhash	2026-12-05T06:07:18.7561994Z ^[[36;1m  # shellcheck disable=SC2086 # ENGINES is a validated space-separated list^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run xxhash	2026-12-05T06:07:18.7562474Z ^[[36;1m  python3 scripts/verify_linux_elf.py --harness "$HARNESS" --engines $ENGINES --opt "$OPT" "${qemu[@]}" \^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run xxhash	2026-12-05T06:07:18.7562873Z ^[[36;1m    --budget 4000000000 --work "$EVIDENCE_ROOT/work" \^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run xxhash	2026-12-05T06:07:18.7563254Z ^[[36;1m    --host-cc 'python3 -m ziglang cc' --elf-cc 'python3 -m ziglang cc -target aarch64-linux-musl' \^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run xxhash	2026-12-05T06:07:18.7563611Z ^[[36;1m    2>&1 | tee "$EVIDENCE_ROOT/run.log" || rc=$?^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run xxhash	2026-12-05T06:07:18.7563818Z ^[[36;1mfi^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run xxhash	2026-12-05T06:07:18.7563960Z ^[[36;1mecho "RC=$rc" >> "$GITHUB_ENV"^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run xxhash	2026-12-05T06:07:18.7564196Z ^[[36;1mecho "WALL=$(( $(date +%s) - start ))" >> "$GITHUB_ENV"^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run xxhash	2026-12-05T06:07:18.7564427Z ^[[36;1mexit "$rc"^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Run xxhash	2026-12-05T06:07:18.7579027Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+On-demand xxhash (ubuntu-24.04-arm)	Run xxhash	2026-12-05T06:07:18.7579256Z env:
+On-demand xxhash (ubuntu-24.04-arm)	Run xxhash	2026-12-05T06:07:18.7579436Z   CARGO_TERM_COLOR: always
+On-demand xxhash (ubuntu-24.04-arm)	Run xxhash	2026-12-05T06:07:18.7579594Z   TARGET: xxhash
+On-demand xxhash (ubuntu-24.04-arm)	Run xxhash	2026-12-05T06:07:18.7579749Z   ENGINES: interpreter tier3 tier4
+On-demand xxhash (ubuntu-24.04-arm)	Run xxhash	2026-12-05T06:07:18.7579924Z   RUNNERS: linux-arm
+On-demand xxhash (ubuntu-24.04-arm)	Run xxhash	2026-12-05T06:07:18.7580069Z   OPT: O1
+On-demand xxhash (ubuntu-24.04-arm)	Run xxhash	2026-12-05T06:07:18.7580194Z   SGP4_TLE_URL: 
+On-demand xxhash (ubuntu-24.04-arm)	Run xxhash	2026-12-05T06:07:18.7580329Z   SGP4_TLE_SHA256: 
+On-demand xxhash (ubuntu-24.04-arm)	Run xxhash	2026-12-05T06:07:18.7580522Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand xxhash (ubuntu-24.04-arm)	Run xxhash	2026-12-05T06:07:18.7580841Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib/pkgconfig
+On-demand xxhash (ubuntu-24.04-arm)	Run xxhash	2026-12-05T06:07:18.7581151Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand xxhash (ubuntu-24.04-arm)	Run xxhash	2026-12-05T06:07:18.7581433Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand xxhash (ubuntu-24.04-arm)	Run xxhash	2026-12-05T06:07:18.7581704Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand xxhash (ubuntu-24.04-arm)	Run xxhash	2026-12-05T06:07:18.7581980Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib
+On-demand xxhash (ubuntu-24.04-arm)	Run xxhash	2026-12-05T06:07:18.7582211Z   KIND: suite
+On-demand xxhash (ubuntu-24.04-arm)	Run xxhash	2026-12-05T06:07:18.7582338Z   HARNESS: xxhash
+On-demand xxhash (ubuntu-24.04-arm)	Run xxhash	2026-12-05T06:07:18.7582545Z   EVIDENCE_ROOT: /home/runner/work/_temp/ounce-dispatch-47487209838-1
+On-demand xxhash (ubuntu-24.04-arm)	Run xxhash	2026-12-05T06:07:18.7582812Z   CARGO_HOME: /home/runner/.cargo
+On-demand xxhash (ubuntu-24.04-arm)	Run xxhash	2026-12-05T06:07:18.7582984Z   CARGO_INCREMENTAL: 0
+On-demand xxhash (ubuntu-24.04-arm)	Run xxhash	2026-12-05T06:07:18.7583135Z   CACHE_ON_FAILURE: false
+On-demand xxhash (ubuntu-24.04-arm)	Run xxhash	2026-12-05T06:07:18.7583407Z   ZIG: /opt/hostedtoolcache/Python/3.12.16/arm64/lib/python3.12/site-packages/ziglang/zig
+On-demand xxhash (ubuntu-24.04-arm)	Run xxhash	2026-12-05T06:07:18.7583707Z ##[endgroup]
+On-demand xxhash (ubuntu-24.04-arm)	Run xxhash	2026-12-05T06:07:18.7664443Z ==> Fetching Cyan4973/xxHash (2ec67caeb18ec15ae60c0853174331089acddfc0)
+On-demand xxhash (ubuntu-24.04-arm)	Run xxhash	2026-12-05T06:07:19.1213657Z ==> Building xxHash sanity_test (aarch64-linux-musl, -O3)
+On-demand xxhash (ubuntu-24.04-arm)	Run xxhash	2026-12-05T06:07:37.6930238Z ==> Running xxHash sanity_test on interpreter
+On-demand xxhash (ubuntu-24.04-arm)	Run xxhash	2026-12-05T06:09:59.7070361Z 
+On-demand xxhash (ubuntu-24.04-arm)	Run xxhash	2026-12-05T06:09:59.7070952Z OK. (passes 49948 tests)
+On-demand xxhash (ubuntu-24.04-arm)	Run xxhash	2026-12-05T06:09:59.7072014Z [run-elf] engine=Interpreter instructions=5201244922 syscalls=13
+On-demand xxhash (ubuntu-24.04-arm)	Run xxhash	2026-12-05T06:11:54.8467483Z ==> Running xxHash sanity_test on tier3
+On-demand xxhash (ubuntu-24.04-arm)	Run xxhash	2026-12-05T06:11:54.8467726Z 
+On-demand xxhash (ubuntu-24.04-arm)	Run xxhash	2026-12-05T06:11:54.8467797Z OK. (passes 49948 tests)
+On-demand xxhash (ubuntu-24.04-arm)	Run xxhash	2026-12-05T06:11:54.8468024Z [run-elf] engine=Tier-3 instructions=5201244922 syscalls=13
+On-demand xxhash (ubuntu-24.04-arm)	Run xxhash	2026-12-05T06:11:54.8468285Z ==> Running xxHash sanity_test on tier4
+On-demand xxhash (ubuntu-24.04-arm)	Run xxhash	2026-12-05T06:12:30.7804863Z 
+On-demand xxhash (ubuntu-24.04-arm)	Run xxhash	2026-12-05T06:12:30.7805397Z OK. (passes 49948 tests)
+On-demand xxhash (ubuntu-24.04-arm)	Run xxhash	2026-12-05T06:12:30.7805716Z [run-elf] engine=Tier-4 instructions=5201244922 syscalls=13
+On-demand xxhash (ubuntu-24.04-arm)	Run xxhash	2026-12-05T06:12:30.7807527Z PASS: Cyan4973/xxHash sanity_test passed across interpreter, tier3, and tier4
+On-demand xxhash (ubuntu-24.04-arm)	Write verdict	﻿2026-12-05T06:12:30.8050862Z ##[group]Run python3 - <<'PY_VERDICT'
+On-demand xxhash (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:12:30.8051128Z ^[[36;1mpython3 - <<'PY_VERDICT'^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:12:30.8051313Z ^[[36;1mimport json, os, pathlib^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:12:30.8051753Z ^[[36;1mroot = pathlib.Path(os.environ.get('EVIDENCE_ROOT') or os.environ['RUNNER_TEMP'])^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:12:30.8052094Z ^[[36;1mroot.mkdir(parents=True, exist_ok=True)^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:12:30.8052348Z ^[[36;1munsupported = os.environ.get('UNSUPPORTED', '')^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:12:30.8052582Z ^[[36;1mrc = os.environ.get('RC', '')^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:12:30.8052872Z ^[[36;1mverdict = 'unsupported' if unsupported else ('pass' if rc == '0' else 'fail')^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:12:30.8053167Z ^[[36;1mlog = root / 'run.log'^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:12:30.8053332Z ^[[36;1mresult = ''^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:12:30.8053479Z ^[[36;1mif log.exists():^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:12:30.8053782Z ^[[36;1m    lines = [l for l in log.read_text(errors='replace').splitlines() if l.startswith('RESULT:')]^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:12:30.8054126Z ^[[36;1m    result = lines[-1] if lines else ''^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:12:30.8054350Z ^[[36;1mdata = {^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:12:30.8054565Z ^[[36;1m    'target': os.environ['TARGET'], 'kind': os.environ.get('KIND', ''),^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:12:30.8054909Z ^[[36;1m    'runner': os.environ['RUNNER_OS'] + '/' + os.environ['RUNNER_ARCH'],^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:12:30.8055297Z ^[[36;1m    'sha': os.environ['GITHUB_SHA'], 'engines': os.environ['ENGINES'], 'opt': os.environ['OPT'],^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:12:30.8055691Z ^[[36;1m    'rc': rc, 'wall_seconds': os.environ.get('WALL', ''), 'verdict': verdict,^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:12:30.8055995Z ^[[36;1m    'result_line': result, 'note': unsupported,^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:12:30.8056205Z ^[[36;1m}^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:12:30.8056417Z ^[[36;1m(root / 'verdict.json').write_text(json.dumps(data, indent=2) + '\n')^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:12:30.8056775Z ^[[36;1mwith open(os.environ['GITHUB_STEP_SUMMARY'], 'a', encoding='utf-8') as out:^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:12:30.8057129Z ^[[36;1m    out.write(f"### {data['target']} on {data['runner']}: {verdict}\n\n")^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:12:30.8057460Z ^[[36;1m    for k in ('kind', 'sha', 'rc', 'wall_seconds', 'result_line', 'note'):^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:12:30.8057714Z ^[[36;1m        if data[k]:^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:12:30.8057903Z ^[[36;1m            out.write(f"- {k}: `{data[k]}`\n")^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:12:30.8058117Z ^[[36;1mprint(json.dumps(data))^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:12:30.8058289Z ^[[36;1mPY_VERDICT^[[0m
+On-demand xxhash (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:12:30.8072587Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+On-demand xxhash (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:12:30.8072815Z env:
+On-demand xxhash (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:12:30.8072951Z   CARGO_TERM_COLOR: always
+On-demand xxhash (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:12:30.8073106Z   TARGET: xxhash
+On-demand xxhash (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:12:30.8073253Z   ENGINES: interpreter tier3 tier4
+On-demand xxhash (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:12:30.8073424Z   RUNNERS: linux-arm
+On-demand xxhash (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:12:30.8073567Z   OPT: O1
+On-demand xxhash (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:12:30.8073691Z   SGP4_TLE_URL: 
+On-demand xxhash (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:12:30.8073828Z   SGP4_TLE_SHA256: 
+On-demand xxhash (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:12:30.8074022Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand xxhash (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:12:30.8074337Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib/pkgconfig
+On-demand xxhash (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:12:30.8074652Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand xxhash (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:12:30.8074927Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand xxhash (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:12:30.8075203Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand xxhash (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:12:30.8075483Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib
+On-demand xxhash (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:12:30.8075709Z   KIND: suite
+On-demand xxhash (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:12:30.8075836Z   HARNESS: xxhash
+On-demand xxhash (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:12:30.8076043Z   EVIDENCE_ROOT: /home/runner/work/_temp/ounce-dispatch-47487209838-1
+On-demand xxhash (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:12:30.8076303Z   CARGO_HOME: /home/runner/.cargo
+On-demand xxhash (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:12:30.8076477Z   CARGO_INCREMENTAL: 0
+On-demand xxhash (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:12:30.8076628Z   CACHE_ON_FAILURE: false
+On-demand xxhash (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:12:30.8076899Z   ZIG: /opt/hostedtoolcache/Python/3.12.16/arm64/lib/python3.12/site-packages/ziglang/zig
+On-demand xxhash (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:12:30.8077200Z   RC: 0
+On-demand xxhash (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:12:30.8077320Z   WALL: 312
+On-demand xxhash (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:12:30.8077444Z ##[endgroup]
+On-demand xxhash (ubuntu-24.04-arm)	Write verdict	2026-12-05T06:12:30.8232009Z {"target": "xxhash", "kind": "suite", "runner": "Linux/ARM64", "sha": "bee80e4f766e58d80aa6e23a3ea33e757ccb9140", "engines": "interpreter tier3 tier4", "opt": "O1", "rc": "0", "wall_seconds": "312", "verdict": "pass", "result_line": "", "note": ""}
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	﻿2026-12-05T06:12:30.8413811Z ##[group]Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:12:30.8414108Z with:
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:12:30.8414267Z   name: dispatch-xxhash-ubuntu-24.04-arm
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:12:30.8415550Z   path: /home/runner/work/_temp/ounce-dispatch-47487209838-1/verdict.json
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	/home/runner/work/_temp/ounce-dispatch-47487209838-1/run.log
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	/home/runner/work/_temp/ounce-dispatch-47487209838-1/work/**/report.json
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	/home/runner/work/_temp/ounce-dispatch-47487209838-1/work/**/out.*
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	/home/runner/work/_temp/ounce-dispatch-47487209838-1/work/**/err.*
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	/home/runner/work/_temp/ounce-dispatch-47487209838-1/work/**/*.stdout
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	/home/runner/work/_temp/ounce-dispatch-47487209838-1/work/**/*.stderr
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:12:30.8416815Z   if-no-files-found: warn
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:12:30.8416978Z   retention-days: 30
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:12:30.8417128Z   compression-level: 6
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:12:30.8417276Z   overwrite: false
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:12:30.8417438Z   include-hidden-files: false
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:12:30.8417609Z   archive: true
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:12:30.8417765Z env:
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:12:30.8417894Z   CARGO_TERM_COLOR: always
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:12:30.8418046Z   TARGET: xxhash
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:12:30.8418190Z   ENGINES: interpreter tier3 tier4
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:12:30.8418367Z   RUNNERS: linux-arm
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:12:30.8418502Z   OPT: O1
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:12:30.8418623Z   SGP4_TLE_URL: 
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:12:30.8418757Z   SGP4_TLE_SHA256: 
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:12:30.8418950Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:12:30.8419266Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib/pkgconfig
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:12:30.8419629Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:12:30.8419903Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:12:30.8420176Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:12:30.8420452Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:12:30.8420688Z   KIND: suite
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:12:30.8420818Z   HARNESS: xxhash
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:12:30.8421033Z   EVIDENCE_ROOT: /home/runner/work/_temp/ounce-dispatch-47487209838-1
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:12:30.8421295Z   CARGO_HOME: /home/runner/.cargo
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:12:30.8421465Z   CARGO_INCREMENTAL: 0
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:12:30.8421612Z   CACHE_ON_FAILURE: false
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:12:30.8421889Z   ZIG: /opt/hostedtoolcache/Python/3.12.16/arm64/lib/python3.12/site-packages/ziglang/zig
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:12:30.8422186Z   RC: 0
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:12:30.8422305Z   WALL: 312
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:12:30.8422427Z ##[endgroup]
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:12:30.9338498Z Multiple search paths detected. Calculating the least common ancestor of all paths
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:12:30.9339902Z The least common ancestor is /home/runner/work/_temp/ounce-dispatch-47487209838-1. This will be the root directory of the artifact
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:12:30.9340415Z With the provided path, there will be 2 files uploaded
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:12:30.9341344Z Artifact name is valid!
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:12:30.9341730Z Root directory input is valid!
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:12:31.2927181Z Uploading artifact: dispatch-xxhash-ubuntu-24.04-arm.zip
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:12:31.2949008Z Beginning upload of artifact content to blob storage
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:12:31.5737205Z Uploaded bytes 675
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:12:31.6450129Z Finished uploading artifact content to blob storage!
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:12:31.6451090Z SHA256 digest of uploaded artifact is 2b08f2a5362fd985495ac620988da227ca0b0dac2db37fb738e5bc532aefec6e
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:12:31.6451509Z Finalizing artifact upload
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:12:32.1640602Z Artifact dispatch-xxhash-ubuntu-24.04-arm successfully finalized. Artifact ID 15919470442
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:12:32.1641234Z Artifact dispatch-xxhash-ubuntu-24.04-arm has been successfully uploaded! Final size is 675 bytes. Artifact ID is 15919470442
+On-demand xxhash (ubuntu-24.04-arm)	Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9	2026-12-05T06:12:32.1643126Z Artifact download URL: https://github.com/hffgzktbcc-blip/ounce-core/actions/runs/47487209838/artifacts/15919470442
+On-demand xxhash (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	﻿2026-12-05T06:12:32.1772566Z Post job cleanup.
+On-demand xxhash (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:12:32.2509615Z ##[group]Cache Configuration
+On-demand xxhash (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:12:32.2510275Z Cache Provider:
+On-demand xxhash (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:12:32.2510426Z     github
+On-demand xxhash (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:12:32.2510556Z Workspaces:
+On-demand xxhash (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:12:32.2510713Z     /home/runner/work/ounce-core/ounce-core
+On-demand xxhash (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:12:32.2510915Z Cache Paths:
+On-demand xxhash (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:12:32.2511058Z     /home/runner/.cargo/bin
+On-demand xxhash (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:12:32.2511233Z     /home/runner/.cargo/.crates.toml
+On-demand xxhash (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:12:32.2519787Z     /home/runner/.cargo/.crates2.json
+On-demand xxhash (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:12:32.2519985Z     /home/runner/.cargo/registry
+On-demand xxhash (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:12:32.2520163Z     /home/runner/.cargo/git
+On-demand xxhash (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:12:32.2520355Z     /home/runner/work/ounce-core/ounce-core/target
+On-demand xxhash (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:12:32.2520568Z Restore Key:
+On-demand xxhash (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:12:32.2520752Z     v0-rust-dispatch-native-jit-Linux-arm64-e3140d2f
+On-demand xxhash (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:12:32.2520980Z Cache Key:
+On-demand xxhash (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:12:32.2521182Z     v0-rust-dispatch-native-jit-Linux-arm64-e3140d2f-d4396b6b
+On-demand xxhash (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:12:32.2521441Z .. Prefix:
+On-demand xxhash (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:12:32.2521659Z   - v0-rust-dispatch-native-jit-Linux-arm64
+On-demand xxhash (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:12:32.2521879Z .. Environment considered:
+On-demand xxhash (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:12:32.2522042Z   - Rust Versions:
+On-demand xxhash (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:12:32.2522283Z     - 1.100.1 aarch64-unknown-linux-gnu 20ddd01716a87c0fcf06ae4752d85a4abc15bcdf
+On-demand xxhash (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:12:32.2522565Z   - CARGO_HOME
+On-demand xxhash (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:12:32.2522704Z   - CARGO_INCREMENTAL
+On-demand xxhash (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:12:32.2522854Z   - CARGO_TERM_COLOR
+On-demand xxhash (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:12:32.2523009Z .. Lockfiles considered:
+On-demand xxhash (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:12:32.2523202Z   - /home/runner/work/ounce-core/ounce-core/Cargo.lock
+On-demand xxhash (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:12:32.2523453Z   - /home/runner/work/ounce-core/ounce-core/Cargo.toml
+On-demand xxhash (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:12:32.2523740Z   - /home/runner/work/ounce-core/ounce-core/crates/ounce-nce/Cargo.toml
+On-demand xxhash (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:12:32.2524095Z   - /home/runner/work/ounce-core/ounce-core/crates/ounce-recompiler/Cargo.toml
+On-demand xxhash (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:12:32.2524495Z ##[endgroup]
+On-demand xxhash (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:12:32.2524576Z 
+On-demand xxhash (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:12:32.2890354Z ... Cleaning /home/runner/work/ounce-core/ounce-core/target ...
+On-demand xxhash (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:12:32.2967003Z ... Cleaning cargo registry (cache-all-crates: false) ...
+On-demand xxhash (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:12:32.4186503Z ... Cleaning cargo/bin ...
+On-demand xxhash (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:12:32.4192545Z ... Cleaning cargo git cache ...
+On-demand xxhash (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:12:32.4194047Z ... Saving cache ...
+On-demand xxhash (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:12:32.4298678Z [command]/usr/bin/tar --posix -cf cache.tzst --exclude cache.tzst -P -C /home/runner/work/ounce-core/ounce-core --files-from manifest.txt --use-compress-program zstdmt
+On-demand xxhash (ubuntu-24.04-arm)	Post Run Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0	2026-12-05T06:12:32.9877893Z Failed to save: Unable to reserve cache with key v0-rust-dispatch-native-jit-Linux-arm64-e3140d2f-d4396b6b, another job may be creating this cache.
+On-demand xxhash (ubuntu-24.04-arm)	Post Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	﻿2026-12-05T06:12:33.0030700Z Post job cleanup.
+On-demand xxhash (ubuntu-24.04-arm)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	﻿2026-12-05T06:12:33.0833913Z Post job cleanup.
+On-demand xxhash (ubuntu-24.04-arm)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:12:33.1370304Z [command]/usr/bin/git version
+On-demand xxhash (ubuntu-24.04-arm)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:12:33.1399243Z git version 2.56.1
+On-demand xxhash (ubuntu-24.04-arm)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:12:33.1421518Z Temporarily overriding HOME='/home/runner/work/_temp/9d9250cb-e10b-42f0-8005-b5105374c2d1' before making global git config changes
+On-demand xxhash (ubuntu-24.04-arm)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:12:33.1422124Z Adding repository directory to the temporary git global config as a safe directory
+On-demand xxhash (ubuntu-24.04-arm)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:12:33.1424344Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/ounce-core/ounce-core
+On-demand xxhash (ubuntu-24.04-arm)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:12:33.1450917Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+On-demand xxhash (ubuntu-24.04-arm)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:12:33.1472473Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+On-demand xxhash (ubuntu-24.04-arm)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:12:33.1626918Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+On-demand xxhash (ubuntu-24.04-arm)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:12:33.1648312Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+On-demand xxhash (ubuntu-24.04-arm)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:12:33.1809775Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+On-demand xxhash (ubuntu-24.04-arm)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-12-05T06:12:33.1833454Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+On-demand xxhash (ubuntu-24.04-arm)	Complete job	﻿2026-12-05T06:12:33.2064105Z Cleaning up orphan processes
+On-demand xxhash (ubuntu-24.04-arm)	Complete job	2026-12-05T06:12:33.2265519Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@11d5960a326750d5838078e36cf38b85af677262. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
