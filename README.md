@@ -1,6 +1,14 @@
 # ounce-artifacts
 
-Data and figures from [ounce-core](https://github.com/hffgzktbcc-blip/ounce-core) work, kept here so the main repository stays small. Each folder has a `MANIFEST.txt` with the sha256 of every file, the commands that made it and the library versions. Nothing here is a release; check the checksums before relying on a file.
+Hardware-verified evidence, logs, data, and figures from [ounce-core](https://github.com/hffgzktbcc-blip/ounce-core) ([website](https://hffgzktbcc-blip.github.io/ounce-core/)), kept here so the main repository stays small.
+
+Archived domains include:
+- **Quantum & scientific physics:** truncated-Wigner analogue Hawking radiation (`analogue-hawking/`)
+- **Orbital mechanics:** real Space-Track and seeded synthetic SGP4 propagation (`spacetrack-sgp4/`, `synthetic-sgp4/`)
+- **Big Tech & production C/Rust:** Apple M3 `libwebp` and `secp256k1`, `ARM-software/optimized-routines`, `Cyan4973/xxHash` (`5.2B+` instructions), QEMU TCG, and `crates.io` crates (`bigtech-m3/`, `external-validation/`)
+- **Silicon-level instruction & IEEE-754 fuzzing:** 1M-word random instruction fuzzing and Berkeley TestFloat 3e against Apple M2 Pro / M3 and `ubuntu-24.04-arm` hardware (`insn-fuzz/`, `ubuntu-arm-fuzz/`)
+
+Each folder has a `MANIFEST.txt` with the sha256 of every file, the commands that made it and the library versions. Nothing here is a release; check the checksums before relying on a file.
 
 | Folder | What it is | Made by |
 |---|---|---|
@@ -10,6 +18,8 @@ Data and figures from [ounce-core](https://github.com/hffgzktbcc-blip/ounce-core
 | [`insn-fuzz/2026-12-02/`](insn-fuzz/2026-12-02/) | Result of the ounce-core instruction fuzzer (1M words, seed 20261202) against a Linux AArch64 runner, an Apple M2 Pro runner and an Apple M3, plus the owner's M3 MacBook: 0 mismatches in 402,501 executed words per host. Summaries only. `LINUX_ARM_RUNNER.md`: the 15 integer-class probes and the edge corpus on the Linux runner (14 classes and the corpus 0 mismatches; `dp_2source` red on the host-keyed `PACGA`). `TESTFLOAT_VS_HARDWARE.md` and two logs: Berkeley TestFloat 3e level-1 vectors (149 cases, 2,599,152 vectors per runner) run on the host CPU of the Linux runner and an Apple M1 VM, with 0 Tier-3/Tier-4 mismatches. | the `Nightly instruction fuzz` workflow, `runner`, `word_mask`, `word_value`, `corpus` inputs |
 | [`bigtech-m3/2026-11-29/`](bigtech-m3/2026-11-29/) | Apple M3 differential logs and reports for `libwebp` (`-O2`/`-O3`) and `secp256k1` (`-O2`), archived without compiled binaries. | `ounce-core run-elf` on Apple M3 |
 | [`external-validation/2026-12-04/`](external-validation/2026-12-04/) | Third-party upstream conformance runs (`ARM-software/optimized-routines`, `qemu/qemu` `tests/tcg/aarch64`, and 5 unmodified `crates.io` crates via `ounce-core run-elf`) across Interpreter, Tier-3, and Tier-4, including real gaps surfaced. Read `RESULTS.md` first. | `ounce-core` `a5dad958` (`v0.13.1`) |
+| [`ubuntu-arm-fuzz/2026-12-04/`](ubuntu-arm-fuzz/2026-12-04/) | Hardware-verified `ubuntu-24.04-arm` `nightly-fuzz.yml` logs: Berkeley TestFloat 3e (`testfloat_ops=all`, run `47418842476`) and 1M-word random instruction fuzz (`47418850386`), both `success`. | `ounce-core` `013f94e3` (`nightly-fuzz.yml`) |
+| [`external-validation/2026-12-05/`](external-validation/2026-12-05/) | `ubuntu-24.04-arm` differential verification runs (`interpreter`/`tier3`/`tier4`, `--features native-jit`): `ARM-software/optimized-routines` (`47487206207`), `Cyan4973/xxHash` `sanity_test` (49,948 tests, `5,201,244,922` instructions, `47487209838`), `testfloat` `-all1`/`-all2` (`47487212877`), and `byteorder` (680 tests, 0 diffs, `47487215655`). Read `RESULTS.md` first. | `ounce-core` `bee80e4f` (`v0.13.1`, `differential.yml`) |
 
 The Hawking run was done twice with the same seed on one machine and gave byte-identical `.npz` files. The `MANIFEST.txt` there names the original development commits; they were squashed into `bdb6c97`, which holds the same script. `MANIFEST.txt` itself has sha256 `f087d9b18a308a9f4167a47de396e97768041b13addc311f3a061d9873a8b1b9`.
 
