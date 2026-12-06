@@ -27,7 +27,7 @@ Logs: [`arm-optimized-routines/summary.txt`](arm-optimized-routines/summary.txt)
 | `test-2375` | `rc=0` PASS | `rc=0` PASS | `rc=0` PASS | Passed on all 3 engines |
 | `test-aes` (`-mcpu=generic+aes`) | `rc=0` PASS | `rc=0` PASS | `rc=0` PASS | Passed on all 3 engines |
 | `lse2-fault` | `rc=70` | `rc=70` | `rc=70` | Real gap: unimplemented Linux syscall `194` (`shmget`) |
-| `pcalign-a64` | `rc=71` | `rc=71` | `rc=71` | Real gap: unaligned PC (`0x1011511`) fetched instead of raising PC-alignment `SIGBUS` |
+| `pcalign-a64` | `rc=71` | `rc=71` | `rc=71` | Real gap in the build tested (`a5dad958`): unaligned PC (`0x1011511`) fetched instead of raising PC-alignment `SIGBUS`. Fixed afterwards by ounce-core #822 (`a513488`, merged 4 Dec 2026); a later check with hand-written guests (BR/BLR to unaligned targets, with and without a SIGBUS handler) exited 135 or ran the handler on all three engines, and `qemu-aarch64` agreed. The QEMU `pcalign-a64` binary itself has not been re-run on the fixed build |
 | `sysregs` | `rc=1` | `rc=1` | `rc=1` | Real gap: `sysregs` check failed (`rc=1`) |
 | `dcpop`, `dcpodp`, `test-826` | skipped | skipped | skipped | Require `ccpp`/`ccdp`/`sve2` features not compiled/advertised |
 
