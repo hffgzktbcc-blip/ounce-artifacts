@@ -1,0 +1,11 @@
+# sha256 of every file here. Scripts: scripts/verify/f1_telemetry.sh at ounce-core 45120da (#931).
+# ci-run-47859888781.log: ubuntu-24.04-arm, commit 6bb7c055 (main 45120da merged with the open sci/dev-stdout
+# Python stack, #908-#921); filtered result lines. local-vm-run.log: Mac host with that stack's binary.
+ffc76ddbd345d7173ca91e182622c6ddb0088076bda56402a7f1764c1b5d5d47  CITATION.txt
+35b1ebe493647f542f4378762686d43696ce4ebb55e177acb9f77466b63bca13  car.csv
+f7c425bedfa660a4014a62af59d4d44a1b25287a4026ef813c4a96ebf880284d  ci-run-47859888781.log
+c1e7e918dafae3f10856dba5599f08e2f7b0a24d5e6b610abff1d4718484176f  expected.txt
+d617a6a5c854ce89a34d7a979fe64e63746ac35ad6f70469e347f1c34bfd11b0  fastf1_expected.txt
+eafba4ef8fe4a60b33bd3236cc60fd73138f4b1ae275783550ff78451751c4de  laps.csv
+26806b491c5ab3c2db9b1f671dfc46d8e79e46c57e626e9da59dc4747bfc706a  local-vm-run.log
+29bd50a1ae82a9fc5462d0ae34ae61d09339e9f7e4f3b6d21a655e8d14e99103  pos.csv

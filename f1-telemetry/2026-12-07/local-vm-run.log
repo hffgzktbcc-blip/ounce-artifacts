@@ -1,0 +1,9 @@
+PASS c reference equals expected.txt
+PASS c lap and distance lines equal real FastF1's (12 lines)
+PASS c interpreter equals reference
+PASS FastF1 native equals fastf1_expected.txt
+[run-elf] engine=Tier-3 instructions=18729305913 syscalls=59799
+PASS FastF1 tier3 equals fastf1_expected.txt
+[run-elf] engine=Tier-4 instructions=18729307499 syscalls=59799
+PASS FastF1 tier4 equals fastf1_expected.txt
+failures: 0

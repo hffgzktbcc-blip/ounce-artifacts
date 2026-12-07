@@ -1,0 +1,110 @@
+# Genomics tools verification
+
+- Generated: 2026-12-07T15:41:36Z; host: Linux aarch64; reference: **native AArch64 Linux**; Zig 0.17.1
+- ounce-core commit: ae4795a1fb2e7be054417d1189070b71542327e0
+- samtools/htslib 1.22.1, bcftools 1.22, BWA b92993c1161e73167181558856567ef2f367e3f0, seqtk 94e707082d39b0a038f234df676e32d9802c0dc7, zlib 51b7f2abdade71cd9bb0e7a373ef2610ec6f9daf; reads from nf-core/test-datasets
+- Check: exit 0 and stdout byte-identical to the reference run of the same ELF
+
+| Step | Engine | Status | Exit | Bytes | SHA-256 | Detail |
+|---|---|---|---|---|---|---|
+| bwa-index | interpreter | PASS | 0 | 52579 | `e5d3ed20ab75ef3a` |  |
+| seqtk-comp | interpreter | PASS | 0 | 53 | `033cdd5d3f27e157` |  |
+| seqtk-fqchk | interpreter | PASS | 0 | 7710 | `cc4bf46b599dab85` |  |
+| seqtk-sample | interpreter | PASS | 0 | 17225 | `4155594f107ea30c` |  |
+| seqtk-revcomp | interpreter | PASS | 0 | 34590 | `1ae586e737c66978` |  |
+| seqtk-trimfq-1 | interpreter | PASS | 0 | 34590 | `5ed734c9e1ed4726` |  |
+| seqtk-trimfq-2 | interpreter | PASS | 0 | 34292 | `c0893490ee367a2c` |  |
+| bwa-mem | interpreter | PASS | 0 | 79732 | `ad5671904b66834d` |  |
+| bwa-aln-1 | interpreter | PASS | 0 | 2844 | `4839e1ef3bb3b039` |  |
+| bwa-aln-2 | interpreter | PASS | 0 | 2796 | `d6a7c7beeef24442` |  |
+| bwa-sampe | interpreter | PASS | 0 | 82501 | `1d4f4ae38f48680a` |  |
+| st-sort-name | interpreter | PASS | 0 | 18802 | `d4b8badbb1ded9ee` |  |
+| st-fixmate | interpreter | PASS | 0 | 19497 | `6c256fe3ef269f1e` |  |
+| st-sort | interpreter | PASS | 0 | 19531 | `a46fcab6ee59771a` |  |
+| st-markdup | interpreter | PASS | 0 | 19554 | `4bb7ef333d076b9c` |  |
+| st-index | interpreter | PASS | 0 | 128 | `2552226b5a5eb23a` |  |
+| st-faidx | interpreter | PASS | 0 | 27 | `7460341f2de1295e` |  |
+| st-flagstat | interpreter | PASS | 0 | 475 | `69e0408ec131e69d` |  |
+| st-idxstats | interpreter | PASS | 0 | 31 | `9f9a854fc6bd480c` |  |
+| st-stats | interpreter | PASS | 0 | 74243 | `fde41a6317105328` |  |
+| st-depth | interpreter | PASS | 0 | 555661 | `b074dbe017b9a163` |  |
+| st-coverage | interpreter | PASS | 0 | 133 | `7f0e4df47c2be9e8` |  |
+| st-mpileup | interpreter | PASS | 0 | 334462 | `e36e674e0018114d` |  |
+| st-consensus | interpreter | PASS | 0 | 29913 | `23bfd13557d29391` |  |
+| st-region | interpreter | PASS | 0 | 8998 | `03e0be1d130593d3` |  |
+| st-calmd | interpreter | PASS | 0 | 82321 | `e24fa18ac6f88e53` |  |
+| st-fastq | interpreter | PASS | 0 | 60430 | `ab636b3d57d3af52` |  |
+| st-cram-write | interpreter | PASS | 0 | 7902 | `ab4244168d3332e4` |  |
+| st-cram-read | interpreter | PASS | 0 | 82237 | `d8333c6b0844b188` |  |
+| bcf-mpileup | interpreter | PASS | 0 | 1463901 | `7a62b785b8154195` |  |
+| bcf-call | interpreter | PASS | 0 | 3574 | `b13316fb507a2c48` |  |
+| bcf-view-bcf | interpreter | PASS | 0 | 1196 | `4fe6c1f1d9a604da` |  |
+| bcf-stats | interpreter | PASS | 0 | 3520 | `c5fead8bd4ad0a0a` |  |
+| bwa-index | tier3 | PASS | 0 | 52579 | `e5d3ed20ab75ef3a` |  |
+| seqtk-comp | tier3 | PASS | 0 | 53 | `033cdd5d3f27e157` |  |
+| seqtk-fqchk | tier3 | PASS | 0 | 7710 | `cc4bf46b599dab85` |  |
+| seqtk-sample | tier3 | PASS | 0 | 17225 | `4155594f107ea30c` |  |
+| seqtk-revcomp | tier3 | PASS | 0 | 34590 | `1ae586e737c66978` |  |
+| seqtk-trimfq-1 | tier3 | PASS | 0 | 34590 | `5ed734c9e1ed4726` |  |
+| seqtk-trimfq-2 | tier3 | PASS | 0 | 34292 | `c0893490ee367a2c` |  |
+| bwa-mem | tier3 | PASS | 0 | 79732 | `ad5671904b66834d` |  |
+| bwa-aln-1 | tier3 | PASS | 0 | 2844 | `4839e1ef3bb3b039` |  |
+| bwa-aln-2 | tier3 | PASS | 0 | 2796 | `d6a7c7beeef24442` |  |
+| bwa-sampe | tier3 | PASS | 0 | 82501 | `1d4f4ae38f48680a` |  |
+| st-sort-name | tier3 | PASS | 0 | 18802 | `d4b8badbb1ded9ee` |  |
+| st-fixmate | tier3 | PASS | 0 | 19497 | `6c256fe3ef269f1e` |  |
+| st-sort | tier3 | PASS | 0 | 19531 | `a46fcab6ee59771a` |  |
+| st-markdup | tier3 | PASS | 0 | 19554 | `4bb7ef333d076b9c` |  |
+| st-index | tier3 | PASS | 0 | 128 | `2552226b5a5eb23a` |  |
+| st-faidx | tier3 | PASS | 0 | 27 | `7460341f2de1295e` |  |
+| st-flagstat | tier3 | PASS | 0 | 475 | `69e0408ec131e69d` |  |
+| st-idxstats | tier3 | PASS | 0 | 31 | `9f9a854fc6bd480c` |  |
+| st-stats | tier3 | PASS | 0 | 74243 | `fde41a6317105328` |  |
+| st-depth | tier3 | PASS | 0 | 555661 | `b074dbe017b9a163` |  |
+| st-coverage | tier3 | PASS | 0 | 133 | `7f0e4df47c2be9e8` |  |
+| st-mpileup | tier3 | PASS | 0 | 334462 | `e36e674e0018114d` |  |
+| st-consensus | tier3 | PASS | 0 | 29913 | `23bfd13557d29391` |  |
+| st-region | tier3 | PASS | 0 | 8998 | `03e0be1d130593d3` |  |
+| st-calmd | tier3 | PASS | 0 | 82321 | `e24fa18ac6f88e53` |  |
+| st-fastq | tier3 | PASS | 0 | 60430 | `ab636b3d57d3af52` |  |
+| st-cram-write | tier3 | PASS | 0 | 7902 | `ab4244168d3332e4` |  |
+| st-cram-read | tier3 | PASS | 0 | 82237 | `d8333c6b0844b188` |  |
+| bcf-mpileup | tier3 | PASS | 0 | 1463901 | `7a62b785b8154195` |  |
+| bcf-call | tier3 | PASS | 0 | 3574 | `b13316fb507a2c48` |  |
+| bcf-view-bcf | tier3 | PASS | 0 | 1196 | `4fe6c1f1d9a604da` |  |
+| bcf-stats | tier3 | PASS | 0 | 3520 | `c5fead8bd4ad0a0a` |  |
+| bwa-index | tier4 | PASS | 0 | 52579 | `e5d3ed20ab75ef3a` |  |
+| seqtk-comp | tier4 | PASS | 0 | 53 | `033cdd5d3f27e157` |  |
+| seqtk-fqchk | tier4 | PASS | 0 | 7710 | `cc4bf46b599dab85` |  |
+| seqtk-sample | tier4 | PASS | 0 | 17225 | `4155594f107ea30c` |  |
+| seqtk-revcomp | tier4 | PASS | 0 | 34590 | `1ae586e737c66978` |  |
+| seqtk-trimfq-1 | tier4 | PASS | 0 | 34590 | `5ed734c9e1ed4726` |  |
+| seqtk-trimfq-2 | tier4 | PASS | 0 | 34292 | `c0893490ee367a2c` |  |
+| bwa-mem | tier4 | PASS | 0 | 79732 | `ad5671904b66834d` |  |
+| bwa-aln-1 | tier4 | PASS | 0 | 2844 | `4839e1ef3bb3b039` |  |
+| bwa-aln-2 | tier4 | PASS | 0 | 2796 | `d6a7c7beeef24442` |  |
+| bwa-sampe | tier4 | PASS | 0 | 82501 | `1d4f4ae38f48680a` |  |
+| st-sort-name | tier4 | PASS | 0 | 18802 | `d4b8badbb1ded9ee` |  |
+| st-fixmate | tier4 | PASS | 0 | 19497 | `6c256fe3ef269f1e` |  |
+| st-sort | tier4 | PASS | 0 | 19531 | `a46fcab6ee59771a` |  |
+| st-markdup | tier4 | PASS | 0 | 19554 | `4bb7ef333d076b9c` |  |
+| st-index | tier4 | PASS | 0 | 128 | `2552226b5a5eb23a` |  |
+| st-faidx | tier4 | PASS | 0 | 27 | `7460341f2de1295e` |  |
+| st-flagstat | tier4 | PASS | 0 | 475 | `69e0408ec131e69d` |  |
+| st-idxstats | tier4 | PASS | 0 | 31 | `9f9a854fc6bd480c` |  |
+| st-stats | tier4 | PASS | 0 | 74243 | `fde41a6317105328` |  |
+| st-depth | tier4 | PASS | 0 | 555661 | `b074dbe017b9a163` |  |
+| st-coverage | tier4 | PASS | 0 | 133 | `7f0e4df47c2be9e8` |  |
+| st-mpileup | tier4 | PASS | 0 | 334462 | `e36e674e0018114d` |  |
+| st-consensus | tier4 | PASS | 0 | 29913 | `23bfd13557d29391` |  |
+| st-region | tier4 | PASS | 0 | 8998 | `03e0be1d130593d3` |  |
+| st-calmd | tier4 | PASS | 0 | 82321 | `e24fa18ac6f88e53` |  |
+| st-fastq | tier4 | PASS | 0 | 60430 | `ab636b3d57d3af52` |  |
+| st-cram-write | tier4 | PASS | 0 | 7902 | `ab4244168d3332e4` |  |
+| st-cram-read | tier4 | PASS | 0 | 82237 | `d8333c6b0844b188` |  |
+| bcf-mpileup | tier4 | PASS | 0 | 1463901 | `7a62b785b8154195` |  |
+| bcf-call | tier4 | PASS | 0 | 3574 | `b13316fb507a2c48` |  |
+| bcf-view-bcf | tier4 | PASS | 0 | 1196 | `4fe6c1f1d9a604da` |  |
+| bcf-stats | tier4 | PASS | 0 | 3520 | `c5fead8bd4ad0a0a` |  |
+
+**Result: 99 of 99 engine steps match the reference.**
