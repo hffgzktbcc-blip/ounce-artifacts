@@ -1,0 +1,11 @@
+OpenF1 session 9472: 2330 car, 2458 position, 6 lap rows
+c reference: 6 laps
+PASS c interpreter equals reference
+PASS c tier3 equals reference
+PASS c tier4 equals reference
+PASS c lap and distance lines equal real FastF1's (18 lines)
+[run-elf] engine=Tier-3 instructions=23782894374 syscalls=71601
+PASS FastF1 tier3 equals native FastF1
+[run-elf] engine=Tier-4 instructions=23782889686 syscalls=71601
+PASS FastF1 tier4 equals native FastF1
+failures: 0

@@ -1,0 +1,4 @@
+Race telemetry: OpenF1 (https://openf1.org/), CC BY-NC-SA 4.0. 2024 Bahrain Grand Prix race, session_key 9472,
+drivers 1 and 4, laps 2-4. The data is not stored here; docs/verify/f1-lap-harness/telemetry/fetch_openf1.py in
+ounce-core lists the six requests and their sha256.
+Library under test: FastF1 3.6.1 (MIT), https://github.com/theOehrly/Fast-F1

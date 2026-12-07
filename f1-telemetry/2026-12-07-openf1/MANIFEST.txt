@@ -1,0 +1,4 @@
+# Scripts: ounce-core a1f042d (#932) merged with the open sci/dev-stdout stack (#908-#921), commit 9f9e4571.
+# ubuntu-24.04-arm; filtered result lines of CI run 47867113386.
+5930cb2949fd3ee0281b4983245198e2ef97d34e1f92d66ba3143e3ed3a4bfc3  CITATION.txt
+812212968d9abcca9d656a9ef73f5b3ce02dec2cfd6b2791670e60546e7df5e9  ci-run-47867113386.log
