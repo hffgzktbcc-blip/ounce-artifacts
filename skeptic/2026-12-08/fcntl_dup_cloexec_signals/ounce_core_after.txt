@@ -1,0 +1,3 @@
+interpreter: pipe=0 fdfl=1 dfd=1 dfdfl=1 sq=0:0 q=123456:-1 clk=0:1,0:1
+tier3: pipe=0 fdfl=1 dfd=1 dfdfl=1 sq=0:0 q=123456:-1 clk=0:1,0:1
+tier4: pipe=0 fdfl=1 dfd=1 dfdfl=1 sq=0:0 q=123456:-1 clk=0:1,0:1
