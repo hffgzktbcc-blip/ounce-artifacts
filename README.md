@@ -1,10 +1,10 @@
 # ounce-artifacts
 
-Hardware-verified evidence, logs, data, and figures from [ounce-core](https://github.com/hffgzktbcc-blip/ounce-core) ([website](https://hffgzktbcc-blip.github.io/ounce-core/)), kept here so the main repository stays small.
+Archived logs, data, and figures associated with [ounce-core](https://github.com/hffgzktbcc-blip/ounce-core) ([website](https://hffgzktbcc-blip.github.io/ounce-core/)), kept here so the main repository stays small. Not every folder is hardware-verified emulator output; see the table below for what each folder runs and whether it uses the emulator.
 
 Archived domains include:
-- **Quantum & scientific physics:** truncated-Wigner analogue Hawking radiation (`analogue-hawking/`)
-- **Orbital mechanics:** real Space-Track and seeded synthetic SGP4 propagation (`spacetrack-sgp4/`, `synthetic-sgp4/`)
+- **Standalone numerical physics script (not emulated):** truncated-Wigner analogue Hawking radiation (`analogue-hawking/`) — a standalone Python (`numpy`/`scipy`) classical simulation run on x86-64 that does not use the `ounce-core` emulator and involves no quantum hardware
+- **Orbital mechanics:** real Space-Track propagation (`spacetrack-sgp4/`) and a separate seeded **synthetic** SGP4 run (`synthetic-sgp4/`, generated data, not Space-Track)
 - **Big Tech & production C/Rust:** Apple M3 `libwebp` and `secp256k1`, `ARM-software/optimized-routines`, `Cyan4973/xxHash` (`5.2B+` instructions), QEMU TCG, and `crates.io` crates (`bigtech-m3/`, `external-validation/`)
 - **Silicon-level instruction & IEEE-754 fuzzing:** 1M-word random instruction fuzzing and Berkeley TestFloat 3e against Apple M2 Pro / M3 and `ubuntu-24.04-arm` hardware (`insn-fuzz/`, `ubuntu-arm-fuzz/`)
 
@@ -12,7 +12,7 @@ Each folder has a `MANIFEST.txt` with the sha256 of every file, the commands tha
 
 | Folder | What it is | Made by |
 |---|---|---|
-| [`analogue-hawking/2026-12-02/`](analogue-hawking/2026-12-02/) | Raw data, figure and self-test log of a truncated-Wigner analogue Hawking radiation run (2000 trajectories, seed 2026, t=150) and two no-horizon controls. About 76 MB. | `tools/analogue-hawking/hawking_tw.py` at ounce-core commit [`bdb6c97`](https://github.com/hffgzktbcc-blip/ounce-core/commit/bdb6c9760388798ca6eb61f12721da75e09dd08b) |
+| [`analogue-hawking/2026-12-02/`](analogue-hawking/2026-12-02/) | Standalone Python (`numpy`/`scipy`) classical truncated-Wigner analogue Hawking simulation run on x86-64 (2000 trajectories, seed 2026, t=150) and two no-horizon controls; **does not use the `ounce-core` emulator** and involves no quantum hardware. About 76 MB. | `tools/analogue-hawking/hawking_tw.py` at ounce-core commit [`bdb6c97`](https://github.com/hffgzktbcc-blip/ounce-core/commit/bdb6c9760388798ca6eb61f12721da75e09dd08b) (on x86-64, outside the emulator) |
 | [`spacetrack-sgp4/2026-12-02/`](spacetrack-sgp4/2026-12-02/) | 407 real Space-Track TLEs (6 satellites, 18 Nov to 1 Dec 2026) with the SGP4 results: ounce-core engines on real inputs, the guest against an x86-64 build and against the Vallado `sgp4` package, and SGP4 consistency with later element sets. Read `RESULTS.md` first. About 6 MB. | ounce-core `run-elf` on dnwrnr/sgp4; `residuals.py`, `cross_vallado.py` in the folder. **Data: USSPACECOM via Space-Track.org; see `CITATION.txt`.** |
 | [`synthetic-sgp4/2026-12-02/`](synthetic-sgp4/2026-12-02/) | 20,000 seeded synthetic TLEs (8 shards of 2,500) covering the SGP4 domain, including deliberately invalid ones; generator and manifest. Synthetic, not Space-Track data. About 3 MB. | `gen_tles.py` in the folder (seed 20261202) |
 | [`insn-fuzz/2026-12-02/`](insn-fuzz/2026-12-02/) | Result of the ounce-core instruction fuzzer (1M words, seed 20261202) against a Linux AArch64 runner, an Apple M2 Pro runner and an Apple M3, plus the owner's M3 MacBook: 0 mismatches in 402,501 executed words per host. Summaries only. `LINUX_ARM_RUNNER.md`: the 15 integer-class probes and the edge corpus on the Linux runner (14 classes and the corpus 0 mismatches; `dp_2source` red on the host-keyed `PACGA`). `TESTFLOAT_VS_HARDWARE.md` and two logs: Berkeley TestFloat 3e level-1 vectors (149 cases, 2,599,152 vectors per runner) run on the host CPU of the Linux runner and an Apple M1 VM, with 0 Tier-3/Tier-4 mismatches. | the `Nightly instruction fuzz` workflow, `runner`, `word_mask`, `word_value`, `corpus` inputs |
