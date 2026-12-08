@@ -1,0 +1,3 @@
+interpreter: hot_sum=128250 r8=1 r32=1 r64=1 cross=1:2 wr=-1:14 op=-1:2 rw=11001c00:nx=1 x2=128250:1 rx=0:107:11001c00
+tier3: hot_sum=128250 r8=1 r32=1 r64=1 cross=1:2 wr=-1:14 op=-1:2 rw=11001c00:nx=1 x2=128250:1 rx=0:107:11001c00
+tier4: hot_sum=128250 r8=1 r32=1 r64=1 cross=1:2 wr=-1:14 op=-1:2 rw=11001c00:nx=1 x2=128250:1 rx=0:107:11001c00
