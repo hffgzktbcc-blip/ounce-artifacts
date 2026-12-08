@@ -1,0 +1,3 @@
+interpreter: efd=0/8/1/10/11 ep=38/-1/0 iov=8/8/AZ tmr=38
+tier3: efd=0/8/1/10/11 ep=38/-1/0 iov=8/8/AZ tmr=38
+tier4: efd=0/8/1/10/11 ep=38/-1/0 iov=8/8/AZ tmr=38
