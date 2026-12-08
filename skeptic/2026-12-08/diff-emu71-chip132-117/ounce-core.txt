@@ -1,0 +1,12 @@
+=== interpreter ===
+[run-elf] engine=Interpreter instructions=1179 syscalls=2
+run-elf: DIAGNOSIS: fault at pc=0x10153cc, instruction word 0x6e8a2863: Unimplemented instruction 0x6E8A2863 at PC: 0x00000000010153CC
+exit=71
+=== tier3 ===
+[run-elf] engine=Tier-3 instructions=1179 syscalls=2
+run-elf: DIAGNOSIS: fault at pc=0x10153cc, instruction word 0x6e8a2863: Unimplemented instruction 0x6E8A2863 at PC: 0x00000000010153CC
+exit=71
+=== tier4 ===
+[run-elf] engine=Tier-4 instructions=1179 syscalls=2
+run-elf: DIAGNOSIS: fault at pc=0x10153cc, instruction word 0x6e8a2863: Unimplemented instruction 0x6E8A2863 at PC: 0x00000000010153CC
+exit=71
