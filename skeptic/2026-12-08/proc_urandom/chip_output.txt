@@ -1,0 +1,7 @@
+elf: skeptic/2026-12-08/proc_urandom/proc_urandom.elf
+sha256: 38196257cf7ed85d4a5804f6943539939c38e82351e06765756b50a72c923ad9
+command: docker run -i --rm --platform linux/arm64 rust:1-bookworm sh -c 'cat >/x; chmod +x /x; /x' < proc_urandom.elf
+exit_code: 0
+--- stdout ---
+getrandom=16 urandom=16 readlink_exe=2
+--- stderr ---

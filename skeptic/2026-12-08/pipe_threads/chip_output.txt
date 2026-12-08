@@ -1,0 +1,7 @@
+elf: skeptic/2026-12-08/pipe_threads/pipe_threads.elf
+sha256: 63ae098bd8fce7b326542f23823d8c38ba3da6506d9d16e2d5e479815accb6b2
+command: docker run -i --rm --platform linux/arm64 rust:1-bookworm sh -c 'cat >/x; chmod +x /x; /x' < pipe_threads.elf
+exit_code: 0
+--- stdout ---
+read_n=13 buf=BLOCK_PIPE_OK
+--- stderr ---

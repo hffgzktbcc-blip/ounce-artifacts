@@ -1,0 +1,7 @@
+elf: skeptic/2026-12-08/mremap_mprotect_torture/mremap_mprotect_torture.elf
+sha256: 71c5467fdfdc3f824d9c2860dcbee795607127200a8a7381a97027c16986907a
+command: docker run -i --rm --platform linux/arm64 rust:1-bookworm sh -c 'cat >/x; chmod +x /x; /x' < mremap_mprotect_torture.elf
+exit_code: 0
+--- stdout ---
+mremap=(1,1) fixed_noreplace_err=17 prot_none=(1456,1789)
+--- stderr ---

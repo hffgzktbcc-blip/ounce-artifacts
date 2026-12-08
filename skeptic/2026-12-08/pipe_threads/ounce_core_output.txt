@@ -1,0 +1,27 @@
+elf: skeptic/2026-12-08/pipe_threads/pipe_threads.elf
+sha256: 63ae098bd8fce7b326542f23823d8c38ba3da6506d9d16e2d5e479815accb6b2
+ounce_core_commit: 0694f88
+
+=== engine: interpreter ===
+command: ounce-core run-elf skeptic/2026-12-08/pipe_threads/pipe_threads.elf --cpu=interpreter
+exit_code: 0
+--- stdout ---
+read_n=13 buf=BLOCK_PIPE_OK
+--- stderr ---
+[run-elf] engine=Interpreter instructions=12003800 syscalls=20
+
+=== engine: tier3 ===
+command: ounce-core run-elf skeptic/2026-12-08/pipe_threads/pipe_threads.elf --cpu=tier3
+exit_code: 0
+--- stdout ---
+read_n=13 buf=BLOCK_PIPE_OK
+--- stderr ---
+[run-elf] engine=Tier-3 instructions=12003865 syscalls=21
+
+=== engine: tier4 ===
+command: ounce-core run-elf skeptic/2026-12-08/pipe_threads/pipe_threads.elf --cpu=tier4
+exit_code: 0
+--- stdout ---
+read_n=13 buf=BLOCK_PIPE_OK
+--- stderr ---
+[run-elf] engine=Tier-4 instructions=12003865 syscalls=21

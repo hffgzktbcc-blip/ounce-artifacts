@@ -1,0 +1,27 @@
+elf: skeptic/2026-12-08/diff-emu132-chip139-1703/diff-emu132-chip139-1703.elf
+sha256: 6c4004dfaf5ebc739293c5e51c910d4cbd7d9b9618b7e0bf0a3e00ff10cc7337
+ounce_core_commit: 0694f88
+
+=== engine: interpreter ===
+command: ounce-core run-elf skeptic/2026-12-08/diff-emu132-chip139-1703/diff-emu132-chip139-1703.elf --cpu=interpreter -- 1000
+exit_code: 71
+--- stdout ---
+--- stderr ---
+[run-elf] engine=Interpreter instructions=1094 syscalls=1
+run-elf: DIAGNOSIS: fault at pc=0x101251c (__init_tp+0x50), instruction word 0xf9007c68: Memory access violation: Permission denied at 0x0000000001012338: required "WRITE", actual Permission { read: true, write: false, execute: true }
+
+=== engine: tier3 ===
+command: ounce-core run-elf skeptic/2026-12-08/diff-emu132-chip139-1703/diff-emu132-chip139-1703.elf --cpu=tier3 -- 1000
+exit_code: 71
+--- stdout ---
+--- stderr ---
+[run-elf] engine=Tier-3 instructions=1094 syscalls=1
+run-elf: DIAGNOSIS: fault at pc=0x101251c (__init_tp+0x50), instruction word 0xf9007c68: Memory access violation: Permission denied at 0x0000000001012338: required "WRITE", actual Permission { read: true, write: false, execute: true }
+
+=== engine: tier4 ===
+command: ounce-core run-elf skeptic/2026-12-08/diff-emu132-chip139-1703/diff-emu132-chip139-1703.elf --cpu=tier4 -- 1000
+exit_code: 71
+--- stdout ---
+--- stderr ---
+[run-elf] engine=Tier-4 instructions=1094 syscalls=1
+run-elf: DIAGNOSIS: fault at pc=0x101251c (__init_tp+0x50), instruction word 0xf9007c68: Memory access violation: Permission denied at 0x0000000001012338: required "WRITE", actual Permission { read: true, write: false, execute: true }

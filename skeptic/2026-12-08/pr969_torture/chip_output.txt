@@ -1,0 +1,12 @@
+elf: skeptic/2026-12-08/pr969_torture/pr969_torture.elf
+sha256: e40d008f8c467635a1b0e9b5435400683ed92e24dbb39dac3ea5facd11eb5054
+command: docker run -i --rm --platform linux/arm64 rust:1-bookworm sh -c 'cat >/x; chmod +x /x; /x' < pr969_torture.elf
+exit_code: 0
+--- stdout ---
+socketpair=0 errno=0
+sock_rw: poll=1 revents=1 n1=2(AB) eof_poll=1 eof_rev=1 n2=0
+sock_err: inet=(-1,95) dgram=(0,0)
+sock_thread_block: rn=14 err=0 msg=THREAD_SOCK_OK
+urandom: fd>=0=1 fstat=0 ischr=1 r1=16 r2=16 distinct=1
+proc_exe: rl_short=2 rl_full>0=1 open_elf=(1,0,rd=4,7f454c46) lstat=(0,0)
+--- stderr ---

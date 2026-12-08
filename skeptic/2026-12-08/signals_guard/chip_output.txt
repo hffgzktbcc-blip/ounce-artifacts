@@ -1,0 +1,7 @@
+elf: skeptic/2026-12-08/signals_guard/signals_guard.elf
+sha256: b86b5e333284466e11f5c7571d9cd8adc5e9e52e2db6c6b783a17602a396ccbb
+command: docker run -i --rm --platform linux/arm64 rust:1-bookworm sh -c 'cat >/x; chmod +x /x; /x' < signals_guard.elf
+exit_code: 0
+--- stdout ---
+usr1=0->1 segv=1 val=12345678 ill=42
+--- stderr ---

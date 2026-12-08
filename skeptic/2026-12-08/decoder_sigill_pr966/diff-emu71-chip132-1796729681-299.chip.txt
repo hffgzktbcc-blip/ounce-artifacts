@@ -1,0 +1,7 @@
+elf: skeptic/2026-12-08/decoder_sigill_pr966/diff-emu71-chip132-1796729681-299.elf
+sha256: 70f6c0db9cce51d6da944baaa74d73fe6b31ebd206d04be062a9d1b4200887ad
+command: docker run -i --rm --platform linux/arm64 rust:1-bookworm sh -c 'cat >/x; chmod +x /x; /x 1000' < diff-emu71-chip132-1796729681-299.elf
+exit_code: 132
+--- stdout ---
+--- stderr ---
+Illegal instruction (core dumped)

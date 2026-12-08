@@ -1,0 +1,7 @@
+elf: skeptic/2026-12-08/sock_poll/sock_poll.elf
+sha256: dc193fa1faebb321d895578390197ce6b46591482ac1e2815a5bf0f0c8cf563a
+command: docker run -i --rm --platform linux/arm64 rust:1-bookworm sh -c 'cat >/x; chmod +x /x; /x' < sock_poll.elf
+exit_code: 0
+--- stdout ---
+poll=1 s=SOCK_OK
+--- stderr ---

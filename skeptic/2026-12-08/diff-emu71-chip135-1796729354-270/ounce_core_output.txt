@@ -1,0 +1,30 @@
+elf: skeptic/2026-12-08/diff-emu71-chip135-1796729354-270/diff-emu71-chip135-1796729354-270.elf
+sha256: 1fc46bbf72bbe2b87942c473ffff377b8b7feb8e2eadfdfd3c988b13c798d1d4
+ounce_core_commit: 0694f88
+
+=== engine: interpreter ===
+command: ounce-core run-elf skeptic/2026-12-08/diff-emu71-chip135-1796729354-270/diff-emu71-chip135-1796729354-270.elf --cpu=interpreter -- 1000
+exit_code: 71
+--- stdout ---
+168
+--- stderr ---
+[run-elf] engine=Interpreter instructions=28045 syscalls=6
+run-elf: DIAGNOSIS: fault at pc=0x1012138, instruction word 0xa9414ff4: Memory access violation: Unmapped memory access at virtual address: 0x0000000000000123
+
+=== engine: tier3 ===
+command: ounce-core run-elf skeptic/2026-12-08/diff-emu71-chip135-1796729354-270/diff-emu71-chip135-1796729354-270.elf --cpu=tier3 -- 1000
+exit_code: 71
+--- stdout ---
+168
+--- stderr ---
+[run-elf] engine=Tier-3 instructions=28045 syscalls=6
+run-elf: DIAGNOSIS: fault at pc=0x1012138, instruction word 0xa9414ff4: Memory access violation: Unmapped memory access at virtual address: 0x0000000000000123
+
+=== engine: tier4 ===
+command: ounce-core run-elf skeptic/2026-12-08/diff-emu71-chip135-1796729354-270/diff-emu71-chip135-1796729354-270.elf --cpu=tier4 -- 1000
+exit_code: 71
+--- stdout ---
+168
+--- stderr ---
+[run-elf] engine=Tier-4 instructions=28045 syscalls=6
+run-elf: DIAGNOSIS: fault at pc=0x1012138, instruction word 0xa9414ff4: Memory access violation: Unmapped memory access at virtual address: 0x0000000000000123

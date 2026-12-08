@@ -1,0 +1,7 @@
+elf: skeptic/2026-12-08/file_io_pipes/file_io_pipes.elf
+sha256: 91cb83ded1f96b47f7aa1387118cf2a218570fd5d8a68ed6c33b989c01d1102a
+command: docker run -i --rm --platform linux/arm64 rust:1-bookworm sh -c 'cat >/x; chmod +x /x; /x' < file_io_pipes.elf
+exit_code: 0
+--- stdout ---
+buf=HELLO_1234E_WORLD r2=HELLO_1234E_WORLD! pipe=PIPE_OK found_b=1
+--- stderr ---
