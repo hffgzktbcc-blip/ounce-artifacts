@@ -1,0 +1,12 @@
+=== interpreter ===
+map=1 flanks=1 mid_segv=1 nx_segv=0 brk=0
+[run-elf] engine=Interpreter instructions=5084 syscalls=18
+exit=0
+=== tier3 ===
+map=1 flanks=1 mid_segv=1 nx_segv=0 brk=0
+[run-elf] engine=Tier-3 instructions=5084 syscalls=18
+exit=0
+=== tier4 ===
+map=1 flanks=1 mid_segv=1 nx_segv=0 brk=0
+[run-elf] engine=Tier-4 instructions=5084 syscalls=18
+exit=0
