@@ -1,0 +1,2 @@
+map=1 flanks=1 mid_segv=1 nx_segv=1 brk=0
+chip_exit=0
