@@ -1,0 +1,27 @@
+elf: skeptic/2026-12-08/file_eof_sigbus/file_eof_sigbus.elf
+sha256: 2b2191899fb158a1826d9458db1886354003b3222ec7d4c1bf8ffa35a3d975a5
+ounce_core_commit: 0694f88
+
+=== engine: interpreter ===
+command: ounce-core run-elf skeptic/2026-12-08/file_eof_sigbus/file_eof_sigbus.elf --cpu=interpreter
+exit_code: 0
+--- stdout ---
+sigbus=7 val=0
+--- stderr ---
+[run-elf] engine=Interpreter instructions=3612 syscalls=15
+
+=== engine: tier3 ===
+command: ounce-core run-elf skeptic/2026-12-08/file_eof_sigbus/file_eof_sigbus.elf --cpu=tier3
+exit_code: 0
+--- stdout ---
+sigbus=7 val=0
+--- stderr ---
+[run-elf] engine=Tier-3 instructions=3612 syscalls=15
+
+=== engine: tier4 ===
+command: ounce-core run-elf skeptic/2026-12-08/file_eof_sigbus/file_eof_sigbus.elf --cpu=tier4
+exit_code: 0
+--- stdout ---
+sigbus=7 val=0
+--- stderr ---
+[run-elf] engine=Tier-4 instructions=3612 syscalls=15

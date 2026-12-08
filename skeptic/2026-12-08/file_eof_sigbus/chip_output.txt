@@ -1,0 +1,7 @@
+elf: skeptic/2026-12-08/file_eof_sigbus/file_eof_sigbus.elf
+sha256: 2b2191899fb158a1826d9458db1886354003b3222ec7d4c1bf8ffa35a3d975a5
+command: docker run -i --rm --platform linux/arm64 rust:1-bookworm sh -c 'cat >/x; chmod +x /x; /x' < file_eof_sigbus.elf
+exit_code: 0
+--- stdout ---
+sigbus=7 val=0
+--- stderr ---

@@ -1,0 +1,9 @@
+elf: skeptic/2026-12-08/mem_signal_ucontext/mem_signal_ucontext.elf
+sha256: 5a3e2dd260c7c523055693df378211acba2c67ea2035f9f5d6934254cc6a01f1
+command: docker run -i --rm --platform linux/arm64 rust:1-bookworm sh -c 'cat >/x; chmod +x /x; /x' < mem_signal_ucontext.elf
+exit_code: 0
+--- stdout ---
+segv_si_addr_off=1123 cnt=1 val=5a
+ill_uctx: delta=4 x0=cafe
+fixed=1 big256=1 pend=1
+--- stderr ---

@@ -1,0 +1,27 @@
+elf: skeptic/2026-12-08/mremap_mprotect_torture/mremap_mprotect_torture.elf
+sha256: 71c5467fdfdc3f824d9c2860dcbee795607127200a8a7381a97027c16986907a
+ounce_core_commit: 0694f88
+
+=== engine: interpreter ===
+command: ounce-core run-elf skeptic/2026-12-08/mremap_mprotect_torture/mremap_mprotect_torture.elf --cpu=interpreter
+exit_code: 0
+--- stdout ---
+mremap=(1,1) fixed_noreplace_err=0 prot_none=(1456,1789)
+--- stderr ---
+[run-elf] engine=Interpreter instructions=6606 syscalls=16
+
+=== engine: tier3 ===
+command: ounce-core run-elf skeptic/2026-12-08/mremap_mprotect_torture/mremap_mprotect_torture.elf --cpu=tier3
+exit_code: 0
+--- stdout ---
+mremap=(1,1) fixed_noreplace_err=0 prot_none=(1456,1789)
+--- stderr ---
+[run-elf] engine=Tier-3 instructions=6606 syscalls=16
+
+=== engine: tier4 ===
+command: ounce-core run-elf skeptic/2026-12-08/mremap_mprotect_torture/mremap_mprotect_torture.elf --cpu=tier4
+exit_code: 0
+--- stdout ---
+mremap=(1,1) fixed_noreplace_err=0 prot_none=(1456,1789)
+--- stderr ---
+[run-elf] engine=Tier-4 instructions=6606 syscalls=16

@@ -1,0 +1,7 @@
+elf: skeptic/2026-12-08/sigill_trap_catch/sigill_trap_catch.elf
+sha256: 3c3e5e83651f8327f4820b314e7a5e8683dd5bdd495a6701171ab9124c55f452
+command: docker run -i --rm --platform linux/arm64 rust:1-bookworm sh -c 'cat >/x; chmod +x /x; /x' < sigill_trap_catch.elf
+exit_code: 0
+--- stdout ---
+sigill=104 sigtrap=105
+--- stderr ---

@@ -1,0 +1,27 @@
+elf: skeptic/2026-12-08/decoder_sigill_wave2/diff-emu71-chip132-1796738764-182.elf
+sha256: 25cc592db66e6174506577adaee314ac4f2d7ad1d9f5efa3d71594ff797e0aa9
+ounce_core_commit: 0694f88
+
+=== engine: interpreter ===
+command: ounce-core run-elf skeptic/2026-12-08/decoder_sigill_wave2/diff-emu71-chip132-1796738764-182.elf --cpu=interpreter -- 1000
+exit_code: 71
+--- stdout ---
+--- stderr ---
+[run-elf] engine=Interpreter instructions=1478 syscalls=2
+run-elf: DIAGNOSIS: fault at pc=0x101567c (heap.SmpAllocator.alloc+0x214), instruction word 0x527a0201: Unimplemented instruction 0x527A0201 at PC: 0x000000000101567C
+
+=== engine: tier3 ===
+command: ounce-core run-elf skeptic/2026-12-08/decoder_sigill_wave2/diff-emu71-chip132-1796738764-182.elf --cpu=tier3 -- 1000
+exit_code: 71
+--- stdout ---
+--- stderr ---
+[run-elf] engine=Tier-3 instructions=1478 syscalls=2
+run-elf: DIAGNOSIS: fault at pc=0x101567c (heap.SmpAllocator.alloc+0x214), instruction word 0x527a0201: Unimplemented instruction 0x527A0201 at PC: 0x000000000101567C
+
+=== engine: tier4 ===
+command: ounce-core run-elf skeptic/2026-12-08/decoder_sigill_wave2/diff-emu71-chip132-1796738764-182.elf --cpu=tier4 -- 1000
+exit_code: 71
+--- stdout ---
+--- stderr ---
+[run-elf] engine=Tier-4 instructions=1478 syscalls=2
+run-elf: DIAGNOSIS: fault at pc=0x101567c (heap.SmpAllocator.alloc+0x214), instruction word 0x527a0201: Unimplemented instruction 0x527A0201 at PC: 0x000000000101567C

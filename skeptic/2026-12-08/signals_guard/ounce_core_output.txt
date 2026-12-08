@@ -1,0 +1,27 @@
+elf: skeptic/2026-12-08/signals_guard/signals_guard.elf
+sha256: b86b5e333284466e11f5c7571d9cd8adc5e9e52e2db6c6b783a17602a396ccbb
+ounce_core_commit: 0694f88
+
+=== engine: interpreter ===
+command: ounce-core run-elf skeptic/2026-12-08/signals_guard/signals_guard.elf --cpu=interpreter
+exit_code: 0
+--- stdout ---
+usr1=0->1 segv=1 val=12345678 ill=42
+--- stderr ---
+[run-elf] engine=Interpreter instructions=5581 syscalls=23
+
+=== engine: tier3 ===
+command: ounce-core run-elf skeptic/2026-12-08/signals_guard/signals_guard.elf --cpu=tier3
+exit_code: 0
+--- stdout ---
+usr1=0->1 segv=1 val=12345678 ill=42
+--- stderr ---
+[run-elf] engine=Tier-3 instructions=5581 syscalls=23
+
+=== engine: tier4 ===
+command: ounce-core run-elf skeptic/2026-12-08/signals_guard/signals_guard.elf --cpu=tier4
+exit_code: 0
+--- stdout ---
+usr1=0->1 segv=1 val=12345678 ill=42
+--- stderr ---
+[run-elf] engine=Tier-4 instructions=5581 syscalls=23

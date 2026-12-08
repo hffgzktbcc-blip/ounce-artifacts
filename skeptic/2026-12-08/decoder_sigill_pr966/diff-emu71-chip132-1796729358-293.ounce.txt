@@ -1,0 +1,27 @@
+elf: skeptic/2026-12-08/decoder_sigill_pr966/diff-emu71-chip132-1796729358-293.elf
+sha256: 229c61de7f93cf13c6ac9d200e8e23dbb99e4a1dbd3878bbbdfb1b2cf2811a40
+ounce_core_commit: 0694f88
+
+=== engine: interpreter ===
+command: ounce-core run-elf skeptic/2026-12-08/decoder_sigill_pr966/diff-emu71-chip132-1796729358-293.elf --cpu=interpreter -- 1000
+exit_code: 132
+--- stdout ---
+--- stderr ---
+[run-elf] engine=Interpreter instructions=1669 syscalls=4
+run-elf: DIAGNOSIS: guest terminated by SIGILL (illegal instruction): fault at pc=0x101589c (calloc+0x40), instruction word 0xdb131908: Undefined instruction 0xDB131908 at PC: 0x000000000101589C
+
+=== engine: tier3 ===
+command: ounce-core run-elf skeptic/2026-12-08/decoder_sigill_pr966/diff-emu71-chip132-1796729358-293.elf --cpu=tier3 -- 1000
+exit_code: 132
+--- stdout ---
+--- stderr ---
+[run-elf] engine=Tier-3 instructions=1669 syscalls=4
+run-elf: DIAGNOSIS: guest terminated by SIGILL (illegal instruction): fault at pc=0x101589c (calloc+0x40), instruction word 0xdb131908: Undefined instruction 0xDB131908 at PC: 0x000000000101589C
+
+=== engine: tier4 ===
+command: ounce-core run-elf skeptic/2026-12-08/decoder_sigill_pr966/diff-emu71-chip132-1796729358-293.elf --cpu=tier4 -- 1000
+exit_code: 132
+--- stdout ---
+--- stderr ---
+[run-elf] engine=Tier-4 instructions=1669 syscalls=4
+run-elf: DIAGNOSIS: guest terminated by SIGILL (illegal instruction): fault at pc=0x101589c (calloc+0x40), instruction word 0xdb131908: Undefined instruction 0xDB131908 at PC: 0x000000000101589C

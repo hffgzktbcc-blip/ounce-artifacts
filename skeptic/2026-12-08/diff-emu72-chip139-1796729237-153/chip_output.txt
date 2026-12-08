@@ -1,0 +1,7 @@
+elf: skeptic/2026-12-08/diff-emu72-chip139-1796729237-153/diff-emu72-chip139-1796729237-153.elf
+sha256: 5fb5e828f67411c0e12452ac7912045c1c47054713af5aeb58e0536089722685
+command: docker run -i --rm --platform linux/arm64 rust:1-bookworm sh -c 'cat >/x; chmod +x /x; /x 1000' < diff-emu72-chip139-1796729237-153.elf
+exit_code: 139
+--- stdout ---
+--- stderr ---
+Segmentation fault

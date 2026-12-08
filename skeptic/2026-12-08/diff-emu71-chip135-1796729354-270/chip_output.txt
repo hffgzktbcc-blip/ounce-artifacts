@@ -1,0 +1,8 @@
+elf: skeptic/2026-12-08/diff-emu71-chip135-1796729354-270/diff-emu71-chip135-1796729354-270.elf
+sha256: 1fc46bbf72bbe2b87942c473ffff377b8b7feb8e2eadfdfd3c988b13c798d1d4
+command: docker run -i --rm --platform linux/arm64 rust:1-bookworm sh -c 'cat >/x; chmod +x /x; /x 1000' < diff-emu71-chip135-1796729354-270.elf
+exit_code: 135
+--- stdout ---
+168
+--- stderr ---
+Bus error (core dumped)

@@ -1,0 +1,27 @@
+elf: skeptic/2026-12-08/decoder_sigill_wave2/insn_probe.elf
+sha256: 91e0978f871a4783a5d1eb6fb7f11349fdd459b0c232c19839085bb30734e27d
+ounce_core_commit: 0694f88
+
+=== engine: interpreter ===
+command: ounce-core run-elf skeptic/2026-12-08/decoder_sigill_wave2/insn_probe.elf --cpu=interpreter
+exit_code: 71
+--- stdout ---
+--- stderr ---
+[run-elf] engine=Interpreter instructions=1697 syscalls=8
+run-elf: DIAGNOSIS: fault at pc=0x400000000000, instruction word 0x9ac21420: Unimplemented instruction 0x9AC21420 at PC: 0x0000400000000000
+
+=== engine: tier3 ===
+command: ounce-core run-elf skeptic/2026-12-08/decoder_sigill_wave2/insn_probe.elf --cpu=tier3
+exit_code: 71
+--- stdout ---
+--- stderr ---
+[run-elf] engine=Tier-3 instructions=1697 syscalls=8
+run-elf: DIAGNOSIS: fault at pc=0x400000000000, instruction word 0x9ac21420: Unimplemented instruction 0x9AC21420 at PC: 0x0000400000000000
+
+=== engine: tier4 ===
+command: ounce-core run-elf skeptic/2026-12-08/decoder_sigill_wave2/insn_probe.elf --cpu=tier4
+exit_code: 71
+--- stdout ---
+--- stderr ---
+[run-elf] engine=Tier-4 instructions=1697 syscalls=8
+run-elf: DIAGNOSIS: fault at pc=0x400000000000, instruction word 0x9ac21420: Unimplemented instruction 0x9AC21420 at PC: 0x0000400000000000

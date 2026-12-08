@@ -1,0 +1,7 @@
+elf: skeptic/2026-12-08/diff-emu132-chip139-1703/diff-emu132-chip139-1703.elf
+sha256: 6c4004dfaf5ebc739293c5e51c910d4cbd7d9b9618b7e0bf0a3e00ff10cc7337
+command: docker run -i --rm --platform linux/arm64 rust:1-bookworm sh -c 'cat >/x; chmod +x /x; /x 1000' < diff-emu132-chip139-1703.elf
+exit_code: 139
+--- stdout ---
+--- stderr ---
+Segmentation fault (core dumped)
