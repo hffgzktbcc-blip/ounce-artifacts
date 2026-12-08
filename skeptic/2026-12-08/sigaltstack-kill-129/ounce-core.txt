@@ -1,0 +1,15 @@
+=== interpreter ===
+[run-elf] unimplemented Linux syscall 129 (kill): returning -ENOSYS
+kill=-1 sig=0 on_alt=0 pid_match=0
+[run-elf] engine=Interpreter instructions=4145 syscalls=9
+exit=0
+=== tier3 ===
+[run-elf] unimplemented Linux syscall 129 (kill): returning -ENOSYS
+kill=-1 sig=0 on_alt=0 pid_match=0
+[run-elf] engine=Tier-3 instructions=4145 syscalls=9
+exit=0
+=== tier4 ===
+[run-elf] unimplemented Linux syscall 129 (kill): returning -ENOSYS
+kill=-1 sig=0 on_alt=0 pid_match=0
+[run-elf] engine=Tier-4 instructions=4145 syscalls=9
+exit=0
