@@ -1,0 +1,17 @@
+# Reference (real Apple M3, docker linux/arm64, native Python in the container)
+docker create --name hawking-run --platform linux/arm64 -e OPENBLAS_NUM_THREADS=1 -e OMP_NUM_THREADS=1 -e OPENBLAS_CORETYPE=ARMV8 <image from rootfs recipe> python3 /work/ounce_twa_small.py
+docker cp <rootfs>/work hawking-run:/work      # holds hawking_tw.py (unchanged) and ounce_twa_small.py
+docker start -a hawking-run > m3.txt           # stdout only; stderr was empty
+# (the reference run did not set PYTHONDONTWRITEBYTECODE; it does not change stdout)
+
+# ounce-core (same rootfs tree at ~/hawking-rootfs; /work copied into it)
+env -i PATH=/usr/bin OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 OPENBLAS_CORETYPE=ARMV8 PYTHONDONTWRITEBYTECODE=1 HOME=/tmp \
+  ounce-core run-elf ~/hawking-rootfs/usr/bin/python3.12 --cpu=<interpreter|tier3|tier4> --root=~/hawking-rootfs \
+  --deterministic --inherit-env --max-insns=1000000000000 -- /work/ounce_twa_small.py > out_<engine>.txt
+# --max-insns was given to all three engines (the default budget of 2,000,000,000 stopped every engine, exit 73).
+# The three engines ran at the same time on 8 cores, so the wall times are not a speed comparison. Cap: 45 min each.
+
+# Compare
+cmp m3.txt out_interpreter.txt   # exit 0
+cmp m3.txt out_tier3.txt         # exit 0
+cmp m3.txt out_tier4.txt         # exit 0
