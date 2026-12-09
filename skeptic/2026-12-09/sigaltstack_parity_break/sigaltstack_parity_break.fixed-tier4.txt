@@ -1,0 +1,91 @@
+q initial      r=0:0 sp=null flags=0x2 size=0
+set onstack        flags=0x1 size=65536 -> 0:0
+q after-onstack r=0:0 sp=alt flags=0x0 size=65536
+set disable        flags=0x2 size=12345 -> 0:0
+q after-disable r=0:0 sp=null flags=0x2 size=0
+set zero           flags=0x0 size=65536 -> 0:0
+q after-zero   r=0:0 sp=alt flags=0x0 size=65536
+set bad-mode       flags=0x3 size=65536 -> -1:22
+set bad-mode       flags=0x4 size=65536 -> -1:22
+set bad-mode       flags=0x8 size=65536 -> -1:22
+set bad-mode       flags=0x100 size=65536 -> -1:22
+set bad-mode       flags=0x4000 size=65536 -> -1:22
+set bad-mode       flags=0x80000003 size=65536 -> -1:22
+set bad-mode       flags=0x80000004 size=65536 -> -1:22
+q after-bad-mode r=0:0 sp=alt flags=0x0 size=65536
+set size           flags=0x0 size=0 -> -1:12
+set size           flags=0x0 size=1 -> -1:12
+set size           flags=0x0 size=2047 -> -1:12
+set size           flags=0x0 size=2048 -> -1:12
+set size           flags=0x0 size=4096 -> -1:12
+set size           flags=0x0 size=5119 -> -1:12
+set size           flags=0x0 size=5120 -> 0:0
+set size           flags=0x0 size=8192 -> 0:0
+set small+disable  flags=0x2 size=16 -> 0:0
+q after-small-dis r=0:0 sp=null flags=0x2 size=0
+set small+onstack  flags=0x1 size=16 -> -1:12
+set sp=NULL        flags=0x0 size=65536 -> 0:0
+q sp-null      r=0:0 sp=null flags=0x0 size=65536
+set unaligned      flags=0x0 size=65536 -> 0:0
+q unaligned    r=0:0 sp=other flags=0x0 size=65536
+oss=1 -> -1:14
+q after-oss-bad r=0:0 sp=alt flags=0x0 size=65536
+oss=PROT_NONE -> -1:14
+ss=PROT_NONE -> -1:14
+ss=top -> -1:14
+set alt2           flags=0x0 size=65536 -> 0:0
+both-bad -> -1:14
+q after-both-bad r=0:0 sp=alt2 flags=0x0 size=65536
+einval-oss -> -1:22 oss_sp=other flags=0x5a5a5a5a size=0x5a5a5a5a5a5a5a5a
+enomem-oss -> -1:12 oss_sp=other flags=0x5a5a5a5a size=0x5a5a5a5a5a5a5a5a
+ss==oss -> 0:0 oss_sp=alt2 flags=0x0 size=65536
+set alt            flags=0x0 size=65536 -> 0:0
+edge plain    off=-16 r=0 flags=0x0
+edge plain    off=-1 r=0 flags=0x0
+edge plain    off=0 r=0 flags=0x0
+edge plain    off=1 r=0 flags=0x1
+edge plain    off=16 r=0 flags=0x1
+edge plain    off=65520 r=0 flags=0x1
+edge plain    off=65535 r=0 flags=0x1
+edge plain    off=65536 r=0 flags=0x1
+edge plain    off=65537 r=0 flags=0x0
+edge plain    off=65552 r=0 flags=0x0
+set alt            flags=0x0 size=65536 -> 0:0
+handlers plain n=2
+ [0] sig=10 in_alt=1 flags=0x1 cur_alt=1 size=65536 uc=(alt=1 fl=0x0 sz=65536) chg=-1:1 dis=-1:1 after=0x1
+ [1] sig=12 in_alt=1 flags=0x1 cur_alt=1 size=65536 uc=(alt=1 fl=0x0 sz=65536) chg=-1:1 dis=-1:1 after=0x0
+ nested_sp_below_outer=1
+q after-plain  r=0:0 sp=alt flags=0x0 size=65536
+set alt-onstack    flags=0x1 size=65536 -> 0:0
+handlers onstack-flag n=2
+ [0] sig=10 in_alt=1 flags=0x1 cur_alt=1 size=65536 uc=(alt=1 fl=0x1 sz=65536) chg=0:0 dis=0:0 after=0x1
+ [1] sig=12 in_alt=1 flags=0x1 cur_alt=1 size=65536 uc=(alt=1 fl=0x1 sz=65536) chg=0:0 dis=0:0 after=0x0
+ nested_sp_below_outer=1
+q after-onstack r=0:0 sp=alt flags=0x0 size=65536
+set alt-autodisarm flags=0x80000000 size=65536 -> 0:0
+q autodisarm   r=0:0 sp=alt flags=0x80000000 size=65536
+edge autodisarm off=-16 r=0 flags=0x80000000
+edge autodisarm off=-1 r=0 flags=0x80000000
+edge autodisarm off=0 r=0 flags=0x80000000
+edge autodisarm off=1 r=0 flags=0x80000000
+edge autodisarm off=16 r=0 flags=0x80000000
+edge autodisarm off=65520 r=0 flags=0x80000000
+edge autodisarm off=65535 r=0 flags=0x80000000
+edge autodisarm off=65536 r=0 flags=0x80000000
+edge autodisarm off=65537 r=0 flags=0x80000000
+edge autodisarm off=65552 r=0 flags=0x80000000
+handlers autodisarm n=2
+ [0] sig=10 in_alt=1 flags=0x2 cur_alt=0 size=0 uc=(alt=1 fl=0x80000000 sz=65536) chg=0:0 dis=0:0 after=0x2
+ [1] sig=12 in_alt=1 flags=0x2 cur_alt=0 size=0 uc=(alt=0 fl=0x2 sz=0) chg=0:0 dis=0:0 after=0x0
+ nested_sp_below_outer=1
+q after-autodisarm r=0:0 sp=alt flags=0x80000000 size=65536
+handlers autodisarm-reset n=2
+ [0] sig=10 in_alt=1 flags=0x2 cur_alt=0 size=0 uc=(alt=1 fl=0x80000000 sz=65536) chg=0:0 dis=0:0 after=0x0
+ [1] sig=12 in_alt=0 flags=0x1 cur_alt=0 size=65536 uc=(alt=0 fl=0x0 sz=65536) chg=-1:1 dis=0:0 after=0x0
+q after-ad-reset r=0:0 sp=alt flags=0x80000000 size=65536
+set ad+disable     flags=0x80000002 size=0 -> 0:0
+q ad-disabled  r=0:0 sp=null flags=0x80000002 size=0
+set off            flags=0x2 size=0 -> 0:0
+q off          r=0:0 sp=null flags=0x2 size=0
+handlers no-alt n=1
+ [0] sig=12 in_alt=0 flags=0x2 cur_alt=0 size=0 uc=(alt=0 fl=0x2 sz=0) chg=0:0 dis=0:0 after=0x0
