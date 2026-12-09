@@ -29,6 +29,7 @@ Every dated folder contains a `MANIFEST.txt` with SHA-256 checksums; run `./veri
 | Folder | Date | Category | Summary & Honest Verdict | Key Files | `ounce-core` Link |
 |---|---|---|---|---|---|
 | [`skeptic/2026-12-08/`](skeptic/2026-12-08/) | 2026-12-08 | Emulated + Hardware | Differential War Room archive comparing Apple M3 Linux (`docker --platform linux/arm64`) vs `ounce-core` across Interpreter, Tier-3, and Tier-4: 20 repro ELFs, C sources, captured outputs, PR statuses (`#963`–`#987` fixed; `openat_efault_break` in PR `#989`, `timerfd_create` and `270` open; `153` known loader diff; false exit-137 batch excluded). | [`README.md`](skeptic/2026-12-08/README.md), [`MANIFEST.txt`](skeptic/2026-12-08/MANIFEST.txt) | PRs [`#963`](https://github.com/hffgzktbcc-blip/ounce-core/pull/963)–[`#987`](https://github.com/hffgzktbcc-blip/ounce-core/pull/987) |
+| [`skeptic/2026-12-09/`](skeptic/2026-12-09/) | 2026-12-09 | Emulated + Hardware | `sigaltstack` parity with Linux against Apple M3 Linux (`docker --platform linux/arm64`): the skeptic repro and a new 91-line break test, each run on interpreter, tier3 and tier4 before (`3759bf0`) and after (PR `#993`, `a56ab72`); after the fix all 6 runs are byte-identical to the M3, before it 1 and 47 M3 lines differ. One run per engine, one M3, `--cpu=native` not run. | [`README.md`](skeptic/2026-12-09/README.md), [`MANIFEST.txt`](skeptic/2026-12-09/MANIFEST.txt) | PR [`#993`](https://github.com/hffgzktbcc-blip/ounce-core/pull/993) |
 
 ---
 
