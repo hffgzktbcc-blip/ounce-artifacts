@@ -1,0 +1,51 @@
+=== sig_ign_pending_repro.elf, ounce-core after the fix, release build, --features native-jit
+--- engine interpreter
+cnt=200000 cas=500000 neon=2821730816 hits=1 live=6.5,13.5 ss=1,0 ign_pend=1->0 rec=11629652114648610021
+exit=0
+--- engine tier3
+cnt=200000 cas=500000 neon=2821730816 hits=1 live=6.5,13.5 ss=1,0 ign_pend=1->0 rec=11629652114648610021
+exit=0
+--- engine tier4
+cnt=200000 cas=500000 neon=2821730816 hits=1 live=6.5,13.5 ss=1,0 ign_pend=1->0 rec=11629652114648610021
+exit=0
+
+=== sig_ign_pending_break.elf, ounce-core after the fix, release build, --features native-jit
+--- engine interpreter
+SIGUSR1 SIG_IGN: pend=1->0 hits=0
+SIGUSR2 SIG_IGN then SIG_DFL: pend=1->0 survived
+SIGCHLD SIG_DFL: pend=1->0 hits=0
+SIGURG SIG_DFL: pend=1->0 hits=0
+SIGWINCH SIG_DFL: pend=1->0 hits=0
+SIGURG query only: pend=1->1 hits=1
+SIGUSR1 handler kept: pend=1->1 hits=1
+SIGRTMIN+1 sigqueue x3 (0,0,0) SIG_IGN: pend=1->0 hits=0 val=0
+RT other number: pend a=0 b=1 hits=1 val=8
+SIGUSR1 unblocked SIG_IGN: pend=0 hits=0
+SIGKILL ign=-1 errno=22, SIGSTOP ign=-1 errno=22
+exit=3
+--- engine tier3
+SIGUSR1 SIG_IGN: pend=1->0 hits=0
+SIGUSR2 SIG_IGN then SIG_DFL: pend=1->0 survived
+SIGCHLD SIG_DFL: pend=1->0 hits=0
+SIGURG SIG_DFL: pend=1->0 hits=0
+SIGWINCH SIG_DFL: pend=1->0 hits=0
+SIGURG query only: pend=1->1 hits=1
+SIGUSR1 handler kept: pend=1->1 hits=1
+SIGRTMIN+1 sigqueue x3 (0,0,0) SIG_IGN: pend=1->0 hits=0 val=0
+RT other number: pend a=0 b=1 hits=1 val=8
+SIGUSR1 unblocked SIG_IGN: pend=0 hits=0
+SIGKILL ign=-1 errno=22, SIGSTOP ign=-1 errno=22
+exit=3
+--- engine tier4
+SIGUSR1 SIG_IGN: pend=1->0 hits=0
+SIGUSR2 SIG_IGN then SIG_DFL: pend=1->0 survived
+SIGCHLD SIG_DFL: pend=1->0 hits=0
+SIGURG SIG_DFL: pend=1->0 hits=0
+SIGWINCH SIG_DFL: pend=1->0 hits=0
+SIGURG query only: pend=1->1 hits=1
+SIGUSR1 handler kept: pend=1->1 hits=1
+SIGRTMIN+1 sigqueue x3 (0,0,0) SIG_IGN: pend=1->0 hits=0 val=0
+RT other number: pend a=0 b=1 hits=1 val=8
+SIGUSR1 unblocked SIG_IGN: pend=0 hits=0
+SIGKILL ign=-1 errno=22, SIGSTOP ign=-1 errno=22
+exit=3

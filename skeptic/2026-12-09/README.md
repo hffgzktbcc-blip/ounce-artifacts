@@ -21,6 +21,12 @@
 
 Files per folder: `<name>.c`, `<name>.elf`, `<name>.m3.txt`, `<name>.before-<engine>.txt`, `<name>.fixed-<engine>.txt`. `MANIFEST.txt` holds the SHA-256 of every file; `verify.sh` at the repository root checks it.
 
+## 3. `rt_sigaction(SIG_IGN)` Drops Pending Blocked Signals (`ounce-core#995`)
+
+| Folder | What it covers | PR |
+|---|---|---|
+| [`sig_ign_pending/`](sig_ign_pending/) | `rt_sigaction` with `SIG_IGN`, or `SIG_DFL` where the default is ignore, drops a blocked pending signal and its queued `siginfo`: Apple M3 Docker vs `ounce-core` before (`447cac5`) and after (`c69908c`); break test byte-identical to M3 on all 3 engines after the fix | [`ounce-core#995`](https://github.com/hffgzktbcc-blip/ounce-core/pull/995) |
+
 ## Facts the M3 gave that differ from the Linux source one might assume
 
 - Minimum alt stack is **5120** (`MINSIGSTKSZ` on arm64): `5119` is `ENOMEM`, `5120` works. Not 2048.
