@@ -28,7 +28,7 @@ Every dated folder contains a `MANIFEST.txt` with SHA-256 checksums; run `./veri
 
 | Folder | Date | Category | Summary & Honest Verdict | Key Files | `ounce-core` Link |
 |---|---|---|---|---|---|
-| [`skeptic/2026-12-08/`](skeptic/2026-12-08/) | 2026-12-08 | Emulated + Hardware | Differential War Room archive comparing Apple M3 Linux (`docker --platform linux/arm64`) vs `ounce-core` across Interpreter, Tier-3, and Tier-4: 20 repro ELFs, C sources, captured outputs, PR statuses (`#963`–`#987` fixed; `openat_efault_break`, `timerfd_create`, `270` open; `153` known loader diff; false exit-137 batch excluded). | [`README.md`](skeptic/2026-12-08/README.md), [`MANIFEST.txt`](skeptic/2026-12-08/MANIFEST.txt) | PRs [`#963`](https://github.com/hffgzktbcc-blip/ounce-core/pull/963)–[`#987`](https://github.com/hffgzktbcc-blip/ounce-core/pull/987) |
+| [`skeptic/2026-12-08/`](skeptic/2026-12-08/) | 2026-12-08 | Emulated + Hardware | Differential War Room archive comparing Apple M3 Linux (`docker --platform linux/arm64`) vs `ounce-core` across Interpreter, Tier-3, and Tier-4: 20 repro ELFs, C sources, captured outputs, PR statuses (`#963`–`#987` fixed; `openat_efault_break` in PR `#989`, `timerfd_create` and `270` open; `153` known loader diff; false exit-137 batch excluded). | [`README.md`](skeptic/2026-12-08/README.md), [`MANIFEST.txt`](skeptic/2026-12-08/MANIFEST.txt) | PRs [`#963`](https://github.com/hffgzktbcc-blip/ounce-core/pull/963)–[`#987`](https://github.com/hffgzktbcc-blip/ounce-core/pull/987) |
 
 ---
 
