@@ -1,0 +1,167 @@
+### bigmem_fileio_seek_torture.elf (docker --platform linux/arm64 rust:1-bookworm)
+big=374->0 wr=18 ft=0 end=65536 data=0:0 hole=4096:0 dup=42 clo=1 pread=18:OUNCE_CORE_IO_TEST dev=1
+exit=0
+
+### seek_data_dev_break.elf
+== empty len=0
+empty DATA(0)=-1 e=6 cur 0->0
+empty HOLE(0)=-1 e=6 cur 0->0
+empty DATA(0)=-1 e=6 cur 0->0
+empty HOLE(0)=-1 e=6 cur 0->0
+empty DATA(0)=-1 e=6 cur 0->0
+empty HOLE(0)=-1 e=6 cur 0->0
+empty DATA(1)=-1 e=6 cur 0->0
+empty HOLE(1)=-1 e=6 cur 0->0
+empty DATA(4096)=-1 e=6 cur 0->0
+empty HOLE(4096)=-1 e=6 cur 0->0
+empty DATA(-4096)=-1 e=6 cur 0->0
+empty HOLE(-4096)=-1 e=6 cur 0->0
+empty DATA(1099511627776)=-1 e=6 cur 0->0
+empty HOLE(1099511627776)=-1 e=6 cur 0->0
+== one len=1
+one DATA(0)=0 e=0 cur 1->0
+one HOLE(0)=1 e=0 cur 0->1
+one DATA(0)=0 e=0 cur 1->0
+one HOLE(0)=1 e=0 cur 0->1
+one DATA(0)=0 e=0 cur 1->0
+one HOLE(0)=1 e=0 cur 0->1
+one DATA(1)=-1 e=6 cur 1->1
+one HOLE(1)=-1 e=6 cur 1->1
+one DATA(2)=-1 e=6 cur 1->1
+one HOLE(2)=-1 e=6 cur 1->1
+one DATA(4097)=-1 e=6 cur 1->1
+one HOLE(4097)=-1 e=6 cur 1->1
+one DATA(-1)=-1 e=6 cur 1->1
+one HOLE(-1)=-1 e=6 cur 1->1
+one DATA(-4096)=-1 e=6 cur 1->1
+one HOLE(-4096)=-1 e=6 cur 1->1
+one DATA(1099511627776)=-1 e=6 cur 1->1
+one HOLE(1099511627776)=-1 e=6 cur 1->1
+== 18 len=18
+18 DATA(0)=0 e=0 cur 18->0
+18 HOLE(0)=18 e=0 cur 0->18
+18 DATA(9)=9 e=0 cur 18->9
+18 HOLE(9)=18 e=0 cur 9->18
+18 DATA(17)=17 e=0 cur 18->17
+18 HOLE(17)=18 e=0 cur 17->18
+18 DATA(18)=-1 e=6 cur 18->18
+18 HOLE(18)=-1 e=6 cur 18->18
+18 DATA(19)=-1 e=6 cur 18->18
+18 HOLE(19)=-1 e=6 cur 18->18
+18 DATA(4114)=-1 e=6 cur 18->18
+18 HOLE(4114)=-1 e=6 cur 18->18
+18 DATA(-1)=-1 e=6 cur 18->18
+18 HOLE(-1)=-1 e=6 cur 18->18
+18 DATA(-4096)=-1 e=6 cur 18->18
+18 HOLE(-4096)=-1 e=6 cur 18->18
+18 DATA(1099511627776)=-1 e=6 cur 18->18
+18 HOLE(1099511627776)=-1 e=6 cur 18->18
+18 read-after-DATA=4 cur=6
+18 read-after-HOLE=0
+== 4095 len=4095
+4095 DATA(0)=0 e=0 cur 4095->0
+4095 HOLE(0)=4095 e=0 cur 0->4095
+4095 DATA(2047)=2047 e=0 cur 4095->2047
+4095 HOLE(2047)=4095 e=0 cur 2047->4095
+4095 DATA(4094)=4094 e=0 cur 4095->4094
+4095 HOLE(4094)=4095 e=0 cur 4094->4095
+4095 DATA(4095)=-1 e=6 cur 4095->4095
+4095 HOLE(4095)=-1 e=6 cur 4095->4095
+4095 DATA(4096)=-1 e=6 cur 4095->4095
+4095 HOLE(4096)=-1 e=6 cur 4095->4095
+4095 DATA(8191)=-1 e=6 cur 4095->4095
+4095 HOLE(8191)=-1 e=6 cur 4095->4095
+4095 DATA(-1)=-1 e=6 cur 4095->4095
+4095 HOLE(-1)=-1 e=6 cur 4095->4095
+4095 DATA(-4096)=-1 e=6 cur 4095->4095
+4095 HOLE(-4096)=-1 e=6 cur 4095->4095
+4095 DATA(1099511627776)=-1 e=6 cur 4095->4095
+4095 HOLE(1099511627776)=-1 e=6 cur 4095->4095
+4095 read-after-DATA=4 cur=6
+4095 read-after-HOLE=0
+== 4096 len=4096
+4096 DATA(0)=0 e=0 cur 4096->0
+4096 HOLE(0)=4096 e=0 cur 0->4096
+4096 DATA(2048)=2048 e=0 cur 4096->2048
+4096 HOLE(2048)=4096 e=0 cur 2048->4096
+4096 DATA(4095)=4095 e=0 cur 4096->4095
+4096 HOLE(4095)=4096 e=0 cur 4095->4096
+4096 DATA(4096)=-1 e=6 cur 4096->4096
+4096 HOLE(4096)=-1 e=6 cur 4096->4096
+4096 DATA(4097)=-1 e=6 cur 4096->4096
+4096 HOLE(4097)=-1 e=6 cur 4096->4096
+4096 DATA(8192)=-1 e=6 cur 4096->4096
+4096 HOLE(8192)=-1 e=6 cur 4096->4096
+4096 DATA(-1)=-1 e=6 cur 4096->4096
+4096 HOLE(-1)=-1 e=6 cur 4096->4096
+4096 DATA(-4096)=-1 e=6 cur 4096->4096
+4096 HOLE(-4096)=-1 e=6 cur 4096->4096
+4096 DATA(1099511627776)=-1 e=6 cur 4096->4096
+4096 HOLE(1099511627776)=-1 e=6 cur 4096->4096
+4096 read-after-DATA=4 cur=6
+4096 read-after-HOLE=0
+== 4097 len=4097
+4097 DATA(0)=0 e=0 cur 4097->0
+4097 HOLE(0)=4097 e=0 cur 0->4097
+4097 DATA(2048)=2048 e=0 cur 4097->2048
+4097 HOLE(2048)=4097 e=0 cur 2048->4097
+4097 DATA(4096)=4096 e=0 cur 4097->4096
+4097 HOLE(4096)=4097 e=0 cur 4096->4097
+4097 DATA(4097)=-1 e=6 cur 4097->4097
+4097 HOLE(4097)=-1 e=6 cur 4097->4097
+4097 DATA(4098)=-1 e=6 cur 4097->4097
+4097 HOLE(4098)=-1 e=6 cur 4097->4097
+4097 DATA(8193)=-1 e=6 cur 4097->4097
+4097 HOLE(8193)=-1 e=6 cur 4097->4097
+4097 DATA(-1)=-1 e=6 cur 4097->4097
+4097 HOLE(-1)=-1 e=6 cur 4097->4097
+4097 DATA(-4096)=-1 e=6 cur 4097->4097
+4097 HOLE(-4096)=-1 e=6 cur 4097->4097
+4097 DATA(1099511627776)=-1 e=6 cur 4097->4097
+4097 HOLE(1099511627776)=-1 e=6 cur 4097->4097
+4097 read-after-DATA=4 cur=6
+4097 read-after-HOLE=0
+== 9000 len=9000
+9000 DATA(0)=0 e=0 cur 9000->0
+9000 HOLE(0)=9000 e=0 cur 0->9000
+9000 DATA(4500)=4500 e=0 cur 9000->4500
+9000 HOLE(4500)=9000 e=0 cur 4500->9000
+9000 DATA(8999)=8999 e=0 cur 9000->8999
+9000 HOLE(8999)=9000 e=0 cur 8999->9000
+9000 DATA(9000)=-1 e=6 cur 9000->9000
+9000 HOLE(9000)=-1 e=6 cur 9000->9000
+9000 DATA(9001)=-1 e=6 cur 9000->9000
+9000 HOLE(9001)=-1 e=6 cur 9000->9000
+9000 DATA(13096)=-1 e=6 cur 9000->9000
+9000 HOLE(13096)=-1 e=6 cur 9000->9000
+9000 DATA(-1)=-1 e=6 cur 9000->9000
+9000 HOLE(-1)=-1 e=6 cur 9000->9000
+9000 DATA(-4096)=-1 e=6 cur 9000->9000
+9000 HOLE(-4096)=-1 e=6 cur 9000->9000
+9000 DATA(1099511627776)=-1 e=6 cur 9000->9000
+9000 HOLE(1099511627776)=-1 e=6 cur 9000->9000
+9000 read-after-DATA=4 cur=6
+9000 read-after-HOLE=0
+== pipe
+pipe-r DATA(0)=-1 e=29 cur -1->-1
+pipe-w HOLE(0)=-1 e=29 cur -1->-1
+== chardevs
+urandom DATA(0)=0 e=0 cur 0->0
+urandom HOLE(7)=0 e=0 cur 0->0
+null DATA(0)=0 e=0 cur 0->0
+null HOLE(7)=0 e=0 cur 0->0
+== misc
+badfd=-1 e=9
+whence5=-1 e=22
+tmpdir DATA(0)=-1 e=22 cur 0->0
+tmpdir HOLE(0)=-1 e=22 cur 0->0
+open(/dev,O_DIRECTORY) ok=1
+devdir DATA(0)=-1 e=22 cur 0->0
+fstat(/dev) isdir=1 perm=755
+stat(/dev) rc=0 isdir=1 perm=755
+open(/dev,O_RDWR)=-1 e=21
+== /dev listing
+dot=1 dotdot=1 null=1 urandom=1 types dot=4 null=8 urandom=8
+openat(dirfd,urandom) ok=1 read=8
+openat(dirfd,null) ok=1 write=3
+exit=0
