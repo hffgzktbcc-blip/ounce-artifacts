@@ -1,5 +1,13 @@
 # Skeptic War Room Findings — 2026-12-09
 
+## 1. `lseek` `SEEK_DATA`/`SEEK_HOLE` and Virtual `/dev` (`ounce-core#994`)
+
+| Folder | What it covers | PR |
+|---|---|---|
+| [`lseek_seek_data_dev/`](lseek_seek_data_dev/) | `lseek` `SEEK_DATA`/`SEEK_HOLE` and the virtual `/dev` directory: Apple M3 Docker vs `ounce-core` before (`2d9cb4e`) and after (`3bbf060`) | [`ounce-core#994`](https://github.com/hffgzktbcc-blip/ounce-core/pull/994) |
+
+## 2. `sigaltstack` Parity with Linux (`ounce-core#993`)
+
 `sigaltstack` parity with Linux: `SS_ONSTACK`, `SS_AUTODISARM`, `EPERM`, `ENOMEM`, `old_ss` flags.
 
 - **Reference:** Apple M3 under Linux, `docker run --platform linux/arm64 alpine:latest` (static musl ELFs, copied in with `docker cp`). Engines share one decoder, so their agreement with each other is regression evidence only; the M3 is the reference.
