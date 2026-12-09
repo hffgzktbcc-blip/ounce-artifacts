@@ -1,0 +1,28 @@
+ounce-core commit (base): 3759bf0 (main) plus tools/analogue-hawking/ounce_twa_small.py
+ounce-core build: cargo build --release --features native-jit (needed so --cpu=tier4 is real; without it tier4 falls back to Tier-3)
+binary sha256: 9ab141b629a5aa0f8ce942621039044144dbb8727f463edf6fe5fb346b8bd7ec
+rustc: rustc 1.98.0 (88d9e12ae 2026-08-18)
+host: macOS 26.6.2, Apple M3, arm64
+docker server: 29.9.3 linux/arm64
+base image: ubuntu@sha256:168a88cc61bdd95c8f871e3903d4e0a525e340c2b28a70dadd6d1503ecc7c391 (ubuntu:24.04, linux/arm64)
+rootfs: docker export of that image after: apt-get install -y python3 python3-numpy python3-scipy
+
+# dpkg -l python3 python3-numpy python3-scipy libopenblas*
+dpkg-query: no packages found matching libopenblas*   (BLAS is libblas3/liblapack3, below)
+ii  libblas3:arm64     3.12.0-3build1.1        arm64        Basic Linear Algebra Reference implementations, shared library
+ii  libgfortran5:arm64 14.2.0-4ubuntu2~24.04.1 arm64        Runtime library for GNU Fortran applications
+ii  liblapack3:arm64   3.12.0-3build1.1        arm64        Library of linear algebra routines 3 - shared version
+ii  python3            3.12.3-0ubuntu2.1       arm64        interactive high-level object-oriented language (default python3 version)
+ii  python3-numpy      1:1.26.4+ds-6ubuntu1    arm64        Fast array facility to the Python language (Python 3)
+ii  python3-scipy      1.11.4-6build1          arm64        scientific tools for Python 3
+
+# python -c 'import numpy, scipy'
+python 3.12.3 numpy 1.26.4 scipy 1.11.4
+
+# instruction counts (identical on all engines)
+interpreter: [run-elf] engine=Interpreter instructions=5153264108 syscalls=16907
+interpreter: exit=0 wall_s=132
+tier3: [run-elf] engine=Tier-3 instructions=5153264108 syscalls=16907
+tier3: exit=0 wall_s=137
+tier4: [run-elf] engine=Tier-4 instructions=5153264108 syscalls=16907
+tier4: exit=0 wall_s=150
