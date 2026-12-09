@@ -1,0 +1,243 @@
+##### engine=interpreter (after, timerfd) timerfd_break.elf
+create_clk-1=-22
+create_clk0=0
+create_clk1=0
+create_clk2=-22
+create_clk3=-22
+create_clk4=-22
+create_clk5=-22
+create_clk6=-22
+create_clk7=0
+create_clk8=-1
+create_clk9=-1
+create_clk10=-22
+create_clk11=-22
+create_clk12=-22
+create_clk99=-22
+create_clk_big=0
+create_flags_1000=-22
+create_flags_1=-22
+create_flags_2=-22
+create_flags_800000=-22
+create_flags_80800=0
+create_flags_1800=-22
+create_flags_80000=0
+create_flags_800=0
+fd_first_ge3=1
+fcntl_getfd_plain=0 getfd_cloexec=1
+fcntl_getfl_plain=0x2 getfl_nonblock=0x802
+read_len0_nb=-22 read_len7_nb=-22 read_len9_nb=-11
+read_len7_plain_unarmed=-22
+read_badptr_unarmed_nb=-11
+read_len7_badptr=-22
+write_tfd=-22
+lseek_tfd=0
+fstat=0 mode=600
+gettime_unarmed=0 0.0/0.0
+set_flags100=-22 set_flags4=-22 set_flags8=-22
+set_cancel_only_mono=0 set_cancel_abs_mono=0
+set_cancel_only_real=0 set_cancel_abs_real=0
+set_nsec_1e9=-22 set_sec_neg=-22 set_int_nsec_neg=-22 set_int_sec_neg=-22 set_int_nsec_1e9=-22
+set_null_new=-14 set_badptr_new=-14 set_badfd_nullnew=-14 set_badfd_goodnew=-9 set_badfd_badflags=-22 set_badfd_badtime=-22
+set_negfd=-9 set_hugefd=0
+set_on_eventfd=-22 set_on_stdout=-22 get_on_eventfd=-22 get_on_stdout=-22 get_badfd=-9 get_negfd=-9
+set_on_eventfd_badflags=-22 set_on_eventfd_nullnew=-14 get_on_eventfd_null=-22 get_badfd_null=-9 get_on_stdout_null=-22
+read_on_eventfd_len4=-22
+gettime_armed_by_earlier_ok_sets=0 1
+get_null=-14 get_badptr=-14
+set_badptr_old=-14
+armed_after_old_efault=0 1
+disarm=0 old_armed=1 old_int=0/0
+disarm_again=0 old=0.0/0.0
+disarm_with_interval=0 get=0 5.0/0.0
+arm_periodic=0 get=0 value_ok=1 interval=3.500
+rearm=0 old_val_ok=1 old_int=3.500
+unexpired_read_nb=-11 ppoll=0
+arm_20ms=0 ppoll_before=0 read_before=-11
+ppoll_after=1 get_expired=0 0.0/0.0 read=8 val=1 read_again=-11 ppoll_again=0
+ppoll_masks=2 pollout=0 in_rdnorm=1 none=0 rdnorm=0 in_out=1 pri=0
+pread=-29 pwrite=-29 readv_16=8 readv_4_4=8/1/0 readv_4=-22 then=8
+drain=-11
+abs_future=0 get=0 ok=1 ppoll=0
+abs_past=0 ppoll=1 read=8 val=1
+abs_zero_disarms=0 ppoll=0 read=-11
+real_abs_future=0 get_ok=1
+real_abs_past=0 ppoll=1
+boottime=0 ppoll=1 read=8
+periodic_arm=0 get_after=1 read=8 n_ok=1 get_interval=10000000 ppoll=1 disarm=0 read_after_disarm=-11
+expired_then_disarm=0 ppoll=0 read=-11
+expired_then_rearm=0 ppoll=0 read=-11
+blocking_arm=0 blocking_read=8 val=1 tail=55
+blocking_periodic=8/1 8/1 elapsed_ok=1
+setfl_nonblock_read=-11
+read_badptr_expired=-14 then_read=-11 ppoll=0
+dup_ppoll=1 dup_read=8 orig_read=-11 close_orig=0 dup_still=0 close_dup=0 get_closed=-9 set_closed=-9 read_closed=-9
+recreate_ok=1
+many_created_ge_50=1
+[run-elf] engine-summary elided
+##### engine=tier3 (after, timerfd) timerfd_break.elf
+create_clk-1=-22
+create_clk0=0
+create_clk1=0
+create_clk2=-22
+create_clk3=-22
+create_clk4=-22
+create_clk5=-22
+create_clk6=-22
+create_clk7=0
+create_clk8=-1
+create_clk9=-1
+create_clk10=-22
+create_clk11=-22
+create_clk12=-22
+create_clk99=-22
+create_clk_big=0
+create_flags_1000=-22
+create_flags_1=-22
+create_flags_2=-22
+create_flags_800000=-22
+create_flags_80800=0
+create_flags_1800=-22
+create_flags_80000=0
+create_flags_800=0
+fd_first_ge3=1
+fcntl_getfd_plain=0 getfd_cloexec=1
+fcntl_getfl_plain=0x2 getfl_nonblock=0x802
+read_len0_nb=-22 read_len7_nb=-22 read_len9_nb=-11
+read_len7_plain_unarmed=-22
+read_badptr_unarmed_nb=-11
+read_len7_badptr=-22
+write_tfd=-22
+lseek_tfd=0
+fstat=0 mode=600
+gettime_unarmed=0 0.0/0.0
+set_flags100=-22 set_flags4=-22 set_flags8=-22
+set_cancel_only_mono=0 set_cancel_abs_mono=0
+set_cancel_only_real=0 set_cancel_abs_real=0
+set_nsec_1e9=-22 set_sec_neg=-22 set_int_nsec_neg=-22 set_int_sec_neg=-22 set_int_nsec_1e9=-22
+set_null_new=-14 set_badptr_new=-14 set_badfd_nullnew=-14 set_badfd_goodnew=-9 set_badfd_badflags=-22 set_badfd_badtime=-22
+set_negfd=-9 set_hugefd=0
+set_on_eventfd=-22 set_on_stdout=-22 get_on_eventfd=-22 get_on_stdout=-22 get_badfd=-9 get_negfd=-9
+set_on_eventfd_badflags=-22 set_on_eventfd_nullnew=-14 get_on_eventfd_null=-22 get_badfd_null=-9 get_on_stdout_null=-22
+read_on_eventfd_len4=-22
+gettime_armed_by_earlier_ok_sets=0 1
+get_null=-14 get_badptr=-14
+set_badptr_old=-14
+armed_after_old_efault=0 1
+disarm=0 old_armed=1 old_int=0/0
+disarm_again=0 old=0.0/0.0
+disarm_with_interval=0 get=0 5.0/0.0
+arm_periodic=0 get=0 value_ok=1 interval=3.500
+rearm=0 old_val_ok=1 old_int=3.500
+unexpired_read_nb=-11 ppoll=0
+arm_20ms=0 ppoll_before=0 read_before=-11
+ppoll_after=1 get_expired=0 0.0/0.0 read=8 val=1 read_again=-11 ppoll_again=0
+ppoll_masks=2 pollout=0 in_rdnorm=1 none=0 rdnorm=0 in_out=1 pri=0
+pread=-29 pwrite=-29 readv_16=8 readv_4_4=8/1/0 readv_4=-22 then=8
+drain=-11
+abs_future=0 get=0 ok=1 ppoll=0
+abs_past=0 ppoll=1 read=8 val=1
+abs_zero_disarms=0 ppoll=0 read=-11
+real_abs_future=0 get_ok=1
+real_abs_past=0 ppoll=1
+boottime=0 ppoll=1 read=8
+periodic_arm=0 get_after=1 read=8 n_ok=1 get_interval=10000000 ppoll=1 disarm=0 read_after_disarm=-11
+expired_then_disarm=0 ppoll=0 read=-11
+expired_then_rearm=0 ppoll=0 read=-11
+blocking_arm=0 blocking_read=8 val=1 tail=55
+blocking_periodic=8/1 8/1 elapsed_ok=1
+setfl_nonblock_read=-11
+read_badptr_expired=-14 then_read=-11 ppoll=0
+dup_ppoll=1 dup_read=8 orig_read=-11 close_orig=0 dup_still=0 close_dup=0 get_closed=-9 set_closed=-9 read_closed=-9
+recreate_ok=1
+many_created_ge_50=1
+[run-elf] engine-summary elided
+##### engine=tier4 (after, timerfd) timerfd_break.elf
+create_clk-1=-22
+create_clk0=0
+create_clk1=0
+create_clk2=-22
+create_clk3=-22
+create_clk4=-22
+create_clk5=-22
+create_clk6=-22
+create_clk7=0
+create_clk8=-1
+create_clk9=-1
+create_clk10=-22
+create_clk11=-22
+create_clk12=-22
+create_clk99=-22
+create_clk_big=0
+create_flags_1000=-22
+create_flags_1=-22
+create_flags_2=-22
+create_flags_800000=-22
+create_flags_80800=0
+create_flags_1800=-22
+create_flags_80000=0
+create_flags_800=0
+fd_first_ge3=1
+fcntl_getfd_plain=0 getfd_cloexec=1
+fcntl_getfl_plain=0x2 getfl_nonblock=0x802
+read_len0_nb=-22 read_len7_nb=-22 read_len9_nb=-11
+read_len7_plain_unarmed=-22
+read_badptr_unarmed_nb=-11
+read_len7_badptr=-22
+write_tfd=-22
+lseek_tfd=0
+fstat=0 mode=600
+gettime_unarmed=0 0.0/0.0
+set_flags100=-22 set_flags4=-22 set_flags8=-22
+set_cancel_only_mono=0 set_cancel_abs_mono=0
+set_cancel_only_real=0 set_cancel_abs_real=0
+set_nsec_1e9=-22 set_sec_neg=-22 set_int_nsec_neg=-22 set_int_sec_neg=-22 set_int_nsec_1e9=-22
+set_null_new=-14 set_badptr_new=-14 set_badfd_nullnew=-14 set_badfd_goodnew=-9 set_badfd_badflags=-22 set_badfd_badtime=-22
+set_negfd=-9 set_hugefd=0
+set_on_eventfd=-22 set_on_stdout=-22 get_on_eventfd=-22 get_on_stdout=-22 get_badfd=-9 get_negfd=-9
+set_on_eventfd_badflags=-22 set_on_eventfd_nullnew=-14 get_on_eventfd_null=-22 get_badfd_null=-9 get_on_stdout_null=-22
+read_on_eventfd_len4=-22
+gettime_armed_by_earlier_ok_sets=0 1
+get_null=-14 get_badptr=-14
+set_badptr_old=-14
+armed_after_old_efault=0 1
+disarm=0 old_armed=1 old_int=0/0
+disarm_again=0 old=0.0/0.0
+disarm_with_interval=0 get=0 5.0/0.0
+arm_periodic=0 get=0 value_ok=1 interval=3.500
+rearm=0 old_val_ok=1 old_int=3.500
+unexpired_read_nb=-11 ppoll=0
+arm_20ms=0 ppoll_before=0 read_before=-11
+ppoll_after=1 get_expired=0 0.0/0.0 read=8 val=1 read_again=-11 ppoll_again=0
+ppoll_masks=2 pollout=0 in_rdnorm=1 none=0 rdnorm=0 in_out=1 pri=0
+pread=-29 pwrite=-29 readv_16=8 readv_4_4=8/1/0 readv_4=-22 then=8
+drain=-11
+abs_future=0 get=0 ok=1 ppoll=0
+abs_past=0 ppoll=1 read=8 val=1
+abs_zero_disarms=0 ppoll=0 read=-11
+real_abs_future=0 get_ok=1
+real_abs_past=0 ppoll=1
+boottime=0 ppoll=1 read=8
+periodic_arm=0 get_after=1 read=8 n_ok=1 get_interval=10000000 ppoll=1 disarm=0 read_after_disarm=-11
+expired_then_disarm=0 ppoll=0 read=-11
+expired_then_rearm=0 ppoll=0 read=-11
+blocking_arm=0 blocking_read=8 val=1 tail=55
+blocking_periodic=8/1 8/1 elapsed_ok=1
+setfl_nonblock_read=-11
+read_badptr_expired=-14 then_read=-11 ppoll=0
+dup_ppoll=1 dup_read=8 orig_read=-11 close_orig=0 dup_still=0 close_dup=0 get_closed=-9 set_closed=-9 read_closed=-9
+recreate_ok=1
+many_created_ge_50=1
+[run-elf] engine-summary elided
+##### engine=interpreter (after, timerfd) epoll_eventfd_timerfd_torture.elf
+[run-elf] guest asked for epoll; it is not supported, epoll_create1 returned ENOSYS
+efd=0/8/1/10/11 ep=38/-1/0 iov=8/8/AZ tmr=0
+[run-elf] engine-summary elided
+##### engine=tier3 (after, timerfd) epoll_eventfd_timerfd_torture.elf
+[run-elf] guest asked for epoll; it is not supported, epoll_create1 returned ENOSYS
+efd=0/8/1/10/11 ep=38/-1/0 iov=8/8/AZ tmr=0
+[run-elf] engine-summary elided
+##### engine=tier4 (after, timerfd) epoll_eventfd_timerfd_torture.elf
+[run-elf] guest asked for epoll; it is not supported, epoll_create1 returned ENOSYS
+efd=0/8/1/10/11 ep=38/-1/0 iov=8/8/AZ tmr=0
+[run-elf] engine-summary elided

@@ -1,0 +1,255 @@
+##### engine=interpreter (before, base 39403a9) timerfd_break.elf
+[run-elf] unimplemented Linux syscall 85 (timerfd_create): returning -ENOSYS
+create_clk-1=-38
+[run-elf] unimplemented Linux syscall 87 (timerfd_gettime): returning -ENOSYS
+[run-elf] unimplemented Linux syscall 86 (timerfd_settime): returning -ENOSYS
+create_clk0=-38
+create_clk1=-38
+create_clk2=-38
+create_clk3=-38
+create_clk4=-38
+create_clk5=-38
+create_clk6=-38
+create_clk7=-38
+create_clk8=-38
+create_clk9=-38
+create_clk10=-38
+create_clk11=-38
+create_clk12=-38
+create_clk99=-38
+create_clk_big=-38
+create_flags_1000=-38
+create_flags_1=-38
+create_flags_2=-38
+create_flags_800000=-38
+create_flags_80800=-38
+create_flags_1800=-38
+create_flags_80000=-38
+create_flags_800=-38
+fd_first_ge3=0
+fcntl_getfd_plain=-1 getfd_cloexec=-1
+fcntl_getfl_plain=0xffffffff getfl_nonblock=0xffffffff
+read_len0_nb=-9 read_len7_nb=-9 read_len9_nb=-9
+read_len7_plain_unarmed=-9
+read_badptr_unarmed_nb=-9
+read_len7_badptr=-9
+write_tfd=-9
+lseek_tfd=-9
+fstat=-1 mode=0
+gettime_unarmed=-38 7.7/7.7
+set_flags100=-38 set_flags4=-38 set_flags8=-38
+set_cancel_only_mono=-38 set_cancel_abs_mono=-38
+set_cancel_only_real=-38 set_cancel_abs_real=-38
+set_nsec_1e9=-38 set_sec_neg=-38 set_int_nsec_neg=-38 set_int_sec_neg=-38 set_int_nsec_1e9=-38
+set_null_new=-38 set_badptr_new=-38 set_badfd_nullnew=-38 set_badfd_goodnew=-38 set_badfd_badflags=-38 set_badfd_badtime=-38
+set_negfd=-38 set_hugefd=-38
+set_on_eventfd=-38 set_on_stdout=-38 get_on_eventfd=-38 get_on_stdout=-38 get_badfd=-38 get_negfd=-38
+set_on_eventfd_badflags=-38 set_on_eventfd_nullnew=-38 get_on_eventfd_null=-38 get_badfd_null=-38 get_on_stdout_null=-38
+read_on_eventfd_len4=-22
+gettime_armed_by_earlier_ok_sets=-38 0
+get_null=-38 get_badptr=-38
+set_badptr_old=-38
+armed_after_old_efault=-38 0
+disarm=-38 old_armed=0 old_int=7/7
+disarm_again=-38 old=7.7/7.7
+disarm_with_interval=-38 get=-38 7.7/7.7
+arm_periodic=-38 get=-38 value_ok=0 interval=7.7
+rearm=-38 old_val_ok=0 old_int=7.7
+unexpired_read_nb=-9 ppoll=0
+arm_20ms=-38 ppoll_before=0 read_before=-9
+ppoll_after=0 get_expired=-38 7.7/7.7 read=-9 val=0 read_again=-9 ppoll_again=0
+ppoll_masks=0 pollout=0 in_rdnorm=0 none=0 rdnorm=0 in_out=0 pri=0
+pread=-9 pwrite=-9 readv_16=-9 readv_4_4=-9/55/55 readv_4=-9 then=-9
+drain=-9
+abs_future=-38 get=-38 ok=0 ppoll=0
+abs_past=-38 ppoll=0 read=-9 val=0
+abs_zero_disarms=-38 ppoll=0 read=-9
+real_abs_future=-38 get_ok=0
+real_abs_past=-38 ppoll=0
+boottime=-38 ppoll=0 read=-9
+periodic_arm=-38 get_after=0 read=-9 n_ok=0 get_interval=7 ppoll=0 disarm=-38 read_after_disarm=-9
+expired_then_disarm=-38 ppoll=0 read=-9
+expired_then_rearm=-38 ppoll=0 read=-9
+blocking_arm=-38 blocking_read=-9 val=6148914691236517205 tail=55
+blocking_periodic=-9/0 -9/0 elapsed_ok=0
+setfl_nonblock_read=-9
+read_badptr_expired=-9 then_read=-9 ppoll=0
+dup_ppoll=0 dup_read=-9 orig_read=-9 close_orig=-1 dup_still=-38 close_dup=-1 get_closed=-38 set_closed=-38 read_closed=-9
+recreate_ok=0
+many_created_ge_50=0
+[run-elf] engine-summary elided
+##### engine=tier3 (before, base 39403a9) timerfd_break.elf
+[run-elf] unimplemented Linux syscall 85 (timerfd_create): returning -ENOSYS
+create_clk-1=-38
+[run-elf] unimplemented Linux syscall 87 (timerfd_gettime): returning -ENOSYS
+[run-elf] unimplemented Linux syscall 86 (timerfd_settime): returning -ENOSYS
+create_clk0=-38
+create_clk1=-38
+create_clk2=-38
+create_clk3=-38
+create_clk4=-38
+create_clk5=-38
+create_clk6=-38
+create_clk7=-38
+create_clk8=-38
+create_clk9=-38
+create_clk10=-38
+create_clk11=-38
+create_clk12=-38
+create_clk99=-38
+create_clk_big=-38
+create_flags_1000=-38
+create_flags_1=-38
+create_flags_2=-38
+create_flags_800000=-38
+create_flags_80800=-38
+create_flags_1800=-38
+create_flags_80000=-38
+create_flags_800=-38
+fd_first_ge3=0
+fcntl_getfd_plain=-1 getfd_cloexec=-1
+fcntl_getfl_plain=0xffffffff getfl_nonblock=0xffffffff
+read_len0_nb=-9 read_len7_nb=-9 read_len9_nb=-9
+read_len7_plain_unarmed=-9
+read_badptr_unarmed_nb=-9
+read_len7_badptr=-9
+write_tfd=-9
+lseek_tfd=-9
+fstat=-1 mode=0
+gettime_unarmed=-38 7.7/7.7
+set_flags100=-38 set_flags4=-38 set_flags8=-38
+set_cancel_only_mono=-38 set_cancel_abs_mono=-38
+set_cancel_only_real=-38 set_cancel_abs_real=-38
+set_nsec_1e9=-38 set_sec_neg=-38 set_int_nsec_neg=-38 set_int_sec_neg=-38 set_int_nsec_1e9=-38
+set_null_new=-38 set_badptr_new=-38 set_badfd_nullnew=-38 set_badfd_goodnew=-38 set_badfd_badflags=-38 set_badfd_badtime=-38
+set_negfd=-38 set_hugefd=-38
+set_on_eventfd=-38 set_on_stdout=-38 get_on_eventfd=-38 get_on_stdout=-38 get_badfd=-38 get_negfd=-38
+set_on_eventfd_badflags=-38 set_on_eventfd_nullnew=-38 get_on_eventfd_null=-38 get_badfd_null=-38 get_on_stdout_null=-38
+read_on_eventfd_len4=-22
+gettime_armed_by_earlier_ok_sets=-38 0
+get_null=-38 get_badptr=-38
+set_badptr_old=-38
+armed_after_old_efault=-38 0
+disarm=-38 old_armed=0 old_int=7/7
+disarm_again=-38 old=7.7/7.7
+disarm_with_interval=-38 get=-38 7.7/7.7
+arm_periodic=-38 get=-38 value_ok=0 interval=7.7
+rearm=-38 old_val_ok=0 old_int=7.7
+unexpired_read_nb=-9 ppoll=0
+arm_20ms=-38 ppoll_before=0 read_before=-9
+ppoll_after=0 get_expired=-38 7.7/7.7 read=-9 val=0 read_again=-9 ppoll_again=0
+ppoll_masks=0 pollout=0 in_rdnorm=0 none=0 rdnorm=0 in_out=0 pri=0
+pread=-9 pwrite=-9 readv_16=-9 readv_4_4=-9/55/55 readv_4=-9 then=-9
+drain=-9
+abs_future=-38 get=-38 ok=0 ppoll=0
+abs_past=-38 ppoll=0 read=-9 val=0
+abs_zero_disarms=-38 ppoll=0 read=-9
+real_abs_future=-38 get_ok=0
+real_abs_past=-38 ppoll=0
+boottime=-38 ppoll=0 read=-9
+periodic_arm=-38 get_after=0 read=-9 n_ok=0 get_interval=7 ppoll=0 disarm=-38 read_after_disarm=-9
+expired_then_disarm=-38 ppoll=0 read=-9
+expired_then_rearm=-38 ppoll=0 read=-9
+blocking_arm=-38 blocking_read=-9 val=6148914691236517205 tail=55
+blocking_periodic=-9/0 -9/0 elapsed_ok=0
+setfl_nonblock_read=-9
+read_badptr_expired=-9 then_read=-9 ppoll=0
+dup_ppoll=0 dup_read=-9 orig_read=-9 close_orig=-1 dup_still=-38 close_dup=-1 get_closed=-38 set_closed=-38 read_closed=-9
+recreate_ok=0
+many_created_ge_50=0
+[run-elf] engine-summary elided
+##### engine=tier4 (before, base 39403a9) timerfd_break.elf
+[run-elf] unimplemented Linux syscall 85 (timerfd_create): returning -ENOSYS
+create_clk-1=-38
+[run-elf] unimplemented Linux syscall 87 (timerfd_gettime): returning -ENOSYS
+[run-elf] unimplemented Linux syscall 86 (timerfd_settime): returning -ENOSYS
+create_clk0=-38
+create_clk1=-38
+create_clk2=-38
+create_clk3=-38
+create_clk4=-38
+create_clk5=-38
+create_clk6=-38
+create_clk7=-38
+create_clk8=-38
+create_clk9=-38
+create_clk10=-38
+create_clk11=-38
+create_clk12=-38
+create_clk99=-38
+create_clk_big=-38
+create_flags_1000=-38
+create_flags_1=-38
+create_flags_2=-38
+create_flags_800000=-38
+create_flags_80800=-38
+create_flags_1800=-38
+create_flags_80000=-38
+create_flags_800=-38
+fd_first_ge3=0
+fcntl_getfd_plain=-1 getfd_cloexec=-1
+fcntl_getfl_plain=0xffffffff getfl_nonblock=0xffffffff
+read_len0_nb=-9 read_len7_nb=-9 read_len9_nb=-9
+read_len7_plain_unarmed=-9
+read_badptr_unarmed_nb=-9
+read_len7_badptr=-9
+write_tfd=-9
+lseek_tfd=-9
+fstat=-1 mode=0
+gettime_unarmed=-38 7.7/7.7
+set_flags100=-38 set_flags4=-38 set_flags8=-38
+set_cancel_only_mono=-38 set_cancel_abs_mono=-38
+set_cancel_only_real=-38 set_cancel_abs_real=-38
+set_nsec_1e9=-38 set_sec_neg=-38 set_int_nsec_neg=-38 set_int_sec_neg=-38 set_int_nsec_1e9=-38
+set_null_new=-38 set_badptr_new=-38 set_badfd_nullnew=-38 set_badfd_goodnew=-38 set_badfd_badflags=-38 set_badfd_badtime=-38
+set_negfd=-38 set_hugefd=-38
+set_on_eventfd=-38 set_on_stdout=-38 get_on_eventfd=-38 get_on_stdout=-38 get_badfd=-38 get_negfd=-38
+set_on_eventfd_badflags=-38 set_on_eventfd_nullnew=-38 get_on_eventfd_null=-38 get_badfd_null=-38 get_on_stdout_null=-38
+read_on_eventfd_len4=-22
+gettime_armed_by_earlier_ok_sets=-38 0
+get_null=-38 get_badptr=-38
+set_badptr_old=-38
+armed_after_old_efault=-38 0
+disarm=-38 old_armed=0 old_int=7/7
+disarm_again=-38 old=7.7/7.7
+disarm_with_interval=-38 get=-38 7.7/7.7
+arm_periodic=-38 get=-38 value_ok=0 interval=7.7
+rearm=-38 old_val_ok=0 old_int=7.7
+unexpired_read_nb=-9 ppoll=0
+arm_20ms=-38 ppoll_before=0 read_before=-9
+ppoll_after=0 get_expired=-38 7.7/7.7 read=-9 val=0 read_again=-9 ppoll_again=0
+ppoll_masks=0 pollout=0 in_rdnorm=0 none=0 rdnorm=0 in_out=0 pri=0
+pread=-9 pwrite=-9 readv_16=-9 readv_4_4=-9/55/55 readv_4=-9 then=-9
+drain=-9
+abs_future=-38 get=-38 ok=0 ppoll=0
+abs_past=-38 ppoll=0 read=-9 val=0
+abs_zero_disarms=-38 ppoll=0 read=-9
+real_abs_future=-38 get_ok=0
+real_abs_past=-38 ppoll=0
+boottime=-38 ppoll=0 read=-9
+periodic_arm=-38 get_after=0 read=-9 n_ok=0 get_interval=7 ppoll=0 disarm=-38 read_after_disarm=-9
+expired_then_disarm=-38 ppoll=0 read=-9
+expired_then_rearm=-38 ppoll=0 read=-9
+blocking_arm=-38 blocking_read=-9 val=6148914691236517205 tail=55
+blocking_periodic=-9/0 -9/0 elapsed_ok=0
+setfl_nonblock_read=-9
+read_badptr_expired=-9 then_read=-9 ppoll=0
+dup_ppoll=0 dup_read=-9 orig_read=-9 close_orig=-1 dup_still=-38 close_dup=-1 get_closed=-38 set_closed=-38 read_closed=-9
+recreate_ok=0
+many_created_ge_50=0
+[run-elf] engine-summary elided
+##### engine=interpreter (before, base 39403a9) epoll_eventfd_timerfd_torture.elf
+[run-elf] guest asked for epoll; it is not supported, epoll_create1 returned ENOSYS
+[run-elf] unimplemented Linux syscall 85 (timerfd_create): returning -ENOSYS
+efd=0/8/1/10/11 ep=38/-1/0 iov=8/8/AZ tmr=38
+[run-elf] engine-summary elided
+##### engine=tier3 (before, base 39403a9) epoll_eventfd_timerfd_torture.elf
+[run-elf] guest asked for epoll; it is not supported, epoll_create1 returned ENOSYS
+[run-elf] unimplemented Linux syscall 85 (timerfd_create): returning -ENOSYS
+efd=0/8/1/10/11 ep=38/-1/0 iov=8/8/AZ tmr=38
+[run-elf] engine-summary elided
+##### engine=tier4 (before, base 39403a9) epoll_eventfd_timerfd_torture.elf
+[run-elf] guest asked for epoll; it is not supported, epoll_create1 returned ENOSYS
+[run-elf] unimplemented Linux syscall 85 (timerfd_create): returning -ENOSYS
+efd=0/8/1/10/11 ep=38/-1/0 iov=8/8/AZ tmr=38
+[run-elf] engine-summary elided
