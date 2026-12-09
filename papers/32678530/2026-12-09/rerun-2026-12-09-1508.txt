@@ -1,0 +1,12 @@
+interpreter: [run-elf] engine=Interpreter instructions=37456 syscalls=5
+tier3: [run-elf] engine=Tier-3 instructions=37456 syscalls=5
+tier4: [run-elf] engine=Tier-4 instructions=37456 syscalls=5
+docker arm64 (alpine:3, Apple M3): exit 0
+
+dd769a0d9bc152361bd59ace53d695a388e7a7e780b941c9c859826b90e717ac  out-docker.txt
+dd769a0d9bc152361bd59ace53d695a388e7a7e780b941c9c859826b90e717ac  out-interpreter.txt
+dd769a0d9bc152361bd59ace53d695a388e7a7e780b941c9c859826b90e717ac  out-tier3.txt
+dd769a0d9bc152361bd59ace53d695a388e7a7e780b941c9c859826b90e717ac  out-tier4.txt
+
+check.elf (rebuilt 2026-12-09 15:08, zig 0.17.1): 95226b9f892afd51ea498c58f5802c66bd7597664805601acd2801f5c4945c23
+cmp of each out-*.txt against output.txt: all four identical
