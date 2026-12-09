@@ -1,6 +1,6 @@
 # ounce-artifacts
 
-Archived logs, data, and figures associated with [ounce-core](https://github.com/hffgzktbcc-blip/ounce-core) ([website](https://hffgzktbcc-blip.github.io/ounce-core/)), kept here so the main repository stays small. Not every folder is hardware-verified emulator output; see the table below for what each folder runs and whether it uses the emulator.
+Archived logs, data, and figures associated with [ounce-core](https://github.com/hffgzktbcc-blip/ounce-core) ([website](https://hffgzktbcc-blip.github.io/ounce-core/)), kept here so the main repository stays small. Not every folder is hardware-verified emulator output; see the **[Site Map](SITEMAP.md)** or the table below for what each folder runs and whether it uses the emulator.
 
 Archived domains include:
 - **Standalone numerical physics script (not emulated):** truncated-Wigner analogue Hawking radiation (`analogue-hawking/`) — a standalone Python (`numpy`/`scipy`) classical simulation run on x86-64 that does not use the `ounce-core` emulator and involves no quantum hardware
