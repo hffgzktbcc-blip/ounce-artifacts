@@ -1,0 +1,40 @@
+null flags=0x0: read 0 write 4
+urandom flags=0x0: read 6
+eventfd flags=0x0: write 8 read 8
+socket flags=0x0: write 4 read 4
+null flags=0x1: read 0 write 4
+urandom flags=0x1: read 6
+eventfd flags=0x1: write 8 read 8
+socket flags=0x1: write 4 read 4
+null flags=0x2: read 0 write 4
+urandom flags=0x2: read 6
+eventfd flags=0x2: write -95 read -11
+socket flags=0x2: write 4 read 4
+null flags=0x8: read 0 write 4
+urandom flags=0x8: read 6
+eventfd flags=0x8: write -95 read -11
+socket flags=0x8: write 4 read 4
+null flags=0x10: read 0 write 4
+urandom flags=0x10: read 6
+eventfd flags=0x10: write -95 read -11
+socket flags=0x10: write 4 read 4
+null flags=0x20: read 0 write 4
+urandom flags=0x20: read 6
+eventfd flags=0x20: write -95 read -11
+socket flags=0x20: write 4 read 4
+null flags=0x30: read -22 write -22
+urandom flags=0x30: read -22
+eventfd flags=0x30: write -95 read -22
+socket flags=0x30: write -22 read -22
+null flags=0x100: read 0 write 4
+urandom flags=0x100: read 6
+eventfd flags=0x100: write -95 read -11
+socket flags=0x100: write 4 read 4
+null flags=0x200: read -95 write -95
+urandom flags=0x200: read -95
+eventfd flags=0x200: write -95 read -95
+socket flags=0x200: write -95 read -95
+null at offset: 0 4
+eventfd/socket at offset: -29 -29
+empty socket NOWAIT: -11
+directory: -21 -21
