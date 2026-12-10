@@ -24,3 +24,5 @@ a8b9ae348ccad213f5323ecf3ea2429f95957a87d039ce92d46d74c90908f558  perf-hot-paths
 9775001e28a33d2a109a0443d3920d159c987d91da11797f15e2e8d1d54bab85  perf-hot-paths/quiet-window-environment.json
 e849aa77d935711d780e9ca0b6981d183515518c7d8d285bd692d9e121829510  proc-self-stat/chip-output.txt
 1a1c4ae2b6a8b11dbc174695eea6f2621723ea577044864da9845dcdf5d22256  proc-self-stat/probe.c
+8a77b7e909b5077ac8101be7a051ef854cf03171fa8b120f12723fd20b06bbd6  decode-llvm/sysreg.S
+0f822669b064ab79d98f0c6118576f8be8d4bed07ba891cbadba11905a79484a  decode-llvm/sysreg-results.txt
