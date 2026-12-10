@@ -8,8 +8,8 @@ exist, and it says nothing about real spacecraft.
 ## Rerun it
 
 ```
-python3 -I docs/papers/s42496/check.py > out.txt
-shasum -a 256 docs/papers/s42496/check.py out.txt
+python3 -I docs/paper-receipts/s42496/check.py > out.txt
+shasum -a 256 docs/paper-receipts/s42496/check.py out.txt
 ```
 
 - `check.py` SHA-256: `0409051ae1beaa2620c27e9a1671ab07100a2c2cf5675f86d61902d266a6958a`
@@ -732,3 +732,5 @@ Orbit (d): paper C0=2.91 x0=0.95500 D=10790 km T=70.6 d
 
 Largest modified-Jacobi drift in any reported integration: 6.65e-12 (limit 1e-10): OK
 ```
+
+*Path fix, 10 Dec 2026: the commands above now use `docs/paper-receipts/`, where these files are in ounce-core. They said `docs/papers/` before. Nothing else changed.*
