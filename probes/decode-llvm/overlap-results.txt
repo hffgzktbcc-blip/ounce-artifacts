@@ -1,0 +1,14 @@
+# Three load/store words with overlapping registers: Apple M3 (Linux in Docker) against ounce-core 341ac42
+# build: sed 's/WORD/<word>/' overlap.c > p.c; zig cc -target aarch64-linux-musl -O2 -static p.c -o p
+== 0xa9400822  ldp x2, x2, [x1]
+M3: before exit=132
+ounce interpreter: before the word ran exit=0
+ounce tier3: before the word ran exit=0
+== 0xa8c10821  ldp x1, x2, [x1], #16
+M3: before exit=132
+ounce interpreter: before the word ran exit=0
+ounce tier3: before the word ran exit=0
+== 0xf8408421  ldr x1, [x1], #8
+M3: before exit=132
+ounce interpreter: before the word ran exit=0
+ounce tier3: before the word ran exit=0
