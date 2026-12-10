@@ -29,8 +29,8 @@ some. The paper does not say per system which choice it used.
 ## Rerun it
 
 ```
-python3 -I docs/papers/2202.03401/check.py > out.txt     # downloads 27 MB from Zenodo
-shasum -a 256 docs/papers/2202.03401/check.py out.txt
+python3 -I docs/paper-receipts/2202.03401/check.py > out.txt     # downloads 27 MB from Zenodo
+shasum -a 256 docs/paper-receipts/2202.03401/check.py out.txt
 ```
 
 - Date: 2026-12-08 23:00 SAST. Machine: Apple M3, arm64, macOS 26.6.2, Python 3.9.6, standard library only, about 10 s of computing.
@@ -484,3 +484,5 @@ WASP-099 claim -305.85 +/- 104.98 ms/yr | reproduces under -----,--S--,--S0-,-C-
 WASP-019 claim -3.54 +/- 1.18 ms/yr | reproduces under F----,FC--- | closest F----: -3.59 +/- 1.19 (n=141 times)
 XO-3 claim -182.08 +/- 12.96 ms/yr | reproduces under -----,-C---,F----,FC--- | closest -----: -181.61 +/- 12.51 (n=41 times)
 ```
+
+*Path fix, 10 Dec 2026: the commands above now use `docs/paper-receipts/`, where these files are in ounce-core. They said `docs/papers/` before. Nothing else changed.*

@@ -14,9 +14,9 @@ dexamethasone works. The numbers come from the abstract only; the paper itself w
 ## Rerun it
 
 ```
-zig cc -target aarch64-linux-musl -O2 -static -o check.elf docs/papers/32678530/check.c -lm
+zig cc -target aarch64-linux-musl -O2 -static -o check.elf docs/paper-receipts/32678530/check.c -lm
 ounce-core run-elf check.elf --cpu=tier4 --deterministic > out.txt      # also --cpu=tier3, --cpu=interpreter
-shasum -a 256 docs/papers/32678530/check.c out.txt
+shasum -a 256 docs/paper-receipts/32678530/check.c out.txt
 ```
 
 - Date: 2026-12-09. ounce-core at `347cd2e` (`--features native-jit` for Tier-4). Reference: the same ELF run in Docker `alpine:3` on linux/arm64 on an Apple M3 (the file was piped in, not mounted). zig 0.17.1.
@@ -45,3 +45,5 @@ unadjusted chi-square, 1 degree of freedom: 5.87, P = 0.01543 (information only)
 paper's age-adjusted rate ratio 0.83 (0.75 to 0.93), P<0.001: could not check (needs each patient's age, which the abstract does not give)
 paper's three respiratory-support groups: could not check (the abstract prints percentages and rate ratios but no counts)
 ```
+
+*Path fix, 10 Dec 2026: the commands above now use `docs/paper-receipts/`, where these files are in ounce-core. They said `docs/papers/` before. Nothing else changed.*
