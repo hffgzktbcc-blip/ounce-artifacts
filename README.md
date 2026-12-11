@@ -37,4 +37,4 @@ Third-party data is stored only where a folder says so and cites its source, as 
 
 ## Checking the hashes
 
-Every result folder has a `MANIFEST.txt` with the sha256 of each file in it. `./verify.sh` (run from the repository root) checks each `<sha256>  <file>` line against the file on disk and exits 1 on a mismatch or a missing file; a GitHub Actions job runs it on every push. Lines whose name contains spaces are records of output hashes from a run, not files, and are skipped. It checks that the files match their manifest, not that the results are right.
+Every result folder has a `MANIFEST.txt` with the sha256 of each file in it. `./verify.sh` (run from the repository root) checks each `<sha256>  <file>` line against the file on disk and exits 1 on a malformed hash, a mismatch, or a missing file; a GitHub Actions job runs it on every push. A hex-only field of at least 32 characters is malformed unless it is exactly 64 lowercase hex characters. Lines whose name contains spaces are records of output hashes from a run, not files, and are skipped. It checks that the files match their manifest, not that the results are right.
