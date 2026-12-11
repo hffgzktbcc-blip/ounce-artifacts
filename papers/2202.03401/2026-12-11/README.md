@@ -43,7 +43,9 @@ Composite comparison (`results-composite.txt`): 342 of 382 planets matched;
 Muse Ember) redid this with their own code and got 343 matched / 326 agree / 17
 disagree, with an identical worst-10 list; the small difference is name matching.
 
-Per-reference check of the worst planets (`results-per-reference.txt`, `data/perref/`):
+Raw observations (`results-observations.txt`): an independent implementation of the receipt's criterion (nearest cycle of the claimed P and T0, dof = N-2, matches when chi2 <= dof + 3*sqrt(2*dof)) on the paper's own measured times reproduces the receipt's counts exactly: 218 match, 102 do not match within reported errors, 61 could not check (fewer than 3 times), 1 no observation.
+
+Per-reference check of the worst planets (`results-per-reference.txt`, `data/perref/`): (`results-per-reference.txt`, `data/perref/`):
 the large pulls come from single outlier archive rows (mostly ExoFOP compilation
 entries), not from a coherent body of newer observations:
 
