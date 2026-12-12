@@ -4,10 +4,20 @@
 # or a deleted manifest line, cannot go unnoticed).
 # Lines with a space inside the name are output-hash records, not files, and are skipped.
 # A hash that is not 64 lowercase hex characters is reported as malformed, never skipped.
-# Exits 1 on a malformed hash, a mismatch, a missing file, or a file no manifest lists. Run from the
-# repository root.
+# Exits 1 on a malformed hash, a mismatch, a missing or unlisted file, or zero verified files.
+# Run from the repository or extracted archive root.
 fail=0; files=0
-for m in $(git ls-files '*MANIFEST.txt'); do
+# An extracted archive may itself be inside another checkout.
+if [ -e .git ] && git rev-parse --is-inside-work-tree >/dev/null 2>&1; then
+  manifests=$(git -c core.quotepath=false ls-files '*MANIFEST.txt') || exit 1
+  paths=$(git -c core.quotepath=false ls-files --cached --others --exclude-standard) || exit 1
+else
+  manifests=$(find . -path './.git' -prune -o -type f -name '*MANIFEST.txt' -print) || exit 1
+  paths=$(find . -path './.git' -prune -o \( -type f -o -type l \) -print) || exit 1
+fi
+
+while IFS= read -r m; do
+  [ -n "$m" ] || continue
   d=$(dirname "$m")
   line=0
   while read -r h f; do
@@ -19,9 +29,17 @@ for m in $(git ls-files '*MANIFEST.txt'); do
     got=$(sha256sum "$d/$f" | cut -d' ' -f1)
     if [ "$got" != "$h" ]; then echo "MISMATCH $d/$f"; fail=1; else files=$((files+1)); fi
   done < "$m"
-done
+done <<EOF
+$manifests
+EOF
+if [ "$files" -eq 0 ]; then
+  echo "ERROR: No files were verified." >&2
+  exit 1
+fi
+
 # Every file inside a manifest-covered tree must be listed somewhere in that tree.
-for f in $(git ls-files; git ls-files --others --exclude-standard); do
+while IFS= read -r f; do
+  f=${f#./}
   case "$f" in *MANIFEST.txt) continue ;; esac
   anc=$(dirname "$f")
   has=0; covered=0
@@ -39,6 +57,8 @@ for f in $(git ls-files; git ls-files --others --exclude-standard); do
     anc=$(dirname "$anc")
   done
   if [ $has -eq 1 ] && [ $covered -eq 0 ]; then echo "UNLISTED $f"; fail=1; fi
-done
+done <<EOF
+$paths
+EOF
 echo "verified $files files"
 exit $fail
