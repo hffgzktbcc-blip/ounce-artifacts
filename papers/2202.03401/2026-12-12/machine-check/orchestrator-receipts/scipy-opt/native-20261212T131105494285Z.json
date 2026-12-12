@@ -1,0 +1,15 @@
+{
+  "check": "scipy-opt",
+  "target": "native",
+  "started": "2026-12-12T13:11:05.494327+00:00",
+  "duration_s": 1.5,
+  "exit": 0,
+  "timed_out": false,
+  "stdout_sha256": "6a52707fad53bef96e139932fde8611c8113a0812dff909ef9d0ce109de950b2",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout_path": "/Users/nathanaelgovender/agent-bus/science-orchestrator/receipts/scipy-opt/native-20261212T131105494285Z.out",
+  "stderr_path": "/Users/nathanaelgovender/agent-bus/science-orchestrator/receipts/scipy-opt/native-20261212T131105494285Z.err",
+  "instructions": null,
+  "syscalls": null,
+  "receipt_path": "/Users/nathanaelgovender/agent-bus/science-orchestrator/receipts/scipy-opt/native-20261212T131105494285Z.json"
+}

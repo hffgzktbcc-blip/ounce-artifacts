@@ -70,3 +70,5 @@ The same check dispatched by `~/agent-bus/science-orchestrator` (parallel runner
 ## lightkurve in the guest (`machine-check/lightkurve-in-guest/`)
 
 A follow-up Machine Check ran the real lightkurve detrend stage inside ounce-core. The native arm64 run took ~10 s; the Tier-3 emulator run was stopped at a 2-hour wall-time cap without completing (budget 5e11 not exhausted, only the first log line emitted). The full Python science stack does start in the guest, but `flatten()` on 16,787 points is too heavy for the Tier-3 interpreter in that window. A Tier-4 (JIT) retry **completed**: ~65 min wall, 46,291,584,263 instructions, 130,533 syscalls, exit 0, and the numerical output matches native exactly (CSV sha256 `0151b3b3...`, all summary stats identical; the emulator prints the CSV to stdout because the rootfs is read-only). Tier-3 negative result in `MACHINE-CHECK-2.md`, Tier-4 pass in `MACHINE-CHECK-2-TIER4.md`.
+
+Also in `orchestrator-receipts/`: `numpy-linalg` (Tier-4, 3,364,505,941 instructions, 9,253 syscalls) and `scipy-opt` (Tier-4, 6,403,434,624 instructions, 22,616 syscalls), both `MATCH` against native arm64.

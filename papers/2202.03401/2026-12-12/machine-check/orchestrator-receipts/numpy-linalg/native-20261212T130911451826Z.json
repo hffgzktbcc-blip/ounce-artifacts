@@ -1,0 +1,15 @@
+{
+  "check": "numpy-linalg",
+  "target": "native",
+  "started": "2026-12-12T13:09:11.451885+00:00",
+  "duration_s": 1.2,
+  "exit": 0,
+  "timed_out": false,
+  "stdout_sha256": "0c3dcb4a658020ce158ec28f4454bf3cea798e2f0df1d3c396bd82a16a94725b",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout_path": "/Users/nathanaelgovender/agent-bus/science-orchestrator/receipts/numpy-linalg/native-20261212T130911451826Z.out",
+  "stderr_path": "/Users/nathanaelgovender/agent-bus/science-orchestrator/receipts/numpy-linalg/native-20261212T130911451826Z.err",
+  "instructions": null,
+  "syscalls": null,
+  "receipt_path": "/Users/nathanaelgovender/agent-bus/science-orchestrator/receipts/numpy-linalg/native-20261212T130911451826Z.json"
+}
