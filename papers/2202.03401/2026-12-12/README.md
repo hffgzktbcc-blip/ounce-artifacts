@@ -66,3 +66,7 @@ Needs network access to MAST:
 ## Orchestrator receipts (`machine-check/orchestrator-receipts/`)
 
 The same check dispatched by `~/agent-bus/science-orchestrator` (parallel runner, hashed receipts): `native` and `ounce-core` both exited 0 with stdout sha256 `083340871a22...` -> `MATCH`; ounce-core 6,454,996,278 instructions, 22,695 syscalls.
+
+## lightkurve in the guest (`machine-check/lightkurve-in-guest/`)
+
+A follow-up Machine Check ran the real lightkurve detrend stage inside ounce-core. The native arm64 run took ~10 s; the Tier-3 emulator run was stopped at a 2-hour wall-time cap without completing (budget 5e11 not exhausted, only the first log line emitted). The full Python science stack does start in the guest, but `flatten()` on 16,787 points is too heavy for the Tier-3 interpreter in that window. Tier-4 was not tested. Negative result, recorded as such - see `MACHINE-CHECK-2.md`.

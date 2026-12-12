@@ -1,0 +1,6 @@
+[run-elf] guest asked for epoll; it is not supported, epoll_create1 returned ENOSYS
+[run-elf] guest tried to start a process (clone flags 0x4111); fork is not supported, clone returned ENOSYS
+/venv/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+/venv/lib/python3.12/site-packages/lightkurve/prf/__init__.py:7: UserWarning: Warning: the tpfmodel submodule is not available without oktopus installed, which requires a current version of autograd. See #1452 for details.
+  warnings.warn(

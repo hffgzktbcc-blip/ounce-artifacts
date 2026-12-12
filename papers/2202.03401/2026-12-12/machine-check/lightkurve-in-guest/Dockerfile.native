@@ -1,0 +1,6 @@
+FROM ubuntu:24.04
+COPY rootfs /
+WORKDIR /work
+RUN apt-get update && apt-get install -y python3.12-venv 2>&1 | tee /tmp/apt_install.log
+RUN /usr/bin/python3.12 -m venv /venv && /venv/bin/pip install lightkurve 2>&1 | tee /tmp/pip_install.log
+CMD ["/venv/bin/python", "-I", "/work/lk_guest.py", "/work/data/tess2019331140908-s0019-0000000008400842-0164-s_lc.fits"]

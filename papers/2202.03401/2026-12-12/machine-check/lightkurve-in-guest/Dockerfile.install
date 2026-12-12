@@ -1,0 +1,7 @@
+FROM ubuntu:24.04
+COPY rootfs /
+WORKDIR /work
+RUN apt-get update && apt-get install -y python3-pip python3.12-venv 2>&1 | tee /tmp/apt_install.log
+RUN /usr/bin/python3.12 -m venv /venv && /venv/bin/pip install lightkurve 2>&1 | tee /tmp/pip_install.log
+# Copy venv site-packages back to system python
+RUN cp -r /venv/lib/python3.12/site-packages/* /usr/lib/python3/dist-packages/ 2>&1 | tee /tmp/copy_packages.log

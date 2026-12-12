@@ -1,0 +1,12 @@
+Reading /work/data/tess2019331140908-s0019-0000000008400842-0164-s_lc.fits
+Loaded: <class 'lightkurve.lightcurve.TessLightCurve'>
+PDCSAP points after NaN removal: 16787
+Time span BTJD 1816.08903 .. 1841.07496
+Flatten window_length=721, polyorder=2, break_tolerance=5
+Wrote 16787 rows to /work/flattened_output.csv
+CSV sha256: 0151b3b390409052af89961a2a40e076f70baeb8eac96021a47026674ee640cf
+flat_t range: 1816.089026 .. 1841.074957
+flat_y range: 0.989355 .. 1.004614
+flat_y median: 0.999970
+flat_y std: 0.001431
+flat_y mean: 0.999816
