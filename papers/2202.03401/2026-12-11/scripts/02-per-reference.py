@@ -1,31 +1,24 @@
-import csv, re, glob, os
+import csv, re, os
 
-T3 = "tt/tt-master/3_database/table3.csv"
+T3 = "data/table3.csv"
 t3 = {r["System"]: r for r in csv.DictReader(open(T3))}
 
+# archive name -> paper name
 pairs = {
     "HAT-P-16 b": "HAT-P-16", "WASP-20 b": "WASP-020", "WASP-12 b": "WASP-012",
     "WASP-108 b": "WASP-108", "CoRoT-11 b": "CoRoT-11", "WASP-89 b": "WASP-089",
     "HAT-P-69 b": "HAT-P-69", "HD 189733 b": "HD_189733", "HATS-15 b": "HATS-15",
-    "KELT-24 b": "KELT-24",
+    "KELT-24 b": "KELT-24", "XO-3 b": "XO-3", "WASP-161 b": "WASP-161",
 }
 
-for path in sorted(glob.glob("perref/*.csv")):
-    aname = os.path.basename(path)[:-4].replace("_", " ", 1)
-    aname = aname.replace("_b", " b") if aname.endswith("_b") else aname
-    # recover archive name from the mapping by matching file base
-    arch = next((a for a in pairs if a.replace(" ", "_").replace("/", "_") + ".csv" == os.path.basename(path)), None)
-    if arch is None:
-        # try loose match
-        arch = next((a for a in pairs if a.split(" b")[0].replace(" ", "_") == os.path.basename(path)[:-4].rsplit("_", 1)[0]), None)
-    if arch is None:
-        print("skip", path); continue
-    pname = pairs[arch]
+for arch, pname in pairs.items():
+    path = "perref/" + arch.replace(" ", "_") + ".csv"
+    if not os.path.exists(path):
+        continue
     r0 = t3[pname]
     P0, T0 = float(r0["Period (days)"]), float(r0["T0 (BJD TDB)"])
-    rows = list(csv.DictReader(open(path)))
     good = []
-    for r in rows:
+    for r in csv.DictReader(open(path)):
         try:
             P = float(r["pl_orbper"]); T = float(r["pl_tranmid"])
         except (ValueError, TypeError):
