@@ -40,6 +40,15 @@ instead of comparing fitted ephemerides.
 - `RESULT.md` - the subagent's write-up
 - `debug_search.py`, `run*.log`, `debug.log` - search diagnostics and run logs
 
+## Machine Check (`machine-check/`)
+
+The same trapezoid fit (`fit_guest.py`, stdlib csv + numpy/scipy) ran inside ounce-core on the
+Ubuntu 24.04 arm64 rootfs and under Docker arm64 on the real chip. **Byte-identical output**:
+both `native.out` and `emu.out` are sha256 `083340871a22beabac47b7d75a49c7566161ca6b1daeb27cfc0b076d4d668898`,
+all 11 output lines exact. ounce-core v1.0.1 (binary sha256 `148d3880…`), Tier-3, 6,453,923,966
+instructions, 22,538 syscalls, exit 0. `epoll_create1` and `clone` (fork) returned ENOSYS and the
+guest fell back gracefully. One engine, one script, one run per side: regression evidence only.
+
 ## Multi-sector period check (`multi-sector/`)
 
 A follow-up fit of 24 TESS transits across Sectors 19, 59 and 73 measured the period

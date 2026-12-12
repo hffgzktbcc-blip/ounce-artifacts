@@ -1,0 +1,3 @@
+[run-elf] guest asked for epoll; it is not supported, epoll_create1 returned ENOSYS
+[run-elf] guest tried to start a process (clone flags 0x4111); fork is not supported, clone returned ENOSYS
+[run-elf] engine=Tier-3 instructions=6453923966 syscalls=22538
