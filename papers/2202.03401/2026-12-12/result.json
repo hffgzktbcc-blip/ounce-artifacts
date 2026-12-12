@@ -1,0 +1,28 @@
+{
+  "target": "XO-3 (MAST TIC 8400842; suggested TIC 185483304 returned 0 rows)",
+  "sector": 19,
+  "n_points_pdcsap_nonan": 16787,
+  "n_points_fit_window": 864,
+  "bls": {
+    "period": 3.192375200297626,
+    "power": 0.010576009118995387,
+    "duration": 0.12,
+    "transit_time_btjd": 1819.061025621798
+  },
+  "fitted_t0_bjd_tdb": 2458825.447337609,
+  "fitted_t0_err_d": 0.000372054451395195,
+  "fitted_t0_btjd": 1825.447337608996,
+  "depth": 0.00783626580174539,
+  "duration_t14_d": 0.12215174759008282,
+  "ingress_tau_d": 0.020337594563491202,
+  "rms_fit_window": 0.0007654078734139565,
+  "cycle_n": 1456,
+  "paper_P": 3.191524,
+  "paper_T0": 2454178.58918,
+  "predicted_bjd_tdb": 2458825.4481240003,
+  "predicted_err_d": 0.0016198876504251768,
+  "diff_d": -0.0007863915525376797,
+  "diff_s": -67.94423013925552,
+  "combined_err_d": 0.0016620651355476353,
+  "diff_combined_sigma": -0.47314123599528535
+}

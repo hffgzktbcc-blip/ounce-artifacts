@@ -1,0 +1,60 @@
+/Users/nathanaelgovender/.cache/uv/archive-v0/nNsm-UmQXtfVlOgb/lib/python3.14/site-packages/lightkurve/prf/__init__.py:7: UserWarning: Warning: the tpfmodel submodule is not available without oktopus installed, which requires a current version of autograd. See #1452 for details.
+  warnings.warn(
+Searching MAST for XO-3 ...
+WARNING: AstropyDeprecationWarning: "objectname" was deprecated in version 0.4.12 and will be removed in a future version. Use argument "object_name" instead. [astroquery.utils.class_or_instance]
+SearchResult containing 7 data products.
+
+ #     mission     year author exptime target_name distance
+                                  s                 arcsec 
+--- -------------- ---- ------ ------- ----------- --------
+  0 TESS Sector 19 2019   SPOC     120     8400842      0.0
+  1 TESS Sector 59 2022   SPOC      20     8400842      0.0
+  2 TESS Sector 59 2022   SPOC     120     8400842      0.0
+  3 TESS Sector 73 2023   SPOC      20     8400842      0.0
+  4 TESS Sector 73 2023   SPOC     120     8400842      0.0
+  5 TESS Sector 86 2024   SPOC      20     8400842      0.0
+  6 TESS Sector 86 2024   SPOC     120     8400842      0.0
+table columns: ['intentType', 'obs_collection', 'provenance_name', 'instrument_name', 'project', 'filters', 'wave_region', 'target_name', 'target_classification', 'obs_id', 's_ra', 's_dec', 'dataproduct_type', 'proposal_pi', 'calib_level', 't_min', 't_max', 't_exptime', 'wavelength_region', 'em_min', 'em_max', 'obs_title', 't_obs_release', 'proposal_id', 'proposal_type', 'sequence_number', 's_region', 'jpegURL', 'dataURL', 'dataRights', 'mtFlag', 'srcDen', 'obsid', 'objID', 'wave_min', 'wave_max', 'objID1', 'distance', 'exptime', 'obsID', 'obs_collection_products', 'dataproduct_type_products', 'description', 'type', 'dataURI', 'productType', 'productGroupDescription', 'productSubGroupDescription', 'productDocumentationURL', 'project_products', 'prvversion', 'proposal_id_products', 'productFilename', 'size', 'parent_obsid', 'dataRights_products', 'calib_level_products', 'filters_products', 'author', 'mission', '#', 'year', 'sort_order']
+Chosen index 0 sector 19: SearchResult containing 1 data products.
+
+ #     mission     year author exptime target_name distance
+                                  s                 arcsec 
+--- -------------- ---- ------ ------- ----------- --------
+  0 TESS Sector 19 2019   SPOC     120     8400842      0.0
+Downloading ...
+<class 'lightkurve.lightcurve.TessLightCurve'>
+PDCSAP points after NaN removal: 16787  median cadence (d): 0.001389
+Time span BTJD 1816.08903 .. 1841.07496
+BLS (sanity, flattened): {'period': 3.192375200297626, 'power': 0.010576009118995387, 'duration': 0.12, 'transit_time_btjd': 1819.061025621798}
+Chosen cycle n=1456 predicted BJD=2458825.44812 (BTJD 1825.44812) coverage=(216, 864)
+Fit window points: 864
+Trapezoid fit: t0(BTJD)=1825.447338 +- 0.000372 d  depth=0.00784 T14=0.1222 tau=0.0203 base=1.00000 slope=-0.00044 rms=0.000765
+n_check=1456 predicted=2458825.448124 diff=-0.000786 d = -67.9 s; pred_err=140.0 s; comb=143.6 s; -0.47 sigma
+{
+  "target": "XO-3 (MAST TIC 8400842; suggested TIC 185483304 returned 0 rows)",
+  "sector": 19,
+  "n_points_pdcsap_nonan": 16787,
+  "n_points_fit_window": 864,
+  "bls": {
+    "period": 3.192375200297626,
+    "power": 0.010576009118995387,
+    "duration": 0.12,
+    "transit_time_btjd": 1819.061025621798
+  },
+  "fitted_t0_bjd_tdb": 2458825.447337609,
+  "fitted_t0_err_d": 0.000372054451395195,
+  "fitted_t0_btjd": 1825.447337608996,
+  "depth": 0.00783626580174539,
+  "duration_t14_d": 0.12215174759008282,
+  "ingress_tau_d": 0.020337594563491202,
+  "rms_fit_window": 0.0007654078734139565,
+  "cycle_n": 1456,
+  "paper_P": 3.191524,
+  "paper_T0": 2454178.58918,
+  "predicted_bjd_tdb": 2458825.4481240003,
+  "predicted_err_d": 0.0016198876504251768,
+  "diff_d": -0.0007863915525376797,
+  "diff_s": -67.94423013925552,
+  "combined_err_d": 0.0016620651355476353,
+  "diff_combined_sigma": -0.47314123599528535
+}
