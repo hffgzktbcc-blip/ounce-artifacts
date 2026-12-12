@@ -40,6 +40,14 @@ instead of comparing fitted ephemerides.
 - `RESULT.md` - the subagent's write-up
 - `debug_search.py`, `run*.log`, `debug.log` - search diagnostics and run logs
 
+## Multi-sector period check (`multi-sector/`)
+
+A follow-up fit of 24 TESS transits across Sectors 19, 59 and 73 measured the period
+independently. The first fit included fallback rows and reported 7.1 paper sigma and
+chi2/dof 5.05; [`multi-sector/CORRECTION.md`](multi-sector/CORRECTION.md) documents the
+correction. Excluding the four fallbacks: **P = 3.191525361 +/- 0.000003836 d**
+(+1.4 sigma from the paper), O-C RMS 303 s, chi2/dof 0.51 over 20 transits, no TTV evidence.
+
 ## Rerun
 
 Needs network access to MAST:
