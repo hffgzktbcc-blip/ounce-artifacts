@@ -62,3 +62,7 @@ correction. Excluding the four fallbacks: **P = 3.191525361 +/- 0.000003836 d**
 Needs network access to MAST:
 
     uv run --with astroquery --with lightkurve --with astropy --with scipy --with pandas python fit_xo3.py
+
+## Orchestrator receipts (`machine-check/orchestrator-receipts/`)
+
+The same check dispatched by `~/agent-bus/science-orchestrator` (parallel runner, hashed receipts): `native` and `ounce-core` both exited 0 with stdout sha256 `083340871a22...` -> `MATCH`; ounce-core 6,454,996,278 instructions, 22,695 syscalls.

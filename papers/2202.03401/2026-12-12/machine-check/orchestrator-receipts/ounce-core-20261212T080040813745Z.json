@@ -1,0 +1,15 @@
+{
+  "check": "2202.03401-fit",
+  "target": "ounce-core",
+  "started": "2026-12-12T08:00:40.813801+00:00",
+  "duration_s": 245.4,
+  "exit": 0,
+  "timed_out": false,
+  "stdout_sha256": "083340871a22beabac47b7d75a49c7566161ca6b1daeb27cfc0b076d4d668898",
+  "stderr_sha256": "f159b77698ee2be36e019f3a99bd2a77a4240c88f77fe038e007c7013c0e84bc",
+  "stdout_path": "/Users/nathanaelgovender/agent-bus/science-orchestrator/receipts/2202.03401-fit/ounce-core-20261212T080040813745Z.out",
+  "stderr_path": "/Users/nathanaelgovender/agent-bus/science-orchestrator/receipts/2202.03401-fit/ounce-core-20261212T080040813745Z.err",
+  "instructions": 6454996278,
+  "syscalls": 22695,
+  "receipt_path": "/Users/nathanaelgovender/agent-bus/science-orchestrator/receipts/2202.03401-fit/ounce-core-20261212T080040813745Z.json"
+}

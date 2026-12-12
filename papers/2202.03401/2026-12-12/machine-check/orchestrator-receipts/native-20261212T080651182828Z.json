@@ -1,0 +1,15 @@
+{
+  "check": "2202.03401-fit",
+  "target": "native",
+  "started": "2026-12-12T08:06:51.183317+00:00",
+  "duration_s": 1.6,
+  "exit": 0,
+  "timed_out": false,
+  "stdout_sha256": "083340871a22beabac47b7d75a49c7566161ca6b1daeb27cfc0b076d4d668898",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout_path": "/Users/nathanaelgovender/agent-bus/science-orchestrator/receipts/2202.03401-fit/native-20261212T080651182828Z.out",
+  "stderr_path": "/Users/nathanaelgovender/agent-bus/science-orchestrator/receipts/2202.03401-fit/native-20261212T080651182828Z.err",
+  "instructions": null,
+  "syscalls": null,
+  "receipt_path": "/Users/nathanaelgovender/agent-bus/science-orchestrator/receipts/2202.03401-fit/native-20261212T080651182828Z.json"
+}
