@@ -39,6 +39,25 @@ The Hawking run was done twice with the same seed on one machine and gave byte-i
 
 Third-party data is stored only where a folder says so and cites its source, as `spacetrack-sgp4/` does. `spacetrack-sgp4/2026-12-02/MANIFEST.txt` has sha256 `a0a96311de39c9253783e087c3764113fbb3c6768bdccd05367f4b811007b4b3`. `synthetic-sgp4/2026-12-02/MANIFEST.txt` has sha256 `ce194023a95f760db8ecc4ce38819c8038b0cd209dbf9d4e53b9e1a28778944a`.
 
+## Crate verification
+
+The [`crate-byteorder` run](external-validation/2026-12-05/differential-linux-arm/crate-byteorder-47487215655.log) archived under [`external-validation/`](external-validation/) was made with `scripts/verify/crates.sh` from [`ounce-core`](https://github.com/hffgzktbcc-blip/ounce-core). The script downloads a pinned `.crate`, checks its sha256, builds its test binaries for `aarch64-unknown-linux-musl`, runs them under `ounce-core run-elf` and natively, and compares the per-test results. To verify one crate, for example `byteorder`:
+
+```sh
+git clone https://github.com/hffgzktbcc-blip/ounce-core
+cd ounce-core
+cargo build --release --features native-jit
+OUNCE_CORE=target/release/ounce-core scripts/verify/crates.sh byteorder
+```
+
+A passing run ends with a line like this one from the [`crate-byteorder` log](external-validation/2026-12-05/differential-linux-arm/crate-byteorder-47487215655.log):
+
+```text
+RESULT: crates byteorder: 1 test binaries, 680 tests, run-elf matches native
+```
+
+With no crate name the script checks every crate in its pinned table. It needs `cargo`, `rustup`, `curl` and `python3`; a missing `aarch64-unknown-linux-musl` target is added automatically.
+
 ## Checking the hashes
 
 Every result folder has a `MANIFEST.txt` with the sha256 of each file in it. `./verify.sh` (run from the repository root) checks each `<sha256>  <file>` line against the file on disk and exits 1 on a malformed hash, a mismatch, a missing file, or a file under a manifest's folder that no manifest lists; a GitHub Actions job runs it on every push. Every line whose name has no space must be `<64 lowercase hex>  <file>`. Lines whose name contains spaces are records of output hashes from a run, not files, and are skipped. It checks that the files match their manifest, not that the results are right.
