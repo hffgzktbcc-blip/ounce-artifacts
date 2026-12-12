@@ -41,4 +41,15 @@ Third-party data is stored only where a folder says so and cites its source, as 
 
 ## Checking the hashes
 
-Every result folder has a `MANIFEST.txt` with the sha256 of each file in it. `./verify.sh` (run from the repository root) checks each `<sha256>  <file>` line against the file on disk and exits 1 on a malformed hash, a mismatch, a missing file, or a file under a manifest's folder that no manifest lists; a GitHub Actions job runs it on every push. Every line whose name has no space must be `<64 lowercase hex>  <file>`. Lines whose name contains spaces are records of output hashes from a run, not files, and are skipped. It checks that the files match their manifest, not that the results are right.
+Every result folder has a `MANIFEST.txt` listing the sha256 checksum of each file in it. A checksum is a fingerprint of the file's contents; it changes if the file changes.
+
+To check a copy, run `./verify.sh` from the repository root. The script checks each `<sha256>  <file>` checksum line in `MANIFEST.txt` against the file on disk. It checks that the files match their manifest, not that the results are right. A GitHub Actions job runs `./verify.sh` on every push.
+
+On success, the script prints `verified N files`, where N is the number of files checked, and exits 0. On failure, it prints one message per problem and exits 1. The possible problems are:
+
+- `MALFORMED <manifest>:<line>`: a checksum line is malformed; its hash is not `<64 lowercase hex>`. `<manifest>` is the `MANIFEST.txt` path and `<line>` is the line number.
+- `MISMATCH <file>`: a checksum mismatch; `<file>` on disk does not match its checksum.
+- `MISSING <file>`: a missing file; `<file>` is listed in a `MANIFEST.txt` but not on disk.
+- `UNLISTED <file>`: a file under a manifest's folder that no manifest lists.
+
+Checksum lines for files match `<sha256>  <file>`. `<sha256>` must be `<64 lowercase hex>`; `<file>` is the file name, relative to the folder containing `MANIFEST.txt`. Two spaces separate checksum and name. Every line whose name has no space must match `<64 lowercase hex>  <file>`. Lines whose name contains spaces are records of output hashes from a run, not files, and are skipped.
