@@ -1,8 +1,11 @@
 #!/bin/sh
-# Check every `<sha256>  <file>` line in each folder's MANIFEST.txt against the file on disk.
+# Check every `<sha256>  <file>` line in each folder's MANIFEST.txt against the file on disk, and that
+# every file under a manifest's folder is listed by a manifest at or above it (so an extra file,
+# or a deleted manifest line, cannot go unnoticed).
 # Lines with a space inside the name are output-hash records, not files, and are skipped.
-# Hash-like fields that are not 64 lowercase hex characters are reported as malformed.
-# Exits 1 on a malformed hash, a mismatch, or a missing file. Run from the repository root.
+# A hash that is not 64 lowercase hex characters is reported as malformed, never skipped.
+# Exits 1 on a malformed hash, a mismatch, a missing file, or a file no manifest lists. Run from the
+# repository root.
 fail=0; files=0
 for m in $(git ls-files '*MANIFEST.txt'); do
   d=$(dirname "$m")
@@ -10,16 +13,32 @@ for m in $(git ls-files '*MANIFEST.txt'); do
   while read -r h f; do
     line=$((line+1))
     case "$f" in *' '*|"") continue ;; esac
-    case "$h" in *[!0-9A-Fa-f]*|"") continue ;; esac
-    [ ${#h} -ge 32 ] || continue
-    case "$h" in
-      *[!0-9a-f]*) echo "MALFORMED $m:$line"; fail=1; continue ;;
-    esac
-    if [ ${#h} -ne 64 ]; then echo "MALFORMED $m:$line"; fail=1; continue; fi
+    if [ ${#h} -eq 64 ]; then :; else echo "MALFORMED $m:$line"; fail=1; continue; fi
+    case "$h" in *[!0-9a-f]*) echo "MALFORMED $m:$line"; fail=1; continue ;; esac
     if [ ! -f "$d/$f" ]; then echo "MISSING $d/$f"; fail=1; continue; fi
     got=$(sha256sum "$d/$f" | cut -d' ' -f1)
     if [ "$got" != "$h" ]; then echo "MISMATCH $d/$f"; fail=1; else files=$((files+1)); fi
   done < "$m"
+done
+# Every file inside a manifest-covered tree must be listed somewhere in that tree.
+for f in $(git ls-files; git ls-files --others --exclude-standard); do
+  case "$f" in *MANIFEST.txt) continue ;; esac
+  anc=$(dirname "$f")
+  has=0; covered=0
+  while :; do
+    if [ -f "$anc/MANIFEST.txt" ]; then
+      has=1
+      rel=$f
+      [ "$anc" = "." ] || rel=${f#"$anc"/}
+      if awk -v want="$rel" 'NF == 2 && $1 ~ /^[0-9a-f]+$/ && $2 == want { found = 1 } END { exit !found }' "$anc/MANIFEST.txt"; then
+        covered=1
+        break
+      fi
+    fi
+    [ "$anc" = "." ] && break
+    anc=$(dirname "$anc")
+  done
+  if [ $has -eq 1 ] && [ $covered -eq 0 ]; then echo "UNLISTED $f"; fail=1; fi
 done
 echo "verified $files files"
 exit $fail
