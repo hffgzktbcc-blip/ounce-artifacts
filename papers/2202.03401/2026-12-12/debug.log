@@ -1,0 +1,75 @@
+/Users/nathanaelgovender/.cache/uv/archive-v0/nNsm-UmQXtfVlOgb/lib/python3.14/site-packages/lightkurve/prf/__init__.py:7: UserWarning: Warning: the tpfmodel submodule is not available without oktopus installed, which requires a current version of autograd. See #1452 for details.
+  warnings.warn(
+
+QUERY {'target': 'TIC 185483304'}
+WARNING: AstropyDeprecationWarning: "objectname" was deprecated in version 0.4.12 and will be removed in a future version. Use argument "object_name" instead. [astroquery.utils.class_or_instance]
+count 0
+SearchResult containing 0 data products.
+
+QUERY {'target': 'TIC 185483304', 'mission': 'TESS'}
+WARNING: AstropyDeprecationWarning: "objectname" was deprecated in version 0.4.12 and will be removed in a future version. Use argument "object_name" instead. [astroquery.utils.class_or_instance]
+count 0
+SearchResult containing 0 data products.
+
+QUERY {'target': 'XO-3', 'mission': 'TESS'}
+WARNING: AstropyDeprecationWarning: "objectname" was deprecated in version 0.4.12 and will be removed in a future version. Use argument "object_name" instead. [astroquery.utils.class_or_instance]
+count 20
+SearchResult containing 20 data products.
+
+ #     mission     year   author  exptime target_name distance
+                                     s                 arcsec 
+--- -------------- ---- --------- ------- ----------- --------
+  0 TESS Sector 19 2019      SPOC     120     8400842      0.0
+  1 TESS Sector 59 2022      SPOC      20     8400842      0.0
+  2 TESS Sector 59 2022      SPOC     120     8400842      0.0
+  3 TESS Sector 73 2023      SPOC      20     8400842      0.0
+  4 TESS Sector 73 2023      SPOC     120     8400842      0.0
+  5 TESS Sector 86 2024      SPOC      20     8400842      0.0
+  6 TESS Sector 86 2024      SPOC     120     8400842      0.0
+  7 TESS Sector 19 2019 TESS-SPOC    1800     8400842      0.0
+  8 TESS Sector 59 2022 TESS-SPOC     200     8400842      0.0
+  9 TESS Sector 73 2023 TESS-SPOC     200     8400842      0.0
+ 10 TESS Sector 86 2024 TESS-SPOC     200     8400842      0.0
+ 11 TESS Sector 19 2019       QLP    1800     8400842      0.0
+ 12 TESS Sector 59 2022       QLP     200     8400842      0.0
+ 13 TESS Sector 73 2023       QLP     200     8400842      0.0
+ 14 TESS Sector 86 2024       QLP     200     8400842      0.0
+ 15 TESS Sector 19 2019     CDIPS    1800     8400842      0.0
+ 16 TESS Sector 19 2019      TARS    1800     8400842      0.0
+ 17 TESS Sector 59 2022      TARS     200     8400842      0.0
+ 18 TESS Sector 73 2023      TARS     200     8400842      0.0
+ 19 TESS Sector 86 2024      TARS     200     8400842      0.0
+
+QUERY {'target': 'XO-3'}
+WARNING: AstropyDeprecationWarning: "objectname" was deprecated in version 0.4.12 and will be removed in a future version. Use argument "object_name" instead. [astroquery.utils.class_or_instance]
+count 20
+SearchResult containing 20 data products.
+
+ #     mission     year   author  exptime target_name distance
+                                     s                 arcsec 
+--- -------------- ---- --------- ------- ----------- --------
+  0 TESS Sector 19 2019      SPOC     120     8400842      0.0
+  1 TESS Sector 59 2022      SPOC      20     8400842      0.0
+  2 TESS Sector 59 2022      SPOC     120     8400842      0.0
+  3 TESS Sector 73 2023      SPOC      20     8400842      0.0
+  4 TESS Sector 73 2023      SPOC     120     8400842      0.0
+  5 TESS Sector 86 2024      SPOC      20     8400842      0.0
+  6 TESS Sector 86 2024      SPOC     120     8400842      0.0
+  7 TESS Sector 19 2019 TESS-SPOC    1800     8400842      0.0
+  8 TESS Sector 59 2022 TESS-SPOC     200     8400842      0.0
+  9 TESS Sector 73 2023 TESS-SPOC     200     8400842      0.0
+ 10 TESS Sector 86 2024 TESS-SPOC     200     8400842      0.0
+ 11 TESS Sector 19 2019       QLP    1800     8400842      0.0
+ 12 TESS Sector 59 2022       QLP     200     8400842      0.0
+ 13 TESS Sector 73 2023       QLP     200     8400842      0.0
+ 14 TESS Sector 86 2024       QLP     200     8400842      0.0
+ 15 TESS Sector 19 2019     CDIPS    1800     8400842      0.0
+ 16 TESS Sector 19 2019      TARS    1800     8400842      0.0
+ 17 TESS Sector 59 2022      TARS     200     8400842      0.0
+ 18 TESS Sector 73 2023      TARS     200     8400842      0.0
+ 19 TESS Sector 86 2024      TARS     200     8400842      0.0
+
+QUERY {'target': 185483304, 'mission': 'TESS'}
+WARNING: AstropyDeprecationWarning: "objectname" was deprecated in version 0.4.12 and will be removed in a future version. Use argument "object_name" instead. [astroquery.utils.class_or_instance]
+count 0
+SearchResult containing 0 data products.

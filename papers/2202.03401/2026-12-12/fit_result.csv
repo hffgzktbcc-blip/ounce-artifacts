@@ -1,0 +1,2 @@
+sector,n_points_pdcsap,n_points_fit,fitted_t0_bjd,fitted_t0_err_d,predicted_bjd,predicted_err_d,diff_s,combined_err_s,diff_sigma,depth,duration_d
+19,16787,864,2458825.447338,0.000372,2458825.448124,0.001620,-67.94,143.60,-0.473,0.007836,0.122152
