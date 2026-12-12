@@ -1,0 +1,12 @@
+# ounce-core medium config run (tmax=8.0, nsnap=5), Apple M3, docker linux/arm64
+
+# ounce-core (same rootfs tree at /tmp/hawking-rootfs; /work copied into it)
+env -i PATH=/usr/bin OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 OPENBLAS_CORETYPE=ARMV8 PYTHONDONTWRITEBYTECODE=1 HOME=/tmp \
+  ounce-core run-elf /tmp/hawking-rootfs/usr/bin/python3.12 --cpu=<interpreter|tier3|tier4> --root=/tmp/hawking-rootfs \
+  --deterministic --inherit-env --max-insns=1000000000000 -- /work/hawking_twa_medium.py > out_<engine>.txt
+# --max-insns given to all three engines (default budget of 2,000,000,000 stopped every engine, exit 73).
+# Tier-4 needs --features native-jit; without it tier4 falls back to Tier-3.
+
+# Compare
+cmp out_interpreter.txt out_tier3.txt   # exit 0
+cmp out_interpreter.txt out_tier4.txt   # exit 0
