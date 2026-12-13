@@ -10,4 +10,19 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: ./verify.sh
+      - name: Check an exported archive and an empty directory
+        run: |
+          archive=$(mktemp -d)
+          git archive HEAD | tar -xf - -C "$archive"
+          expected=$(./verify.sh)
+          actual=$(cd "$archive" && ./verify.sh)
+          test "$actual" = "$expected"
+          manifest=$(find "$archive" -name MANIFEST.txt -print -quit)
+          touch "$(dirname "$manifest")/unlisted"
+          if (cd "$archive" && ./verify.sh); then exit 1; fi
+
+          empty=$(mktemp -d)
+          status=0
+          (cd "$empty" && "$GITHUB_WORKSPACE/verify.sh") || status=$?
+          test "$status" -eq 1
       - run: ./scripts/check_sitemap.sh
