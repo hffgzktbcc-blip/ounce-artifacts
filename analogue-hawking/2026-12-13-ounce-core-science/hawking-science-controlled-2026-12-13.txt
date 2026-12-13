@@ -1,0 +1,25 @@
+  [uniform] batch 1/1 done
+   |k| band     n_k(t=0)  n_k(t=50)  v_k^2 (Bogoliubov)  sem(t=50)
+   [0.2,0.5)      1.0917     1.1178      1.0595          0.0522
+   [0.5,1.0)      0.3126     0.3336      0.3257          0.0164
+   [1.0,2.0)      0.0945     0.0973      0.0779          0.0090
+   [2.0,4.0)      0.0120     0.0172      0.0110          0.0042
+[PASS uniform vacuum stationary: worst deviation = 0.54 x tolerance (<1 passes); norm drift 5.8e-13
+  [step comp=True] batch 1/2 done
+  [step comp=True] batch 2/2 done
+[PASS condensate phase comp=True: phase left +0.019, right -0.000 rad at t=100
+  [step comp=False] batch 1/2 done
+  [step comp=False] batch 2/2 done
+[PASS condensate phase comp=False: phase left -0.002, right -0.005 rad at t=100
+  [horizon] batch 1/2 done
+  [horizon] batch 2/2 done
+   [horizon] min G = -2.823e-03 at rho = 0.977
+  [control_step] batch 1/2 done
+  [control_step] batch 2/2 done
+   [control_step] min G = -2.499e-04 at rho = 0.992
+  [control_uniform] batch 1/2 done
+  [control_uniform] batch 2/2 done
+   [control_uniform] min G = -1.762e-04 at rho = 0.603
+[PASS horizon ridge below -3e-5: horizon min G = -2.823e-03
+[FAIL no-horizon controls stay above -3e-5: control_step -2.499e-04, control_uniform -1.762e-04
+SCIENCE CHECK FAILED

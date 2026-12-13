@@ -6,7 +6,7 @@
 
 ## Files
 
-`out_interpreter.txt` and `out_tier4.txt` (full science run, stdout per engine), `out_mf_interpreter.txt` / `out_mf_tier4.txt` (mean-field script, Tier-4 +67), `out_medium_interpreter.txt` / `out_medium_tier4.txt` (medium config, Tier-4 +98), the three driver scripts (`hawking_twa_science.py`, `hawking_twa_science_controlled.py`, `hawking_ratio_test.py`), `hawking-ratio-test-2026-12-13.txt` (rerun of the ratio test with its output saved), the two reviews (`review-claude-cli.md`, `review-nemotron.md`), `tier4-insn-count-2026-12-13.md` (the instruction-count investigation), `commands.txt`, `versions.txt`, `MANIFEST.txt`.
+`out_interpreter.txt` and `out_tier4.txt` (full science run, stdout per engine), `out_mf_interpreter.txt` / `out_mf_tier4.txt` (mean-field script, Tier-4 +67), `out_medium_interpreter.txt` / `out_medium_tier4.txt` (medium config, Tier-4 +98), the three driver scripts (`hawking_twa_science.py`, `hawking_twa_science_controlled.py`, `hawking_ratio_test.py`), `hawking-ratio-test-2026-12-13.txt` (rerun of the ratio test with its output saved), `hawking-science-controlled-2026-12-13.txt` (rerun of the controlled script with its output saved - it reproduces the recorded seed-5 values exactly: horizon -2.823e-03, controls -2.499e-04 and -1.762e-04, combined verdict FAIL), `receipt-analogue-hawking-2026-12-13.md` (the receipt: claims, tiers, leads L1-L4, machine block), the two reviews (`review-claude-cli.md`, `review-nemotron.md`), `tier4-insn-count-2026-12-13.md` (the instruction-count investigation), `commands.txt`, `versions.txt`, `MANIFEST.txt`.
 
 `hawking_tw.py` is not copied here: it is unchanged and lives in ounce-core `tools/analogue-hawking/`.
 
