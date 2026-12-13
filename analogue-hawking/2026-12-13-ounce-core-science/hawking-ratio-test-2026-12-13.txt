@@ -1,0 +1,7 @@
+  [horizon] done
+  [horizon] min G = -3.392e-03 at rho = 0.977
+  [control_step] done
+  [control_step] min G = -1.949e-04 at rho = 0.992
+  [control_uniform] done
+  [control_uniform] min G = -2.040e-04 at rho = 0.992
+[PASS horizon vs no-horizon controls (fresh seed 105, 5x rule): horizon -3.392e-03, step -1.949e-04, uniform -2.040e-04

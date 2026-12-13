@@ -1,0 +1,3 @@
+mean-field stationarity: max|phi - sqrt(n)| = 1.0e-10 after t=20
+PASS
+[run-elf] engine=Tier-4 instructions=4983316792 syscalls=17808

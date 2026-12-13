@@ -1,0 +1,7 @@
+host: Apple M3, macOS 26.6.2 (Darwin arm64)
+emulator: ounce-core v1.0.1, binary /tmp/fuzzbuild-njit/release/ounce-core (native-jit enabled, fuzz build)
+guest rootfs: Ubuntu 24.04 arm64
+  python3 3.12.3-0ubuntu2.1
+  python3-numpy 1:1.26.4+ds-6ubuntu1
+  python3-scipy 1.11.4-6build1
+host venv for the ratio-test rerun: Python 3.14.7, numpy 2.5.5, scipy 1.18.1
