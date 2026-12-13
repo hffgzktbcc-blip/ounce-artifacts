@@ -1,0 +1,4 @@
+[horizon] R = -2.367e-06 +- 8.33e-07 (-2.84 sigma), |A| peak at rho 1.35
+[control_step] R = 2.568e-07 +- 2.92e-07 (+0.88 sigma), |A| peak at rho 1.45
+[control_uniform] R = -1.357e-07 +- 2.63e-07 (-0.52 sigma), |A| peak at rho 0.85
+seed 2027: FAIL (pre-set rule)

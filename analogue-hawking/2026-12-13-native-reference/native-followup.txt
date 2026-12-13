@@ -1,0 +1,26 @@
+== uniform vacuum, ns=100
+  [0.2,0.5) theory 1.0595 n0 1.0917 n50 1.1178 | n50-n0 +0.0261 paired_sem 0.0447 (+0.6 sigma) | tol 0.2090 = 20% of theory (4sem) | (n50-theory)/sem +1.1 | zero particles would FAIL
+  [0.5,1.0) theory 0.3257 n0 0.3126 n50 0.3336 | n50-n0 +0.0211 paired_sem 0.0172 (+1.2 sigma) | tol 0.0655 = 20% of theory (4sem) | (n50-theory)/sem +0.5 | zero particles would FAIL
+  [1.0,2.0) theory 0.0779 n0 0.0945 n50 0.0973 | n50-n0 +0.0027 paired_sem 0.0046 (+0.6 sigma) | tol 0.0361 = 46% of theory (4sem) | (n50-theory)/sem +2.1 | zero particles would FAIL
+  [2.0,4.0) theory 0.0110 n0 0.0120 n50 0.0172 | n50-n0 +0.0052 paired_sem 0.0013 (+4.1 sigma) | tol 0.0169 = 154% of theory (4sem) | (n50-theory)/sem +1.5 | zero particles would PASS
+  worst = 0.54 x tolerance
+== uniform vacuum, ns=1000
+  [0.2,0.5) theory 1.0595 n0 1.1297 n50 1.1181 | n50-n0 -0.0116 paired_sem 0.0153 (-0.8 sigma) | tol 0.1059 = 10% of theory (10%) | (n50-theory)/sem +3.9 | zero particles would FAIL
+  [0.5,1.0) theory 0.3257 n0 0.3399 n50 0.3401 | n50-n0 +0.0002 paired_sem 0.0049 (+0.0 sigma) | tol 0.0326 = 10% of theory (10%) | (n50-theory)/sem +2.5 | zero particles would FAIL
+  [1.0,2.0) theory 0.0779 n0 0.0831 n50 0.0858 | n50-n0 +0.0026 paired_sem 0.0014 (+1.9 sigma) | tol 0.0093 = 12% of theory (4sem) | (n50-theory)/sem +3.4 | zero particles would FAIL
+  [2.0,4.0) theory 0.0110 n0 0.0132 n50 0.0169 | n50-n0 +0.0037 paired_sem 0.0004 (+9.7 sigma) | tol 0.0053 = 48% of theory (4sem) | (n50-theory)/sem +4.5 | zero particles would FAIL
+  worst = 1.11 x tolerance
+== ridge metric, seeds 201..210, ns=200
+  seed 201: horizon -3.480e-03 @ rho 0.977, step -2.216e-04 @ rho 0.992, uniform -1.694e-04 @ rho 24.200, ratio 15.7x
+  seed 202: horizon -3.064e-03 @ rho 0.945, step -2.437e-04 @ rho 0.992, uniform -1.686e-04 @ rho 1.560, ratio 12.6x
+  seed 203: horizon -1.121e-02 @ rho 0.977, step -2.551e-04 @ rho 0.992, uniform -1.684e-04 @ rho 0.992, ratio 43.9x
+  seed 204: horizon -4.512e-03 @ rho 0.977, step -1.724e-04 @ rho 1.188, uniform -1.711e-04 @ rho 0.456, ratio 26.2x
+  seed 205: horizon -8.884e-03 @ rho 0.977, step -1.841e-04 @ rho 1.418, uniform -1.453e-04 @ rho 2.371, ratio 48.3x
+  seed 206: horizon -6.491e-03 @ rho 0.977, step -2.331e-04 @ rho 0.992, uniform -1.533e-04 @ rho 1.791, ratio 27.8x
+  seed 207: horizon -1.174e-02 @ rho 0.977, step -1.511e-04 @ rho 0.794, uniform -1.546e-04 @ rho 0.937, ratio 75.9x
+  seed 208: horizon -9.177e-03 @ rho 0.977, step -1.776e-04 @ rho 1.145, uniform -2.135e-04 @ rho 0.992, ratio 43.0x
+  seed 209: horizon -7.198e-03 @ rho 0.977, step -1.841e-04 @ rho 0.349, uniform -1.823e-04 @ rho 0.992, ratio 39.1x
+  seed 210: horizon -8.434e-03 @ rho 0.977, step -2.085e-04 @ rho 0.992, uniform -2.394e-04 @ rho 0.992, ratio 35.2x
+  5x held on 10/10 seeds; ratio min 12.6 median 37.2 max 75.9; horizon rho 0.945..0.977; rho inside 1.0..1.6 on 0/10
+
+[exited with code 0]

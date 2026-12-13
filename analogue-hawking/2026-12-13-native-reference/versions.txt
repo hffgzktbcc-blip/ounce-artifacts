@@ -1,0 +1,8 @@
+host: Apple M3, macOS 26.6.2
+VM: ounce-act (Lima, Apple Virtualization.framework), Linux 7.0.0-43-generic aarch64, 2 CPUs, 3 GiB
+userland (copy of the rootfs used for the emulator runs, entered with chroot):
+  python3.12 3.12.3-1ubuntu0.18, sha256 fe64b1ed12bf1c6b3fee2aa6ad1d77e57515b9771cdbc98cd97bf59272870dff
+  python3-numpy 1:1.26.4+ds-6ubuntu1
+  python3-scipy 1.11.4-6build1
+inputs: hawking_tw.py sha256 8284ce8308bb99823853557376f04c6047ca6e0fb330fb3c5404c03c66398895
+        hawking_twa_science.py sha256 d8b1f7526ddc9ae6ba4f134a3334ddabf543e5e1385fa3d51fd386b1557ac696

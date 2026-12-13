@@ -1,0 +1,9 @@
+# Copy the emulator's rootfs into the VM (from the host)
+tar -C hawking-rootfs --exclude=./dev --exclude=__pycache__ -cf - . | limactl shell ounce-act sh -c 'sudo mkdir -p /var/tmp/hawk-native && sudo tar -C /var/tmp/hawk-native -xf -'
+# In the VM: mount proc and a tmpfs on dev/shm under /var/tmp/hawk-native, put the three hawking_*.py files of this folder in work/, then
+cd /var/tmp; R='sudo chroot hawk-native /usr/bin/env -i HOME=/root PATH=/usr/bin:/bin /usr/bin/python3.12 -B'
+$R /work/hawking_twa_science.py                                        # native-sci.txt (39 s)
+$R /work/hawking_tw.py selftest --out /tmp/selftest-out --workers 2   # native-selftest.txt (101 s)
+$R /work/hawking_followup.py                                           # native-followup.txt
+$R /work/hawking_diag.py                                               # native-diag.txt
+$R /work/hawking_window.py 2027 | grep -v batch                        # native-window.txt
