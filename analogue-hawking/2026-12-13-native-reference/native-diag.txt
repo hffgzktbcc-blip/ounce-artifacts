@@ -1,0 +1,11 @@
+seed 11 dt 0.02: worst 1.11x tolerance (FAIL); top band n50-n0 +0.0037 +- 0.0004
+seed 12 dt 0.02: worst 0.82x tolerance (PASS); top band n50-n0 +0.0033 +- 0.0004
+seed 13 dt 0.02: worst 1.29x tolerance (FAIL); top band n50-n0 +0.0043 +- 0.0004
+seed 14 dt 0.02: worst 0.95x tolerance (PASS); top band n50-n0 +0.0034 +- 0.0004
+seed 15 dt 0.02: worst 0.96x tolerance (PASS); top band n50-n0 +0.0037 +- 0.0004
+seed 11 dt 0.01: worst 1.12x tolerance (FAIL); top band n50-n0 +0.0038 +- 0.0004
+seed 201: deepest pixel x_sub -128.0, x_super 125.0 (box -128.0..127.5), G -3.480e-03
+seed 202: deepest pixel x_sub -127.0, x_super 120.0 (box -128.0..127.5), G -3.064e-03
+seed 203: deepest pixel x_sub -128.0, x_super 125.0 (box -128.0..127.5), G -1.121e-02
+seed 204: deepest pixel x_sub -128.0, x_super 125.0 (box -128.0..127.5), G -4.512e-03
+seed 205: deepest pixel x_sub -128.0, x_super 125.0 (box -128.0..127.5), G -8.884e-03
