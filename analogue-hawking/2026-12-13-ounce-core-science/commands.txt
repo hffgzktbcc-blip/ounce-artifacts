@@ -1,0 +1,22 @@
+# ounce-core full science script, Apple M3, Ubuntu 24.04 arm64 rootfs
+
+# Exact Tier-4 command, observed while it ran (2026-12-13, background process of another session):
+/tmp/fuzzbuild-njit/release/ounce-core run-elf /tmp/hawking-rootfs/usr/bin/python3.12 --cpu=tier4 \
+  --root=/tmp/hawking-rootfs --deterministic --inherit-env --max-insns=1000000000000 \
+  -- /work/hawking_twa_science.py > out_tier4.txt
+# The interpreter run (2026-12-12) used the same form with --cpu=interpreter; its exact launch line was not captured.
+# --max-insns is needed: the default budget of 2,000,000,000 stops the run (exit 73).
+# --inherit-env matters: the guest environment (e.g. PYTHONHASHSEED) changes the guest path and therefore the
+# instruction count. --deterministic fixes the clock, not the instruction path (docs/LIMITS.md).
+
+# Compare (without the [run-elf] line):
+diff <(grep -v '^\[run-elf\]' out_interpreter.txt) <(grep -v '^\[run-elf\]' out_tier4.txt)   # empty
+
+# Mean-field script (Tier-4 +67) and medium config (Tier-4 +98): same form with
+# /work/hawking_twa_mf.py and /work/hawking_twa_medium.py.
+
+# Ratio test, rerun on the host with its output saved (2026-12-13):
+cd /tmp && PYTHONPATH=/tmp/hawking-rootfs/work ~/agent-bus/science-orchestrator/.venv-t5/bin/python \
+  hawking_ratio_test.py > hawking-ratio-test-2026-12-13.txt
+# Note: this runs on the host venv (numpy 2.5.5 / scipy 1.18.1), not the guest's numpy 1.26.4 / scipy 1.11.4,
+# so its exact digits may differ slightly from a run inside the rootfs; the ratios are far from any margin.
