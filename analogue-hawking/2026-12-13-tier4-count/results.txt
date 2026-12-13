@@ -1,0 +1,31 @@
+# pinned environment, first run
+[run-elf] engine=Interpreter instructions=4906751332 syscalls=16894 out=99aca836e962
+[run-elf] engine=Tier-3 instructions=4906751332 syscalls=16894 out=99aca836e962
+[run-elf] engine=Tier-4 instructions=4906751332 syscalls=16894 out=99aca836e962
+# report-flag-and-one-variable
+int-report env[] report=yes: [run-elf] engine=Interpreter instructions=4906751332 syscalls=16894 out=99aca836e962
+int-X env[X=1] report=no: [run-elf] engine=Interpreter instructions=4906469927 syscalls=16894 out=99aca836e962
+int-again env[] report=no: [run-elf] engine=Interpreter instructions=4906751332 syscalls=16894 out=99aca836e962
+t4-report env[] report=yes: [run-elf] engine=Tier-4 instructions=4906751332 syscalls=16894 out=99aca836e962
+t4-X env[X=1] report=no: [run-elf] engine=Tier-4 instructions=4906469927 syscalls=16894 out=99aca836e962
+t4-again env[] report=no: [run-elf] engine=Tier-4 instructions=4906751332 syscalls=16894 out=99aca836e962
+t4-old env[_=/a/much/longer/path/that/a/shell/might/leave/in/the/environment/ounce-core] report=no: [run-elf] engine=Tier-4 instructions=4906552287 syscalls=16894 out=99aca836e962
+# environment-pairs
+interpreter-under env[_=/a/much/longer/path/that/a/shell/might/leave/in/the/environment/ounce-core] report=no: [run-elf] engine=Interpreter instructions=4906552287 syscalls=16894 out=99aca836e962
+interpreter-x11 env[X=11] report=no: [run-elf] engine=Interpreter instructions=4906353853 syscalls=16894 out=99aca836e962
+interpreter-x17 env[X=12345678901234567] report=no: [run-elf] engine=Interpreter instructions=4906402526 syscalls=16894 out=99aca836e962
+interpreter-full (inherited shell env): [run-elf] engine=Interpreter instructions=4982245986 syscalls=17796 out=99aca836e962
+tier4-under env[_=/a/much/longer/path/that/a/shell/might/leave/in/the/environment/ounce-core] report=no: [run-elf] engine=Tier-4 instructions=4906552287 syscalls=16894 out=99aca836e962
+tier4-x11 env[X=11] report=no: [run-elf] engine=Tier-4 instructions=4906353853 syscalls=16894 out=99aca836e962
+tier4-x17 env[X=12345678901234567] report=no: [run-elf] engine=Tier-4 instructions=4906402526 syscalls=16894 out=99aca836e962
+tier4-full (inherited shell env): [run-elf] engine=Tier-4 instructions=4982245986 syscalls=17796 out=99aca836e962
+# rootfs-clones
+int-files2 env[] report=no: [run-elf] engine=Interpreter instructions=4907504070 syscalls=16901 out=99aca836e962
+int-files1 env[] report=no: [run-elf] engine=Interpreter instructions=4907526957 syscalls=16901 out=99aca836e962
+int-files0 env[] report=no: [run-elf] engine=Interpreter instructions=4907302611 syscalls=16901 out=99aca836e962
+t4-files2 env[] report=no: [run-elf] engine=Tier-4 instructions=4907504070 syscalls=16901 out=99aca836e962
+t4-files0 env[] report=no: [run-elf] engine=Tier-4 instructions=4907302611 syscalls=16901 out=99aca836e962
+t4-files1 env[] report=no: [run-elf] engine=Tier-4 instructions=4907526957 syscalls=16901 out=99aca836e962
+# 12-dec-method
+[run-elf] engine=Interpreter instructions=4982245986 syscalls=17796
+[run-elf] engine=Tier-4 instructions=4982245986 syscalls=17796
