@@ -12,3 +12,5 @@ Known gap: the repro file is 18 bytes written then `ftruncate`d to 65536; Linux 
 Notes from the M3 probe: a negative offset is `ENXIO` (not `EINVAL`); Docker's `/dev` is a tmpfs with the devices bind-mounted, so `readdir` shows `null` and `urandom` as `DT_REG` while `stat` shows character devices. Engines share one decoder, so agreement between them is regression evidence only.
 
 Files: repro `.c`/`.elf` (from the War Room findings), break-test `.c`/`.elf`, `chip_output.txt`, `ounce_core_before.txt`, `ounce_core_after.txt`; checksums in `MANIFEST.txt`.
+
+> 14 Dec 2026: binaries here were rebuilt to drop a home-folder path, so their SHA-256 changed. Running code is identical; see [`skeptic/rebuild-2026-12-14/`](../../rebuild-2026-12-14/).

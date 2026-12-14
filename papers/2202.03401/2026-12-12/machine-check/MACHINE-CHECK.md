@@ -4,7 +4,7 @@ Date: 2026-12-12 (UTC). Host: macOS arm64 (Apple Silicon). Docker reference runs
 
 ## Provenance
 
-- ounce-core: `/Users/nathanaelgovender/Projects/ounce-core/target/release/ounce-core`
+- ounce-core: `~/Projects/ounce-core/target/release/ounce-core`
   - `--version`: OUNCE-CORE v1.0.1, ARMv8.5-A AArch64 (PAC+BTI), native-jit (Tier-4) enabled
   - sha256: `148d3880d08a3090bb3f7a8e060ea67dbb4f72f87ffd1a428a029086f9a27ad8`
   - git HEAD: `3fb4908d3c963bccec738d5e5c9f84d8eb140441`

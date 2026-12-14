@@ -1,0 +1,56 @@
+{
+ "skeptic/2026-12-08/decoder_sigill_pr966/diff-emu71-chip132-1796729358-293.elf": {
+  "flips": {
+   "0x101589f": "db"
+  },
+  "truncate_at": null
+ },
+ "skeptic/2026-12-08/decoder_sigill_pr966/diff-emu71-chip132-1796729652-136.elf": {
+  "flips": {
+   "0x1012303": "cc",
+   "0x10141e3": "90",
+   "0x10167df": "e8"
+  },
+  "truncate_at": null
+ },
+ "skeptic/2026-12-08/decoder_sigill_pr966/diff-emu71-chip132-1796729653-141.elf": {
+  "flips": {
+   "0x1012957": "77"
+  },
+  "truncate_at": [
+   ".debug_line",
+   20489
+  ]
+ },
+ "skeptic/2026-12-08/decoder_sigill_pr966/diff-emu71-chip132-1796729681-299.elf": {
+  "flips": {
+   "0x1015383": "09",
+   "0x10155e2": "e7"
+  },
+  "truncate_at": null
+ },
+ "skeptic/2026-12-08/decoder_sigill_wave2/diff-emu71-chip132-1796738764-182.elf": {
+  "flips": {
+   "0x101567e": "7a"
+  },
+  "truncate_at": null
+ },
+ "skeptic/2026-12-08/decoder_sigill_wave2/diff-emu71-chip132-1796738775-244.elf": {
+  "flips": {
+   "0x1012c0a": "bb"
+  },
+  "truncate_at": null
+ },
+ "skeptic/2026-12-08/diff-emu0-chip132-281/diff-emu0-chip132-1796742143-281.elf": {
+  "flips": {
+   "0x10147de": "df"
+  },
+  "truncate_at": null
+ },
+ "skeptic/2026-12-08/diff-emu132-chip139-1703/diff-emu132-chip139-1703.elf": {
+  "flips": {
+   "0x101251d": "7c"
+  },
+  "truncate_at": null
+ }
+}
