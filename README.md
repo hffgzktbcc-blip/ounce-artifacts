@@ -78,3 +78,7 @@ On success, the script prints `verified N files`, where N is the number of files
 - `UNLISTED <file>`: a file under a manifest's folder that no manifest lists.
 
 Checksum lines for files match `<sha256>  <file>`. `<sha256>` must be `<64 lowercase hex>`; `<file>` is the file name, relative to the folder containing `MANIFEST.txt`. Two spaces separate checksum and name. Every line whose name has no space must match `<64 lowercase hex>  <file>`. Lines whose name contains spaces are records of output hashes from a run, not files, and are skipped.
+
+## License
+
+MIT for this repository's own scripts and documentation (see `LICENSE`). Third-party data keeps its own terms - each folder's source or citation note applies (for example the Space-Track TLE folder's `CITATION.txt`).
