@@ -71,16 +71,26 @@ def fit_transit(t, flux, flux_err, T0_guess, P_guess, dur_guess=0.1, ingress_gue
         
         # Estimate errors from Jacobian
         J = res.jac
+        measurement = True
         if J is not None:
             try:
                 cov = np.linalg.inv(J.T @ J) * np.sum(res.fun**2) / (len(res.fun) - len(p0))
                 T0_err = np.sqrt(cov[0, 0])
             except np.linalg.LinAlgError:
-                T0_err = 0.001  # fallback
+                # Singular covariance: the fit converged but the error is not
+                # identifiable. Do not fabricate a 0.001 d error; report NaN and
+                # mark the row as not a measurement so it cannot enter the period fit.
+                print("  Warning: covariance matrix singular; T0 error not identifiable - "
+                      "row marked as not a measurement")
+                T0_err = float('nan')
+                measurement = False
         else:
-            T0_err = 0.001
+            print("  Warning: no Jacobian from fit; T0 error not identifiable - "
+                  "row marked as not a measurement")
+            T0_err = float('nan')
+            measurement = False
         
-        return T0_fit, T0_err, depth_fit, dur_fit, ingress_fit, res.cost
+        return T0_fit, T0_err, depth_fit, dur_fit, ingress_fit, res.cost, measurement
     except Exception as e:
         print(f"  Fit failed: {e}")
         return None
@@ -158,7 +168,7 @@ def process_sector(sector):
             # Fit transit
             result = fit_transit(t_win, f_norm, e_norm, T_pred, P_PAPER)
             if result is not None:
-                T0_fit, T0_err, depth, dur, ingress, cost = result
+                T0_fit, T0_err, depth, dur, ingress, cost, measurement = result
                 transits.append({
                     'sector': sector,
                     'n': n,
@@ -168,7 +178,8 @@ def process_sector(sector):
                     'depth': depth,
                     'dur': dur,
                     'ingress': ingress,
-                    'cost': cost
+                    'cost': cost,
+                    'is_measurement': measurement
                 })
                 print(f"  n={n:3d}: T0_fit={T0_fit:.6f} +/- {T0_err:.6f}, depth={depth:.4f}, dur={dur:.4f}")
         
@@ -220,10 +231,29 @@ def main():
     df.to_csv(os.path.join(WORKDIR, "transit_times.csv"), index=False)
     print(f"\nSaved {len(df)} transits to transit_times.csv")
     
+    # Rows whose fit converged but whose covariance was singular (or that returned
+    # no Jacobian) are marked is_measurement=False with T0_err = NaN. They can no
+    # longer look like a 0.001 d measurement and are excluded from the period fit.
+    if 'is_measurement' in df.columns:
+        df_meas = df[df['is_measurement']].copy()
+        df_bad = df[~df['is_measurement']]
+        if len(df_bad):
+            print(f"\n  Excluded {len(df_bad)} non-measurement row(s) (singular covariance / no Jacobian):")
+            for _, row in df_bad.iterrows():
+                print(f"    sector {int(row['sector'])} n={int(row['n'])}: "
+                      f"T0_fit={row['T0_fit']:.6f} +/- {row['T0_err']} BJD_TDB (not a measurement)")
+    else:
+        df_meas = df.copy()
+        df_bad = df.iloc[0:0]
+    
+    if len(df_meas) < 2:
+        print("  Not enough valid measurements for a period fit")
+        return
+    
     # Fit T0 + n*P
-    n = df['n'].values
-    T0_fit = df['T0_fit'].values
-    T0_err = df['T0_err'].values
+    n = df_meas['n'].values
+    T0_fit = df_meas['T0_fit'].values
+    T0_err = df_meas['T0_err'].values
     
     a, b, a_err, b_err = weighted_linear_fit(n, T0_fit, T0_err)
     
@@ -264,10 +294,13 @@ def main():
         f.write(f"## Transits Fitted\n")
         f.write(f"Total: {len(df)} transits\n")
         for _, row in df.iterrows():
-            f.write(f"  Sector {int(row['sector'])}: n={int(row['n'])}, T0={row['T0_fit']:.6f} +/- {row['T0_err']:.6f} BJD_TDB\n")
+            flag = "" if row['is_measurement'] else " (not a measurement - singular covariance)"
+            f.write(f"  Sector {int(row['sector'])}: n={int(row['n'])}, T0={row['T0_fit']:.6f} +/- {row['T0_err']:.6f} BJD_TDB{flag}\n")
+        if len(df_bad):
+            f.write(f"\n  Excluded from period fit: {len(df_bad)} non-measurement row(s) with T0_err = NaN.\n")
         f.write(f"\n")
         
-        f.write(f"## Fitted Ephemeris (weighted least squares)\n")
+        f.write(f"## Fitted Ephemeris (weighted least squares, measurements only)\n")
         f.write(f"T0 = {a:.6f} +/- {a_err:.6f} BJD_TDB\n")
         f.write(f"P = {b:.6f} +/- {b_err:.6f} d\n\n")
         
