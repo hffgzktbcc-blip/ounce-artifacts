@@ -10,7 +10,10 @@
 fail=0; files=0
 # An extracted archive may itself be inside another checkout.
 if [ -e .git ] && git rev-parse --is-inside-work-tree >/dev/null 2>&1; then
-  manifests=$(git -c core.quotepath=false ls-files '*MANIFEST.txt') || exit 1
+  manifests=$(
+    git -c core.quotepath=false ls-files '*MANIFEST.txt'
+    git -c core.quotepath=false ls-files --others --exclude-standard '*MANIFEST.txt'
+  ) || exit 1
   paths=$(git -c core.quotepath=false ls-files --cached --others --exclude-standard) || exit 1
 else
   manifests=$(find . -path './.git' -prune -o -type f -name '*MANIFEST.txt' -print) || exit 1
@@ -49,7 +52,10 @@ fi
 while IFS= read -r f; do
   f=${f#./}
   case "$f" in *MANIFEST.txt) continue ;; esac
-  anc=$(dirname "$f")
+  case "$f" in scripts/*|.github/*) continue ;; esac
+  case "$f" in */*) ;; *) continue ;; esac
+  dir=$(dirname "$f")
+  anc=$dir
   has=0; covered=0
   while :; do
     if [ -f "$anc/MANIFEST.txt" ]; then
@@ -64,7 +70,8 @@ while IFS= read -r f; do
     [ "$anc" = "." ] && break
     anc=$(dirname "$anc")
   done
-  if [ $has -eq 1 ] && [ $covered -eq 0 ]; then echo "UNLISTED $f"; fail=1; fi
+  if [ $has -eq 0 ]; then echo "NO MANIFEST covering $f (add one at $dir or above)"; fail=1
+  elif [ $covered -eq 0 ]; then echo "UNLISTED $f"; fail=1; fi
 done <<EOF
 $paths
 EOF
