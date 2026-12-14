@@ -1,0 +1,11 @@
+# Interpreter (combined science)
+/tmp/fuzzbuild/release/ounce-core run-elf /tmp/hawking-rootfs/usr/bin/python3.12 --cpu=interpreter --root=/tmp/hawking-rootfs --deterministic --inherit-env --max-insns=1000000000000 -- /work/hawking_twa_science.py
+
+# Tier-3 (combined science)
+/tmp/fuzzbuild/release/ounce-core run-elf /tmp/hawking-rootfs/usr/bin/python3.12 --cpu=tier3 --root=/tmp/hawking-rootfs --deterministic --inherit-env --max-insns=1000000000000 -- /work/hawking_twa_science.py
+
+# Tier-4 (combined science)
+/tmp/fuzzbuild-njit/release/ounce-core run-elf /tmp/hawking-rootfs/usr/bin/python3.12 --cpu=tier4 --root=/tmp/hawking-rootfs --deterministic --inherit-env --max-insns=1000000000000 -- /work/hawking_twa_science.py
+
+# Tier-4 (combined science, with --report-json)
+/tmp/fuzzbuild-njit/release/ounce-core run-elf /tmp/hawking-rootfs/usr/bin/python3.12 --cpu=tier4 --root=/tmp/hawking-rootfs --deterministic --inherit-env --max-insns=1000000000000 --report-json=/tmp/hawking-sci-tier4-report.json -- /work/hawking_twa_science.py
