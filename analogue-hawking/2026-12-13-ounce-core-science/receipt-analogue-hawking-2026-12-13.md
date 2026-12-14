@@ -106,6 +106,7 @@ By the schema's rule, a check whose control does not flip is not a check: the -3
 - `not_checked`: real AArch64 hardware; a 2000-sample run; multi-seed error bars; matched controls; independent data; the reference run 2026-12-02 was not rerun. The full Tier-3 run is not in the published artifact (it did not finish when the artifact was written; it completed later with exactly the interpreter's count and output, recorded in the machine block below).
 - `assumptions`: the reference values in the docstring come from the 2000-sample run; the host reruns (numpy 2.5.5) reproduce the guest's printed numbers exactly (controlled output hash `90a5dca7...`), so library drift did not change these digits.
 - `review`: outside reviewers - Claude CLI (Claude Code 2.1.345, `claude -p`, read-only, 2026-12-13, `reviews/hawking-science-claude-cli-2026-12-13.md`) and Nemotron 3 Ultra (subagent, 2026-12-13, `reviews/hawking-science-nemotron-2026-12-13.md`). Both conclude the ridge is a lead, not evidence.
+  - **Correction (2026-12-14):** these are AI model reviews, not outside human reviewers: Claude CLI is an AI coding agent and Nemotron 3 Ultra is an AI subagent. The two cited paths do not exist; the published files are [`review-claude-cli.md`](review-claude-cli.md) and [`review-nemotron.md`](review-nemotron.md) in this folder. No numbers or verdicts in this receipt change.
 
 ## Machine block (T1)
 
