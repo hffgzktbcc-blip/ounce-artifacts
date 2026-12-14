@@ -20,3 +20,5 @@ The break test covers `SIGUSR1` and `SIGUSR2` with `SIG_IGN` (then `SIG_DFL` plu
 ## Limits
 
 One run per engine, one M3 (M3 output was identical over 2 runs of each program). `--cpu=native` was not run. The repro's other fields (`cnt`, `neon`, `rec`) match the M3 before and after; only `ign_pend` differed.
+
+> 14 Dec 2026: binaries here were rebuilt to drop a home-folder path, so their SHA-256 changed. Running code is identical; see [`skeptic/rebuild-2026-12-14/`](../../rebuild-2026-12-14/).

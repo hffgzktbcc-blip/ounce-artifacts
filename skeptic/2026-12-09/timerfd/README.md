@@ -25,3 +25,5 @@ The probe covers bad clock ids, bad flags, `TFD_NONBLOCK` and `TFD_CLOEXEC`, rel
 - The `ounce_core_*.txt` files drop the `engine=` summary line and keep the engine banners; the `uname` line and `exit=0` appear only in the M3 file, so compare the 75 probe lines.
 - Known gaps (documented in `ounce-core` `docs/LIMITS.md`): `TFD_TIMER_CANCEL_ON_SET` does nothing, `fchmod` on a timerfd is a no-op and was not probed on the M3, and expirations are counted lazily.
 - `--cpu=native` was not run. The "after" files were not re-captured on the merged head.
+
+> 14 Dec 2026: binaries here were rebuilt to drop a home-folder path, so their SHA-256 changed. Running code is identical; see [`skeptic/rebuild-2026-12-14/`](../../rebuild-2026-12-14/).

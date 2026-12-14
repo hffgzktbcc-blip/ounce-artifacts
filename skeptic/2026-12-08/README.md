@@ -33,3 +33,5 @@ Each subfolder contains the repro `.elf`, its `.c` source (where compiled from C
 ## Note on the False Exit-137 Batch (Excluded)
 
 During War Room runs at `13:27` and `16:05` on 2026-12-08, batches of `ounce-core` runs failed with exit `137` (`SIGKILL`). Investigation showed those were **false alarms**: another job overwrote the running `ounce-core` binary in place on disk, invalidating macOS's code-signature vnode cache so macOS killed the process before guest code executed. Those false exit-137 files were scrubbed and are intentionally excluded from this archive.
+
+> 14 Dec 2026: binaries here were rebuilt to drop a home-folder path, so their SHA-256 changed. Running code is identical; see [`skeptic/rebuild-2026-12-14/`](../rebuild-2026-12-14/).
