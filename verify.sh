@@ -1,7 +1,8 @@
 #!/bin/sh
 # Check every `<sha256>  <file>` line in each folder's MANIFEST.txt against the file on disk, and that
-# every file under a manifest's folder is listed by a manifest at or above it (so an extra file,
-# or a deleted manifest line, cannot go unnoticed).
+# every file is listed by a manifest at or above it (so an extra file, or a deleted manifest line,
+# cannot go unnoticed). The root MANIFEST.txt covers the top-level files, scripts/, .github/,
+# tests/test_verify_tamper.sh and verify.sh itself; README.md also pins the sha256 of verify.sh.
 # Lines with a space inside the name are output-hash records, not files, and are skipped.
 # A hash that is not 64 lowercase hex characters is reported as malformed, never skipped; the message
 # names the manifest line, the bad value, the file, and the command to regenerate the hash.
@@ -48,12 +49,24 @@ if [ "$files" -eq 0 ]; then
   exit 1
 fi
 
-# Every file inside a manifest-covered tree must be listed somewhere in that tree.
+# verify.sh is listed in the root MANIFEST.txt, so the loop above already checks it.
+# As a second anchor, README.md pins the same sha256, so editing verify.sh and the
+# root manifest together still disagrees with README.md. Editing all three
+# consistently is a forged copy; the git commit is the external anchor.
+if [ -f ./verify.sh ] && [ -f ./README.md ]; then
+  pinned=$(awk '$2 == "verify.sh" && $3 == "sha256:" { print $4; exit }' README.md)
+  got=$(sha256sum ./verify.sh | cut -d' ' -f1)
+  if [ "$got" != "$pinned" ]; then
+    echo "MISMATCH verify.sh (sha256 $got does not match the hash pinned in README.md${pinned:+: $pinned})"
+    fail=1
+  fi
+fi
+
+# Every file must be listed by a manifest at or above it, including top-level
+# files and files under scripts/ and .github/ (covered by the root MANIFEST.txt).
 while IFS= read -r f; do
   f=${f#./}
   case "$f" in *MANIFEST.txt) continue ;; esac
-  case "$f" in scripts/*|.github/*) continue ;; esac
-  case "$f" in */*) ;; *) continue ;; esac
   dir=$(dirname "$f")
   anc=$dir
   has=0; covered=0

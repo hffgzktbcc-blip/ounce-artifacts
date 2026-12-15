@@ -64,16 +64,21 @@ With no crate name the script checks every crate in its pinned table. It needs `
 
 ## Checking the hashes
 
-Every result folder has a `MANIFEST.txt` listing the sha256 checksum of each file in it. A checksum is a fingerprint of the file's contents; it changes if the file changes.
+Every result folder has a `MANIFEST.txt` listing the sha256 checksum of each file in it. A checksum is a fingerprint of the file's contents; it changes if the file changes. The root `MANIFEST.txt` lists the top-level files, the files under `scripts/` and `.github/`, `tests/test_verify_tamper.sh`, and `verify.sh` itself, so edits to any of those are checked too.
 
-To check a copy, run `./verify.sh` from the repository root or the root of an extracted archive. The script checks each `<sha256>  <file>` checksum line in `MANIFEST.txt` against the file on disk. It checks that the files match their manifest, not that the results are right. A GitHub Actions job runs `./verify.sh` on every push.
+- verify.sh sha256: e660f7f7cc3319935f702bf44f7ff0d6c9423625bc97b0dafed3d106712c858a
+
+That line pins the sha256 of `verify.sh`. `./verify.sh` reads it and fails if `verify.sh` on disk has a different hash, and the root `MANIFEST.txt` lists the same hash.
+
+To check a copy, run `./verify.sh` from the repository root or the root of an extracted archive. The script checks each `<sha256>  <file>` checksum line in `MANIFEST.txt` against the file on disk. It checks that the files match their manifest, not that the results are right. A GitHub Actions job runs `./verify.sh` on every push. Editing a file and its manifest line consistently still passes in an extracted copy (for `verify.sh`, the pinned line above would also have to be edited); the git commit is the external anchor for a checkout.
 
 On success, the script prints `verified N files`, where N is the number of files checked, and exits 0. On failure, it prints one message per problem and exits 1. The possible problems are:
 
 - `MALFORMED <manifest>:<line>`: a checksum line is malformed; its hash is not `<64 lowercase hex>`. `<manifest>` is the `MANIFEST.txt` path and `<line>` is the line number.
-- `MISMATCH <file>`: a checksum mismatch; `<file>` on disk does not match its checksum.
+- `MISMATCH <file>`: a checksum mismatch; `<file>` on disk does not match its checksum. For `verify.sh` itself the message names the pinned hash in this file as well.
 - `MISSING <file>`: a missing file; `<file>` is listed in a `MANIFEST.txt` but not on disk.
 - `ERROR: No files were verified.`: no file passed verification. This message goes to standard error.
+- `NO MANIFEST covering <file>`: no `MANIFEST.txt` at or above `<file>` lists any files for it.
 - `UNLISTED <file>`: a file under a manifest's folder that no manifest lists.
 
 Checksum lines for files match `<sha256>  <file>`. `<sha256>` must be `<64 lowercase hex>`; `<file>` is the file name, relative to the folder containing `MANIFEST.txt`. Two spaces separate checksum and name. Every line whose name has no space must match `<64 lowercase hex>  <file>`. Lines whose name contains spaces are records of output hashes from a run, not files, and are skipped.
