@@ -26,3 +26,4 @@ jobs:
           (cd "$empty" && "$GITHUB_WORKSPACE/verify.sh") || status=$?
           test "$status" -eq 1
       - run: ./scripts/check_sitemap.sh
+      - run: ./tests/test_verify_tamper.sh
