@@ -1,0 +1,5 @@
+Host: macOS darwin (Apple Silicon)
+Guest OS: arm64 Ubuntu 24.04 rootfs at /tmp/hawking-rootfs/
+Guest Python: 3.12, numpy 1.26.4, scipy 1.11.4
+Emulator binary: /tmp/fuzzbuild/release/ounce-core (Interpreter/Tier-3), /tmp/fuzzbuild-njit/release/ounce-core (Tier-4)
+ounce-core build: v1.0.1, native-jit feature for Tier-4
