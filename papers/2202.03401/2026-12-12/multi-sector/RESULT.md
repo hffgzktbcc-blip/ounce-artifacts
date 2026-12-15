@@ -1,3 +1,5 @@
+> **Superseded — please read the correction first.** The figures below are the original filing and include 4 fallback rows that are not measurements. See [CORRECTION.md](CORRECTION.md) for the corrected fit and conclusion. The original text below is kept unchanged for the record.
+
 # XO-3 b (TIC 8400842) Independent Period Measurement
 
 **Paper:** Ivshina & Winn 2022 (arXiv 2202.03401)
