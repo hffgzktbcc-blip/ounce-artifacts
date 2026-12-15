@@ -1,10 +1,15 @@
 #!/bin/sh
-# Tamper regression tests for verify.sh: edits to a top-level file, a file
-# under scripts/, a file under .github/, and verify.sh itself must each make
-# ./verify.sh fail. Each case runs on a scratch copy in a temp dir; the real
-# tree is only read. Expected hashes are the real sha256 lines in this repo's
-# root MANIFEST.txt (made with sha256sum from the real files), not invented
-# values. Usage: tests/test_verify_tamper.sh [repo-root]
+# Tamper regression tests for verify.sh. Distinct tampering classes covered:
+#   1. an edited artifact file (top-level, under scripts/, under .github/)
+#   2. an edited verify.sh (caught by the hash pinned in README.md)
+#   3. a deleted artifact file
+#   4. a deleted manifest (a sub-folder one and the root one)
+#   5. an added untracked file (top-level and inside an artifact folder)
+#   6. a malformed hash in a manifest line
+# Each case runs on a scratch copy in a temp dir; the real tree is only read.
+# Expected hashes are the real sha256 lines in this repo's MANIFEST.txt files
+# (made with sha256sum from the real files), not invented values.
+# Usage: tests/test_verify_tamper.sh [repo-root]
 set -u
 passed=0
 failed=0
@@ -84,6 +89,31 @@ restore .github/workflows/verify.yml
 tamper verify.sh
 expect_fail "verify.sh edit (pinned hash in README.md)" "does not match the hash pinned in README.md"
 restore verify.sh
+
+rm "$scratch/papers/2202.03401/2026-12-09/table4.csv"
+expect_fail "deleted artifact file (papers/2202.03401/2026-12-09/table4.csv)" "MISSING ./papers/2202.03401/2026-12-09/table4.csv"
+restore papers/2202.03401/2026-12-09/table4.csv
+
+rm "$scratch/papers/2202.03401/2026-12-09/MANIFEST.txt"
+expect_fail "deleted sub-folder manifest (papers/2202.03401/2026-12-09)" "UNLISTED papers/2202.03401/2026-12-09/RECEIPT.md"
+restore papers/2202.03401/2026-12-09/MANIFEST.txt
+
+rm "$scratch/MANIFEST.txt"
+expect_fail "deleted root manifest" "NO MANIFEST covering README.md"
+restore MANIFEST.txt
+
+: > "$scratch/EXTRA.txt"
+expect_fail "added untracked top-level file (EXTRA.txt)" "UNLISTED EXTRA.txt"
+rm "$scratch/EXTRA.txt"
+
+: > "$scratch/papers/EXTRA.txt"
+expect_fail "added untracked file in an artifact folder (papers/EXTRA.txt)" "UNLISTED papers/EXTRA.txt"
+rm "$scratch/papers/EXTRA.txt"
+
+sed '1s/^[0-9a-f]*/zz/' "$scratch/probes/MANIFEST.txt" > "$scratch/probes/MANIFEST.txt.tmp" &&
+  mv "$scratch/probes/MANIFEST.txt.tmp" "$scratch/probes/MANIFEST.txt"
+expect_fail "malformed hash in a manifest line (probes/MANIFEST.txt)" "MALFORMED ./probes/MANIFEST.txt:1:"
+restore probes/MANIFEST.txt
 
 expect_pass "restored clean scratch copy"
 
