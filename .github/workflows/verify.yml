@@ -26,4 +26,8 @@ jobs:
           (cd "$empty" && "$GITHUB_WORKSPACE/verify.sh") || status=$?
           test "$status" -eq 1
       - run: ./scripts/check_sitemap.sh
+      - run: python3 -m unittest discover -s tests -p 'test_*.py'
+        env:
+          PYTHONDONTWRITEBYTECODE: "1" # a __pycache__ would be an unlisted file to verify.sh
+      - run: python3 scripts/rerun_index.py --check
       - run: ./tests/test_verify_tamper.sh
