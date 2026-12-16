@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build RERUN.md: for every archived result folder, the ounce-core commit it names and the rerun command it records.
+"""Build RERUN.md: for every archived result folder, the ounce-core commit that ran it and the rerun command it records.
 
 Rules, kept deliberately strict so nothing is guessed:
 
@@ -7,11 +7,15 @@ Rules, kept deliberately strict so nothing is guessed:
   manifests belong to the parent archive.
 - A commit is recorded only when a text file inside the folder ties a 7-40
   character hex hash to "ounce-core" on the same line. Hashes next to
-  sha256/md5, or with an ellipsis, are ignored. No commit is inferred from a
-  date, a branch, a PR number or a version tag; a folder that names none is
-  written exactly as "not rerunnable".
-- A rerun command is recorded from an explicit rerun/reproduce line, else the
-  first ounce-core command in commands.txt, else a top-level run.sh.
+  sha256/md5, or with an ellipsis, are ignored.
+- A hash introduced by "merge"/"merged"/"squash-merged" is a storage commit and
+  goes under "stored", never under "ran": it stored the receipt, it did not run
+  the check. No commit is inferred from a date, a branch, a PR number or a
+  version tag; a folder with no runner commit says exactly "not rerunnable".
+- A rerun command must rerun the result: an explicit rerun/check line, or the
+  first ounce-core command in commands.txt, or a top-level run.sh. A command
+  that only rebuilds the archived inputs (a generator verb on its line, and no
+  ounce-core in the command) is shown as "inputs" and does not count.
 
 Usage:
   python3 scripts/rerun_index.py            # write RERUN.md
@@ -29,7 +33,10 @@ TEXT_SUFFIXES = {".md", ".txt", ".json", ".sh", ".py", ".log"}
 OUNCE_CORE = r"ounce[-_ ]core(?!-[a-z])"
 HEX = r"(?<![0-9A-Za-z])([0-9a-f]{7,40})(?![0-9A-Za-z])"
 COMMIT_RE = re.compile(OUNCE_CORE + r"[^\n]{0,100}?" + HEX, re.IGNORECASE)
+# "merged at `x`", "(merge `x`)", "squash-merged as `x`": a storage commit.
+STORED_RE = re.compile(r"(?i)\b(merge[sd]?|squash(?:ed)?)\b[^\n]{0,25}$")
 LABEL_RE = re.compile(r"(?i)\b(rerun|re-run|reproduce|check, from|to verify)\b")
+GENERATOR_RE = re.compile(r"(?i)\b(generates?|regenerates?|rebuilds?|recreates?)\b")
 CODE_SPAN_RE = re.compile(r"`([^`]+)`")
 COMMAND_RE = re.compile(
     r"^(?:\$ )?(?:sudo )?(?:env\b|OUNCE_CORE=|python3?\b|bash\b|sh\b|cargo\b|ounce-core\b|\./)"
@@ -81,8 +88,7 @@ def commit_ok(hash_, window):
 
 
 def commits_in(text):
-    """Commits named next to ounce-core, in order of first appearance, no duplicates."""
-    seen = set()
+    """(hash, "ran"|"stored") pairs named next to ounce-core, in order of appearance."""
     out = []
     for match in COMMIT_RE.finditer(text):
         hash_ = match.group(1)
@@ -92,11 +98,9 @@ def commits_in(text):
             continue
         if not commit_ok(hash_, match.group(0)):
             continue
-        key = hash_.lower()
-        if key in seen:
-            continue
-        seen.add(key)
-        out.append(hash_)
+        prefix = match.group(0)[:match.start(1) - match.start(0)]
+        kind = "stored" if STORED_RE.search(prefix) else "ran"
+        out.append((hash_, kind))
     return out
 
 
@@ -109,19 +113,31 @@ def looks_like_command(line):
 
 
 def labeled_command(files):
-    """First command on a line that explicitly says how to rerun or reproduce."""
+    """First labeled command as (command, input_only), or None.
+
+    input_only means the command only rebuilds the archived inputs: the line
+    says generate/regenerate/rebuild/recreate and the command runs no emulator.
+    """
     for path in files:
         lines = read_text(path).splitlines()
         for number, line in enumerate(lines):
             if not LABEL_RE.search(line):
                 continue
+            command = None
             for span in CODE_SPAN_RE.findall(line):
                 if looks_like_command(span):
-                    return span.strip()
-            if line.rstrip().endswith(":"):
+                    command = span.strip()
+                    break
+            if not command and line.rstrip().endswith(":"):
                 for follow in lines[number + 1:number + 4]:
                     if looks_like_command(follow):
-                        return follow.strip()
+                        command = follow.strip()
+                        break
+            if command:
+                input_only = bool(GENERATOR_RE.search(line)) and not (
+                    "ounce-core" in command or "run-elf" in command
+                )
+                return command, input_only
     return None
 
 
@@ -147,55 +163,69 @@ def joined_commands(path):
     return commands
 
 
-def recorded_command(folder, files):
-    command = labeled_command(files)
-    if command:
-        return command
+def recorded_commands(folder, files):
+    """(rerun command, input-only command); each is None when not recorded."""
+    rerun = inputs = None
+    labeled = labeled_command(files)
+    if labeled:
+        command, input_only = labeled
+        if input_only:
+            inputs = command
+        else:
+            rerun = command
     commands_txt = folder / "commands.txt"
-    if commands_txt.is_file():
-        commands = joined_commands(commands_txt)
-        for command in commands:
+    if not rerun and commands_txt.is_file():
+        for command in joined_commands(commands_txt):
             if "ounce-core" in command or "run-elf" in command:
-                return command
+                rerun = command
+                break
         # A commands.txt with no ounce-core line is setup for a reference run, not a rerun.
-    run_sh = folder / "run.sh"
-    if run_sh.is_file():
-        return "./run.sh"
-    return None
+    if not rerun and (folder / "run.sh").is_file():
+        rerun = "./run.sh"
+    return rerun, inputs
 
 
-def fold_commits(commits):
+def fold_commits(pairs):
     """Drop duplicates and a short hash when a longer listed hash starts with it.
 
     The same commit is often written both short and full; keeping the longer
-    spelling is not a guess, it is the same leading hex.
+    spelling is not a guess, it is the same leading hex. Kinds are unioned.
     """
-    folded = []
-    for commit in commits:
+    folded = []  # [spelling, {kinds}]
+    for commit, kind in pairs:
         low = commit.lower()
-        for index, other in enumerate(folded):
-            other_low = other.lower()
-            if other_low == low or other_low.startswith(low):
+        for item in folded:
+            other = item[0].lower()
+            if other == low or other.startswith(low):
+                item[1].add(kind)
                 break
-            if low.startswith(other_low):
-                folded[index] = commit
+            if low.startswith(other):
+                item[0] = commit
+                item[1].add(kind)
                 break
         else:
-            folded.append(commit)
+            folded.append([commit, {kind}])
     return folded
 
 
 def entry(folder, root):
     rel = folder.relative_to(root).as_posix()
     files = record_files(folder)
-    commits = []
+    pairs = []
     for path in files:
-        commits.extend(commits_in(read_text(path)))
-    commits = fold_commits(commits)
-    command = recorded_command(folder, files)
-    commit_field = ", ".join(f"`{c}`" for c in commits) if commits else "not rerunnable"
-    rerun_field = f"`{command}`" if command else "not recorded"
-    return f"- `{rel}/` | commit: {commit_field} | rerun: {rerun_field}", bool(commits), bool(command)
+        pairs.extend(commits_in(read_text(path)))
+    folded = fold_commits(pairs)
+    ran = [commit for commit, kinds in folded if "ran" in kinds]
+    stored = [commit for commit, kinds in folded if "stored" in kinds]
+    rerun, inputs = recorded_commands(folder, files)
+
+    fields = ["ran: " + (", ".join(f"`{c}`" for c in ran) if ran else "not rerunnable")]
+    if stored:
+        fields.append("stored: " + ", ".join(f"`{c}`" for c in stored))
+    fields.append("rerun: " + (f"`{rerun}`" if rerun else "not recorded"))
+    if inputs:
+        fields.append(f"inputs: `{inputs}`")
+    return f"- `{rel}/` | " + " | ".join(fields), bool(ran), bool(rerun)
 
 
 NOTE = """\
@@ -206,15 +236,18 @@ outermost folder with its own `MANIFEST.txt`. Generated by
 `scripts/rerun_index.py` from the folders' own files: regenerate with
 `python3 scripts/rerun_index.py`, check with `--check`.
 
-- **rerunnable** - the folder names an exact `ounce-core` commit and records a rerun command.
-- **commit only** - the folder names an exact `ounce-core` commit but records no rerun command.
-- **not rerunnable** - the folder names no `ounce-core` commit; the field says exactly `not rerunnable`. No commit is guessed or backfilled from dates, branches, PR numbers or version tags, even when a rerun command is recorded.
+- **rerunnable** - the folder names an exact `ounce-core` commit that ran it and records a rerun command.
+- **commit only** - the folder names an exact `ounce-core` commit that ran it but records no rerun command.
+- **not rerunnable** - the folder names no runner commit; the field says exactly `not rerunnable`. No commit is guessed or backfilled from dates, branches, PR numbers or version tags, even when a rerun command is recorded.
 
-A commit is recorded only when a file inside the folder ties a 7-40 character
-hex hash to `ounce-core` on the same line (hashes next to `sha256`/`md5`, or
-with an ellipsis, are ignored). When several commits are listed, the folder
-names all of them, for example a before and an after build; read its README for
-which is which.
+`stored:` lists merge or squash commits that only stored the receipt; they are
+never counted as the commit that ran it. `inputs:` lists a command that only
+rebuilds the archived inputs; it is not a rerun command. Commits are recorded
+only when a file inside the folder ties a 7-40 character hex hash to
+`ounce-core` on the same line (hashes next to `sha256`/`md5`, or with an
+ellipsis, are ignored). When several runner commits are listed, the folder names
+all of them, for example a before and an after build; read its README for which
+is which.
 """
 
 
@@ -222,9 +255,9 @@ def build(root):
     lines = []
     rerunnable = commit_only = not_rerunnable = 0
     for folder in result_folders(root):
-        line, has_commit, has_command = entry(folder, root)
+        line, has_runner, has_command = entry(folder, root)
         lines.append(line)
-        if not has_commit:
+        if not has_runner:
             not_rerunnable += 1
         elif has_command:
             rerunnable += 1

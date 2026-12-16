@@ -22,7 +22,7 @@ class RerunIndexTest(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
         self.root = Path(self.tmp.name)
-        # A rerunnable result: commit and command.
+        # A rerunnable result: runner commit and command.
         make_file(
             self.root / "good/2026-01-01/README.md",
             "# Good result\n\nounce-core commit: abc1234\nRerun: `python3 -I check.py`\n",
@@ -55,6 +55,26 @@ class RerunIndexTest(unittest.TestCase):
             "upstream libfoo commit deadbeef1\n",
         )
         make_file(self.root / "unrelated/2026-01-05/MANIFEST.txt", "")
+        # A command that only rebuilds the inputs is not a rerun command.
+        make_file(
+            self.root / "input/2026-01-06/README.md",
+            "ounce-core commit: abc1234\n"
+            "Reproduce: `python3 gen_inputs.py OUT` rebuilds the inputs byte for byte.\n",
+        )
+        make_file(self.root / "input/2026-01-06/MANIFEST.txt", "")
+        # A merge commit stored the receipt; a different commit ran the check.
+        make_file(
+            self.root / "merge/2026-01-07/README.md",
+            "Receipt from ounce-core PR #1 (merged at `abc1234`). "
+            "The check ran at ounce-core `def5678`.\n",
+        )
+        make_file(self.root / "merge/2026-01-07/MANIFEST.txt", "")
+        # Only a merge commit is named: there is no runner commit.
+        make_file(
+            self.root / "mergedonly/2026-01-08/README.md",
+            "Receipt stored by ounce-core PR #2 (merge `abc1234`).\n",
+        )
+        make_file(self.root / "mergedonly/2026-01-08/MANIFEST.txt", "")
         self.text = rerun_index.build(self.root)
         self.lines = {line.split("`")[1]: line for line in self.text.splitlines() if line.startswith("- `")}
 
@@ -65,14 +85,23 @@ class RerunIndexTest(unittest.TestCase):
         folders = [p.relative_to(self.root).as_posix() for p in rerun_index.result_folders(self.root)]
         self.assertEqual(
             folders,
-            ["empty/2026-01-03", "good/2026-01-01", "none/2026-01-02", "prefix/2026-01-04", "unrelated/2026-01-05"],
+            [
+                "empty/2026-01-03",
+                "good/2026-01-01",
+                "input/2026-01-06",
+                "merge/2026-01-07",
+                "mergedonly/2026-01-08",
+                "none/2026-01-02",
+                "prefix/2026-01-04",
+                "unrelated/2026-01-05",
+            ],
         )
         self.assertEqual(len([k for k in self.lines if k.startswith("good/")]), 1)
         self.assertNotIn("good/2026-01-01/sub/", self.lines)
 
     def test_commit_and_command_are_recorded(self):
         line = self.lines["good/2026-01-01/"]
-        self.assertIn("commit: `abc1234`", line)
+        self.assertIn("ran: `abc1234`", line)
         self.assertIn("rerun: `python3 -I check.py`", line)
         self.assertNotIn("not rerunnable", line)
 
@@ -81,24 +110,41 @@ class RerunIndexTest(unittest.TestCase):
 
     def test_no_commit_is_exactly_not_rerunnable(self):
         line = self.lines["none/2026-01-02/"]
-        self.assertIn("| commit: not rerunnable |", line)
+        self.assertIn("| ran: not rerunnable |", line)
         self.assertIn("rerun: `./run.sh`", line)
 
     def test_empty_folder(self):
         line = self.lines["empty/2026-01-03/"]
-        self.assertIn("| commit: not rerunnable |", line)
+        self.assertIn("| ran: not rerunnable |", line)
         self.assertIn("rerun: not recorded", line)
 
     def test_short_hash_folds_into_longer(self):
         line = self.lines["prefix/2026-01-04/"]
-        self.assertIn("commit: `abc1234def5678`", line)
+        self.assertIn("ran: `abc1234def5678`", line)
         self.assertNotIn("`abc1234`", line)
 
     def test_unrelated_hash_is_ignored(self):
-        self.assertIn("| commit: not rerunnable |", self.lines["unrelated/2026-01-05/"])
+        self.assertIn("| ran: not rerunnable |", self.lines["unrelated/2026-01-05/"])
+
+    def test_input_only_command_is_not_a_rerun(self):
+        line = self.lines["input/2026-01-06/"]
+        self.assertIn("rerun: not recorded", line)
+        self.assertIn("inputs: `python3 gen_inputs.py OUT`", line)
+
+    def test_merge_commit_is_not_the_runner(self):
+        line = self.lines["merge/2026-01-07/"]
+        ran = line.split("| ran: ")[1].split(" |")[0]
+        self.assertEqual(ran, "`def5678`")
+        self.assertIn("stored: `abc1234`", line)
+        self.assertNotIn("abc1234", ran)
+
+    def test_merge_commit_only_is_not_rerunnable(self):
+        line = self.lines["mergedonly/2026-01-08/"]
+        self.assertIn("| ran: not rerunnable |", line)
+        self.assertIn("stored: `abc1234`", line)
 
     def test_counts_line(self):
-        self.assertIn("5 results: 1 rerunnable, 1 commit only, 3 not rerunnable.", self.text)
+        self.assertIn("8 results: 1 rerunnable, 3 commit only, 4 not rerunnable.", self.text)
 
     def test_check_mode(self):
         target = self.root / "RERUN.md"
