@@ -88,8 +88,8 @@ This repository is mostly data: logs, JSON and CSV results, figures, and `.npz` 
 | Check | Looks for | When |
 |---|---|---|
 | `verify.sh` | Any file changed, added or removed without its `MANIFEST.txt` sha256 being updated | Every push and pull request |
-| gitleaks, full history | Passwords, keys and tokens committed by mistake | Every push, pull request and weekly |
-| ClamAV | Known malware signatures in every file | Every push, pull request and weekly |
+| gitleaks, full history | Passwords, keys and tokens committed by mistake | Every push to main, every pull request and weekly |
+| ClamAV | Known malware signatures in every file | Every push to main, every pull request and weekly |
 | OpenSSF Scorecard | Repository practices such as pinned actions and branch protection | Every push to main and weekly |
 
 A green badge means these tools found nothing on the last commit they checked. It does not mean every result here is right; each folder's `RESULTS.md` says what was and was not checked.
