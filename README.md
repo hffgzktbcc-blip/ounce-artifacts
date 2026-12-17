@@ -1,5 +1,9 @@
 # ounce-artifacts
 
+[![Verify manifests](https://github.com/hffgzktbcc-blip/ounce-artifacts/actions/workflows/verify.yml/badge.svg)](https://github.com/hffgzktbcc-blip/ounce-artifacts/actions/workflows/verify.yml)
+[![Safety scans](https://github.com/hffgzktbcc-blip/ounce-artifacts/actions/workflows/trust-scan.yml/badge.svg)](https://github.com/hffgzktbcc-blip/ounce-artifacts/actions/workflows/trust-scan.yml)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/hffgzktbcc-blip/ounce-artifacts/badge)](https://scorecard.dev/viewer/?uri=github.com/hffgzktbcc-blip/ounce-artifacts)
+
 Archived logs, data, and figures associated with [ounce-core](https://github.com/hffgzktbcc-blip/ounce-core) ([website](https://hffgzktbcc-blip.github.io/ounce-core/)), kept here so the main repository stays small. Not every folder is hardware-verified emulator output; see the **[Site Map](SITEMAP.md)** or the table below for what each folder runs and whether it uses the emulator.
 
 Archived domains include:
@@ -64,6 +68,46 @@ RESULT: crates byteorder: 1 test binaries, 680 tests, run-elf matches native
 ```
 
 With no crate name the script checks every crate in its pinned table. It needs `cargo`, `rustup`, `curl` and `python3`; a missing `aarch64-unknown-linux-musl` target is added automatically.
+
+## Is this safe to open? Check it yourself
+
+This repository is mostly data: logs, JSON and CSV results, figures, and `.npz` arrays. Nothing here runs when you clone it or open a file. A few things can be run, and this section says what each one does.
+
+### What is in here
+
+| Kind of file | What it is |
+|---|---|
+| Logs, `.json`, `.csv`, `.md`, figures | Plain text and images. |
+| `.npz` | NumPy arrays of plain numbers. None holds pickled Python objects, so `numpy.load(path)` with its default `allow_pickle=False` reads them safely. |
+| `.elf` under `skeptic/` | Small 64-bit ARM Linux test programs for the ounce-core emulator. Most have their C source beside them. The rest are fuzzer-mutated copies of `primes.c`, rebuilt by `scripts/rebuild_skeptic_elfs.py`. None of them opens a network connection. Run them inside `ounce-core`, not on your own ARM machine. |
+| `verify.sh`, `scripts/`, `tests/` | Check that every file matches its `MANIFEST.txt`. They only read files and print results. |
+| Scripts inside result folders | Record how a result was made. Some download public data or need tools such as `ounce-core`; read the folder's `README.md` or `commands.txt` first. `spacetrack-sgp4/2026-12-02/spacetrack_fetch.sh` sends your own Space-Track login only to `www.space-track.org`. |
+
+### What is checked automatically
+
+| Check | Looks for | When |
+|---|---|---|
+| `verify.sh` | Any file changed, added or removed without its `MANIFEST.txt` sha256 being updated | Every push and pull request |
+| gitleaks, full history | Passwords, keys and tokens committed by mistake | Every push, pull request and weekly |
+| ClamAV | Known malware signatures in every file | Every push, pull request and weekly |
+| OpenSSF Scorecard | Repository practices such as pinned actions and branch protection | Every push to main and weekly |
+
+A green badge means these tools found nothing on the last commit they checked. It does not mean every result here is right; each folder's `RESULTS.md` says what was and was not checked.
+
+### Run the same checks yourself
+
+```bash
+git clone https://github.com/hffgzktbcc-blip/ounce-artifacts && cd ounce-artifacts
+./verify.sh                                  # every file against its MANIFEST.txt
+gitleaks git -v .                            # secrets in the whole history
+freshclam && clamscan -r --infected .        # known malware signatures
+```
+
+To look at the data without trusting anything on your machine, open it in a container with no network, read-only:
+
+```bash
+docker run --rm -it --network none --read-only -v "$PWD":/data:ro -w /data python:3.12-slim bash
+```
 
 ## Checking the hashes
 
