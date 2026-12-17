@@ -19,8 +19,8 @@ the malware scan, and to open the data in a container with no network.
 
 ## What the automated scans cover, and what they do not
 
-On every push and pull request, `verify.sh` checks every file against its manifest, gitleaks scans
-the whole git history for committed secrets, and ClamAV scans every file for known malware
-signatures. These find known problems and unlisted changes. They cannot show that a result is
+On every push and pull request, `verify.sh` checks every file against its manifest. On every push
+to main and every pull request, gitleaks scans the whole git history for committed secrets, and
+ClamAV scans every file for known malware signatures. These find known problems and unlisted changes. They cannot show that a result is
 correct, or that a program has no new kind of harmful behaviour. If anything looks wrong to you,
 please report it privately as described above, even if you are not sure it is a real problem.
