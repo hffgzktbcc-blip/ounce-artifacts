@@ -1,4 +1,5 @@
 External third-party validation runs on ounce-core a5dad958 (4 Dec 2026). sha256 of every file:
+0528d65d028cfe7d96f85575624a4d23289ddbf9e9116ea030d239f547252aae  PROVENANCE.md
 6eca15321e526026abffb044d2d1e32ad032fbac10ea4e9c5efa173aa75a9729  RESULTS.md
 4ac6eb6ee798ad385cbca8fa2098b30882a12d7d84acb8d817cf3df6a9cf526b  arm-optimized-routines/runs.log
 47b4c430d136c5340e51322d519a88a123bcc5bb4136ef61684dc243597008a4  arm-optimized-routines/summary.txt

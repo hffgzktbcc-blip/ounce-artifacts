@@ -3,6 +3,7 @@
 # reference-outputs/ holds the outputs identical to that run's hashes. SAM/BAM/CRAM outputs are omitted:
 # their @PG lines record the absolute build path, so their hashes are per run (see ci-run-47856345829.sha256).
 61659fe0c088c1f222b272c4c9e02394a2ef71820e9b4fb83bfe20755ee7cfa2  CITATION.txt
+bcd76d960a591e70eee51a72e3949685d9a8ab86998310602a7d54b99646bf7a  PROVENANCE.md
 ca9f8518ce2ec0095e24fcd2a9d443327d44f37bda723b4ac25e6d7817fbd0de  RESULTS.md
 f3809aa92c2af856c184a7f9ab6b767ec725fb9dcf0920e8860aa1c956de6574  ci-run-47856345829.sha256
 ab636b3d57d3af52bea17ef42716177bf402742833c0ea1252e314148c6980ce  reference-outputs/back.fq

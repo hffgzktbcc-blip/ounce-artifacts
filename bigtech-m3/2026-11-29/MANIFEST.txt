@@ -1,4 +1,5 @@
 Apple M3 BigTech evidence archived from Google Drive (29 Nov 2026: libwebp, secp256k1; binaries omitted). sha256 of every file:
+89cb576d2f95948b3ad90b45a971a307b7cc4da51c6b1420bddf28d237591937  PROVENANCE.md
 c8f1e13a3919f14856b541212a3aee6dce4ed034085575cca801ec560969af8f  libwebp/README.md
 10b722cd7dbaee53c651bd745c230df72b3d0a7a5c6d6f3e9234c86646ec5b58  libwebp/host.txt
 1cb8444a4d06841791aa8c3c77adac47f044847475c406962137307ea67d3646  libwebp/ounce-core.info
