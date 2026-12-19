@@ -30,4 +30,5 @@ jobs:
         env:
           PYTHONDONTWRITEBYTECODE: "1" # a __pycache__ would be an unlisted file to verify.sh
       - run: python3 scripts/rerun_index.py --check
+      - run: python3 scripts/check_provenance.py
       - run: ./tests/test_verify_tamper.sh

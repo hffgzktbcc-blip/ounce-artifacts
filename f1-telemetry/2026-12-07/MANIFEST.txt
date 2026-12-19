@@ -2,6 +2,7 @@
 # ci-run-47859888781.log: ubuntu-24.04-arm, commit 6bb7c055 (main 45120da merged with the open sci/dev-stdout
 # Python stack, #908-#921); filtered result lines. local-vm-run.log: Mac host with that stack's binary.
 ffc76ddbd345d7173ca91e182622c6ddb0088076bda56402a7f1764c1b5d5d47  CITATION.txt
+e3045a078c395579900129a7d53abeffc65b4405a582a3f4debc23b9d16d0739  PROVENANCE.md
 35b1ebe493647f542f4378762686d43696ce4ebb55e177acb9f77466b63bca13  car.csv
 f7c425bedfa660a4014a62af59d4d44a1b25287a4026ef813c4a96ebf880284d  ci-run-47859888781.log
 c1e7e918dafae3f10856dba5599f08e2f7b0a24d5e6b610abff1d4718484176f  expected.txt

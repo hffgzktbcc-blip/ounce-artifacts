@@ -57,12 +57,17 @@ def result_folders(root):
 
 
 def record_files(folder):
-    """Text files whose contents can name a commit or a command, sorted by path."""
+    """Text files whose contents can name a commit or a command, sorted by path.
+
+    PROVENANCE.md is excluded: it is the structured record checked by
+    scripts/check_provenance.py, not new prose evidence, and must not feed back
+    into this index.
+    """
     files = []
     for dirpath, dirnames, filenames in os.walk(folder):
         dirnames[:] = sorted(d for d in dirnames if not d.startswith("."))
         for name in sorted(filenames):
-            if name == "MANIFEST.txt" or name.endswith("MANIFEST.txt"):
+            if name in ("MANIFEST.txt", "PROVENANCE.md") or name.endswith("MANIFEST.txt"):
                 continue
             if Path(name).suffix.lower() in TEXT_SUFFIXES:
                 files.append(Path(dirpath) / name)
