@@ -68,7 +68,8 @@ def check_links(root, files):
             continue
         try:
             text = source.read_text(encoding="utf-8")
-        except OSError:
+        except OSError as exc:
+            broken.append("BROKEN {}: cannot read ({})".format(name, exc))
             continue
         for target in iter_targets(text):
             target = re.split(r"[?#]", target, maxsplit=1)[0]
