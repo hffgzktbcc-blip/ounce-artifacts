@@ -15,7 +15,9 @@ just the parent process.
 Exit 0 alone is not a pass. When the receipt folder has an output.txt, the
 command's stdout must match it byte for byte: PASS means exit 0 and a match,
 FAIL means a difference. A receipt with no recorded output is reported RAN
-(exit 0, nothing to compare), never PASS.
+(exit 0, nothing to compare), never PASS. stdout and stderr are captured
+separately: output.txt holds stdout only, so stderr noise never fails a good
+rerun; stderr is used only for the failure detail.
 
 Usage:
   python3 scripts/cold_rerun.py                      # every rerunnable receipt
@@ -106,17 +108,19 @@ def run(folder, command, timeout):
         env=clean_env(),
         stdin=subprocess.DEVNULL,
         stdout=subprocess.PIPE,
-        stderr=subprocess.STDOUT,
+        stderr=subprocess.PIPE,
         start_new_session=True,
     )
     try:
-        output, _ = process.communicate(timeout=timeout)
+        output, errors = process.communicate(timeout=timeout)
     except subprocess.TimeoutExpired:
         os.killpg(process.pid, signal.SIGKILL)
         process.communicate()
         return "FAIL", f"timed out after {timeout}s"
     if process.returncode != 0:
-        detail = last_line(output.decode("utf-8", "replace"))
+        detail = last_line(errors.decode("utf-8", "replace")) or last_line(
+            output.decode("utf-8", "replace")
+        )
         reason = f"exit {process.returncode}"
         return "FAIL", f"{reason}: {detail}" if detail else reason
     recorded = folder / "output.txt"

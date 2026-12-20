@@ -65,11 +65,18 @@ class ColdRerunTest(unittest.TestCase):
             "#!/bin/sh\nprintf 'drifted output\\n'\n",
             output="recorded output\n",
         )
+        self.noisy = make_receipt(
+            self.root,
+            "noisy/2026-01-01",
+            "ounce-core commit: abc1234\nRerun: `./run.sh`\n",
+            "#!/bin/sh\nprintf 'recorded output\\n'\nprintf 'warning: something on stderr\\n' >&2\n",
+            output="recorded output\n",
+        )
         self.bad = make_receipt(
             self.root,
             "bad/2026-01-01",
             "ounce-core commit: abc1234\nRerun: `./run.sh`\n",
-            "#!/bin/sh\nexit 3\n",
+            "#!/bin/sh\nprintf 'fatal: disk on fire\\n' >&2\nprintf 'some stdout\\n'\nexit 3\n",
         )
         # A recorded command, but no runner commit: not rerunnable.
         make_receipt(
@@ -134,11 +141,19 @@ class ColdRerunTest(unittest.TestCase):
         self.assertIn("FAIL wrong/2026-01-01", out)
         self.assertIn("output differs from output.txt", out)
 
+    def test_stderr_noise_does_not_turn_a_matching_run_into_a_failure(self):
+        status, out, _err = self.run_main(["--only", "noisy/2026-01-01"])
+        self.assertEqual(status, 0, out)
+        self.assertIn("PASS noisy/2026-01-01", out)
+        self.assertIn("output matches output.txt", out)
+
     def test_gate_fails_on_a_failing_receipt(self):
         status, out, _err = self.run_main(["--only", "bad/2026-01-01"])
         self.assertEqual(status, 1)
         self.assertIn("FAIL bad/2026-01-01", out)
         self.assertIn("exit 3", out)
+        # The detail comes from stderr, not from whatever stdout printed after it.
+        self.assertIn("fatal: disk on fire", out)
 
     def test_only_refuses_a_folder_not_marked_rerunnable(self):
         status, _out, err = self.run_main(["--only", "none/2026-01-02"])
