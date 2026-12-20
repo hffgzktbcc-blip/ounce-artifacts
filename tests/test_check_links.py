@@ -32,8 +32,10 @@ class IterTargetsTest(unittest.TestCase):
         self.assertEqual(self.targets(text), ["real.md"])
 
     def test_forward_reference(self):
-        text = "[a][ref]\n\n[ref]: real.md\n"
-        self.assertEqual(self.targets(text), ["real.md"])
+        # definitions are collected before any link is yielded, so a link may
+        # use a ref whose definition appears later in the file
+        text = "[a][ref] and [b][ref]\n\n[ref]: real.md\n"
+        self.assertEqual(self.targets(text), ["real.md", "real.md"])
 
     def test_collapsed_reference(self):
         text = "[real.md][]\n\n[real.md]: real.md\n"
@@ -118,6 +120,20 @@ class CheckLinksTest(unittest.TestCase):
         checked, broken = self.run_check(root, ["a.md", "link.md"])
         self.assertEqual(checked, 1)
         self.assertEqual(broken, [])
+
+    def test_unreadable_source_broken(self):
+        # a markdown file that fails to read (OSError) is reported as BROKEN
+        # instead of skipped silently, so check_links (and thus main) fails
+        root = self.make_tree({"a.md": "[b](b.md)"})
+        source = root / "a.md"
+        source.chmod(0o000)
+        try:
+            checked, broken = self.run_check(root, ["a.md"])
+        finally:
+            source.chmod(0o644)
+        self.assertEqual(checked, 0)
+        self.assertEqual(len(broken), 1)
+        self.assertTrue(broken[0].startswith("BROKEN a.md: cannot read"))
 
 
 if __name__ == "__main__":

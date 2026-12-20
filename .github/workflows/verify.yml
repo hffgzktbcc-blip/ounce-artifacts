@@ -20,7 +20,6 @@ jobs:
           manifest=$(find "$archive" -name MANIFEST.txt -print -quit)
           touch "$(dirname "$manifest")/unlisted"
           if (cd "$archive" && ./verify.sh); then exit 1; fi
-
           empty=$(mktemp -d)
           status=0
           (cd "$empty" && "$GITHUB_WORKSPACE/verify.sh") || status=$?
