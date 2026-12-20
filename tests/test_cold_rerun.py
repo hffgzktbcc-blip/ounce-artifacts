@@ -26,13 +26,18 @@ def make_file(path, text=""):
     path.write_text(text, encoding="utf-8")
 
 
-def make_receipt(root, folder, readme, run_sh):
-    """One receipt: README.md names the record, run.sh is what the rerun runs."""
+def make_receipt(root, folder, readme, run_sh, output=None):
+    """One receipt: README.md names the record, run.sh is what the rerun runs.
+
+    output, when given, is the folder's recorded output.txt.
+    """
     path = root / folder
     make_file(path / "README.md", readme)
     make_file(path / "MANIFEST.txt", "")
     make_file(path / "run.sh", run_sh)
     (path / "run.sh").chmod(0o755)
+    if output is not None:
+        make_file(path / "output.txt", output)
     return path
 
 
@@ -45,6 +50,20 @@ class ColdRerunTest(unittest.TestCase):
             "ok/2026-01-01",
             "ounce-core commit: abc1234\nRerun: `./run.sh`\n",
             "#!/bin/sh\npwd > ran-from.txt\nenv > ran-env.txt\nexit 0\n",
+        )
+        self.good = make_receipt(
+            self.root,
+            "good/2026-01-01",
+            "ounce-core commit: abc1234\nRerun: `./run.sh`\n",
+            "#!/bin/sh\nprintf 'recorded output\\n'\n",
+            output="recorded output\n",
+        )
+        self.wrong = make_receipt(
+            self.root,
+            "wrong/2026-01-01",
+            "ounce-core commit: abc1234\nRerun: `./run.sh`\n",
+            "#!/bin/sh\nprintf 'drifted output\\n'\n",
+            output="recorded output\n",
         )
         self.bad = make_receipt(
             self.root,
@@ -79,20 +98,41 @@ class ColdRerunTest(unittest.TestCase):
 
     def test_run_executes_in_the_receipt_folder_without_credentials(self):
         with mock.patch.dict(
-            os.environ, {"GITHUB_TOKEN": "ghs_secret", "SOME_API_KEY": "secret"}
+            os.environ,
+            {
+                "GITHUB_TOKEN": "ghs_secret",
+                "SOME_API_KEY": "secret",
+                "AWS_ACCESS_KEY_ID": "aws_secret",
+                "SSH_AUTH_SOCK": "/tmp/agent.sock",
+            },
         ):
             status, out, _err = self.run_main(["--only", "ok/2026-01-01/"])
         self.assertEqual(status, 0, out)
-        self.assertIn("PASS ok/2026-01-01", out)
+        # No recorded output to compare with: honest, it only ran.
+        self.assertIn("RAN ok/2026-01-01", out)
         # The tool resolves --root, and on macOS the temp dir is under /private.
         self.assertEqual(
             (self.ok / "ran-from.txt").read_text(encoding="utf-8").strip(),
             str(self.ok.resolve()),
         )
         env = (self.ok / "ran-env.txt").read_text(encoding="utf-8")
-        self.assertNotIn("GITHUB_TOKEN", env)
+        for name in ("GITHUB_TOKEN", "SOME_API_KEY", "AWS_ACCESS_KEY_ID", "SSH_AUTH_SOCK"):
+            self.assertNotIn(name, env)
         self.assertNotIn("ghs_secret", env)
-        self.assertNotIn("SOME_API_KEY", env)
+        self.assertIn("PATH=", env)
+        self.assertIn("HOME=", env)
+
+    def test_matching_recorded_output_is_a_pass(self):
+        status, out, _err = self.run_main(["--only", "good/2026-01-01"])
+        self.assertEqual(status, 0, out)
+        self.assertIn("PASS good/2026-01-01", out)
+        self.assertIn("output matches output.txt", out)
+
+    def test_gate_fails_when_output_differs_from_the_recorded_one(self):
+        status, out, _err = self.run_main(["--only", "wrong/2026-01-01"])
+        self.assertEqual(status, 1, out)
+        self.assertIn("FAIL wrong/2026-01-01", out)
+        self.assertIn("output differs from output.txt", out)
 
     def test_gate_fails_on_a_failing_receipt(self):
         status, out, _err = self.run_main(["--only", "bad/2026-01-01"])

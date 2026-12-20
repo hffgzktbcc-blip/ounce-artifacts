@@ -6,10 +6,16 @@ index marks it rerunnable (it names a runner commit and records a command),
 and only with the exact command the index records. A folder that is not
 marked rerunnable is never run, even with --only.
 
-Each command runs in its own receipt folder, in a copy of this environment
-with credentials removed (GITHUB_*, GH_*, *_TOKEN, *_SECRET, *_PASSWORD,
-*_API_KEY), and in its own process group, so a timeout kills the whole group
-and not just the parent process.
+Each command runs in its own receipt folder, in a small environment built
+from a keep list (PATH, HOME, LANG, TMPDIR and a few more), so credentials,
+agent sockets and the rest of this shell's state never reach a receipt. It
+runs in its own process group, so a timeout kills the whole group and not
+just the parent process.
+
+Exit 0 alone is not a pass. When the receipt folder has an output.txt, the
+command's stdout must match it byte for byte: PASS means exit 0 and a match,
+FAIL means a difference. A receipt with no recorded output is reported RAN
+(exit 0, nothing to compare), never PASS.
 
 Usage:
   python3 scripts/cold_rerun.py                      # every rerunnable receipt
@@ -35,8 +41,21 @@ LINE_RE = re.compile(
 )
 PLACEHOLDER_RE = re.compile(r"<[^<>]*>")
 DEFAULT_TIMEOUT = 600
-SECRET_PREFIXES = ("GITHUB_", "GH_")
-SECRET_SUFFIXES = ("_TOKEN", "_SECRET", "_PASSWORD", "_API_KEY")
+# The whole environment a receipt gets. Everything else is dropped, so a
+# removal list can never miss a new credential name.
+KEEP_ENV = (
+    "PATH",
+    "HOME",
+    "LANG",
+    "LC_ALL",
+    "LC_CTYPE",
+    "TMPDIR",
+    "TMP",
+    "TEMP",
+    "TZ",
+    "TERM",
+    "SHELL",
+)
 
 
 def parse_index(text):
@@ -58,12 +77,8 @@ def parse_index(text):
 
 
 def clean_env():
-    """This environment minus credentials the receipts must never see."""
-    env = {}
-    for key, value in os.environ.items():
-        if key.startswith(SECRET_PREFIXES) or key.endswith(SECRET_SUFFIXES):
-            continue
-        env[key] = value
+    """A small environment for the receipts: enough to run, nothing to leak."""
+    env = {key: os.environ[key] for key in KEEP_ENV if key in os.environ}
     env["PYTHONDONTWRITEBYTECODE"] = "1"  # a __pycache__ would be an unlisted file
     return env
 
@@ -78,12 +93,12 @@ def last_line(text):
 
 
 def run(folder, command, timeout):
-    """(passed, reason): passed is True, False, or None when the command was skipped."""
+    """(status, reason): PASS, FAIL, SKIPPED, or RAN when there is nothing to compare."""
     placeholder = PLACEHOLDER_RE.search(command)
     if placeholder:
-        return None, f"placeholder in the recorded command: {placeholder.group(0)}"
+        return "SKIPPED", f"placeholder in the recorded command: {placeholder.group(0)}"
     if not folder.is_dir():
-        return False, "the folder named in RERUN.md does not exist"
+        return "FAIL", "the folder named in RERUN.md does not exist"
     process = subprocess.Popen(
         command,
         shell=True,
@@ -92,7 +107,6 @@ def run(folder, command, timeout):
         stdin=subprocess.DEVNULL,
         stdout=subprocess.PIPE,
         stderr=subprocess.STDOUT,
-        text=True,
         start_new_session=True,
     )
     try:
@@ -100,12 +114,17 @@ def run(folder, command, timeout):
     except subprocess.TimeoutExpired:
         os.killpg(process.pid, signal.SIGKILL)
         process.communicate()
-        return False, f"timed out after {timeout}s"
-    if process.returncode == 0:
-        return True, "exit 0"
-    detail = last_line(output)
-    reason = f"exit {process.returncode}"
-    return False, f"{reason}: {detail}" if detail else reason
+        return "FAIL", f"timed out after {timeout}s"
+    if process.returncode != 0:
+        detail = last_line(output.decode("utf-8", "replace"))
+        reason = f"exit {process.returncode}"
+        return "FAIL", f"{reason}: {detail}" if detail else reason
+    recorded = folder / "output.txt"
+    if not recorded.is_file():
+        return "RAN", "exit 0, no recorded output to compare"
+    if output != recorded.read_bytes():
+        return "FAIL", "output differs from output.txt"
+    return "PASS", "exit 0, output matches output.txt"
 
 
 def main(argv=None):
@@ -143,14 +162,13 @@ def main(argv=None):
         return 0
     results = []
     for folder, command in entries:
-        passed, reason = run(root / folder, command, args.timeout)
-        status = "SKIPPED" if passed is None else ("PASS" if passed else "FAIL")
+        status, reason = run(root / folder, command, args.timeout)
         results.append(status)
         print(f"{status} {folder} ({reason})")
-    counts = {status: results.count(status) for status in ("PASS", "FAIL", "SKIPPED")}
+    counts = {status: results.count(status) for status in ("PASS", "FAIL", "SKIPPED", "RAN")}
     print(
         f"{len(results)} receipts: {counts['PASS']} PASS, {counts['FAIL']} FAIL, "
-        f"{counts['SKIPPED']} SKIPPED"
+        f"{counts['SKIPPED']} SKIPPED, {counts['RAN']} RAN"
     )
     return 1 if counts["FAIL"] else 0
 
