@@ -25,11 +25,7 @@ jobs:
           status=0
           (cd "$empty" && "$GITHUB_WORKSPACE/verify.sh") || status=$?
           test "$status" -eq 1
-      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
-        with:
-          python-version: '3.12'
-      - run: >-
-          python3 -m pip install --only-binary=:all: --no-deps --require-hashes -r .github/requirements-docs.txt
+
       - run: ./scripts/check_sitemap.sh
       - run: ./scripts/check_links.sh
       - run: python3 -m unittest discover -s tests -p 'test_*.py'
