@@ -53,6 +53,8 @@ Every dated folder contains a `MANIFEST.txt` with SHA-256 checksums; run `./veri
 
 ## 4. Scientific Paper Reproducibility Receipts
 
+> **Path note:** In `ounce-core`, the old `docs/paper-receipts/` directory referenced by archived files under `papers/` is now under `docs/science/` (`docs/science/paper-receipts/`). Dated receipts here keep their historical path notes unchanged.
+
 | Folder | Date | Category | Summary & Honest Verdict | Key Files | `ounce-core` Link |
 |---|---|---|---|---|---|
 | [`papers/s42496/2026-12-08/`](papers/s42496/2026-12-08/) | 2026-12-08 | Paper Check | De Leo & Pontani (2022, DOI `10.1007/s42496-022-00122-9`) Table 2: `0/4` rows pass pre-set tolerances across 48 readings (Orbit `(a)` near miss; `(b)`–`(d)` fail to close). Native Python stdlib. | [`README.md`](papers/s42496/2026-12-08/README.md), [`CLAIMS.md`](papers/s42496/2026-12-08/CLAIMS.md), [`RECEIPT.md`](papers/s42496/2026-12-08/RECEIPT.md), [`MANIFEST.txt`](papers/s42496/2026-12-08/MANIFEST.txt) | PR [`#975`](https://github.com/hffgzktbcc-blip/ounce-core/pull/975) (`1fa46d0`) |
