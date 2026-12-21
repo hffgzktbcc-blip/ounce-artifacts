@@ -12,7 +12,7 @@ Archived domains include:
 - **Big Tech & production C/Rust:** Apple M3 `libwebp` and `secp256k1`, `ARM-software/optimized-routines`, `Cyan4973/xxHash` (`5.2B+` instructions), QEMU TCG, and `crates.io` crates (`bigtech-m3/`, `external-validation/`)
 - **Silicon-level instruction & IEEE-754 fuzzing:** 1M-word random instruction fuzzing and Berkeley TestFloat 3e against Apple M2 Pro / M3 and `ubuntu-24.04-arm` hardware (`insn-fuzz/`, `ubuntu-arm-fuzz/`)
 
-Each folder has a `MANIFEST.txt` with the sha256 of every file; some also record the commands that made it and the library versions. Each result folder also carries a `PROVENANCE.md` with its runner commit, environment, hardware flag and rerun command or reason; see [RERUNNABILITY.md](RERUNNABILITY.md). Nothing here is a release; check the checksums before relying on a file.
+Each folder has a `MANIFEST.txt` with the sha256 of every file; some also record the commands that made it and the library versions. Each result folder also carries a `PROVENANCE.md` with its runner commit (or check-code pin for native/Assay checks), environment, hardware flag and rerun command or reason; see [RERUNNABILITY.md](RERUNNABILITY.md). Nothing here is a release; check the checksums before relying on a file.
 
 | Folder | What it is | Made by |
 |---|---|---|
@@ -88,7 +88,7 @@ This repository is mostly data: logs, JSON and CSV results, figures, and `.npz` 
 | Check | Looks for | When |
 |---|---|---|
 | `verify.sh` | Any file changed, added or removed without its `MANIFEST.txt` sha256 being updated | Every push and pull request |
-| `scripts/check_provenance.py` | A result folder whose `PROVENANCE.md` lacks a runner commit, environment, hardware flag or rerun command or reason (the [rerunnability invariant](RERUNNABILITY.md)) | Every push and pull request |
+| `scripts/check_provenance.py` | A result folder whose `PROVENANCE.md` lacks a runner commit (or check-code pin for native/Assay checks), environment, hardware flag or rerun command or reason (the [rerunnability invariant](RERUNNABILITY.md)) | Every push and pull request |
 | gitleaks, full history | Passwords, keys and tokens committed by mistake | Every push to main, every pull request and weekly |
 | ClamAV | Known malware signatures in every file | Every push to main, every pull request and weekly |
 | OpenSSF Scorecard | Repository practices such as pinned actions and branch protection | Every push to main and weekly |

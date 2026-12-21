@@ -1,7 +1,9 @@
 # SGP4 on real Space-Track TLEs, 2 Dec 2026
 
-Data: 407 element sets (6 satellites, 18 Nov to 1 Dec 2026) from USSPACECOM via Space-Track.org; see `CITATION.txt`.
+Data: 407 element sets (6 satellites, 18 Nov to 1 Dec 2026) from USSPACECOM via Space-Track.org; see `CITATION.txt`. Do not re-download Space-Track data; reruns read the archived `spacetrack-tles.tle` in this folder.
 Sections 1 to 4 were run by an AI coding agent on a Linux x86-64 host; section 2b ran on a GitHub Actions ubuntu-24.04-arm runner, triggered by the same agent. None of it is an independent reproduction.
+
+- **Rerun (over the archived `spacetrack-tles.tle`):** `./run.sh` (needs `ZIG` 0.17.1, `OUNCE_CORE`, `OUNCE_CORE_REPO`, and Python deps from `MANIFEST.txt`). The main section 1–4 engine runs in `MANIFEST.txt` used a build of `ounce-core` `61904a5`; section 2b on `ubuntu-24.04-arm` used `ounce-core` `0b58f11`.
 
 ## 1. Emulator: engines on real inputs (regression check, not proof)
 `ounce-core run-elf` on two aarch64-linux-musl builds of dnwrnr/sgp4 (`-O2`, and `-O3 -mcpu=apple_m1`), each on the interpreter, Tier-3 and Tier-4, reading `spacetrack-tles.tle`: all six runs exit 0 and their outputs are byte-identical (sha256 `530a725b...`, 15,059 propagated points, 0 exceptions). The engines share one decoder, so this catches regressions, not decoder errors.
