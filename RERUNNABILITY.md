@@ -33,6 +33,9 @@ with the reason, never a command that cannot be tied to a build or pinned check 
 - A command that only rebuilds the inputs is not a rerun command.
 - Every `runner-commit` and `check-pin` must already be named in the folder's
   other evidence files; `PROVENANCE.md` indexes a record, it does not create one.
+- When `check.py` is in the folder, `check-pin` must match the real SHA-256 of
+  `check.py` on disk. When `check-pin` pins an Assay check (no `check.py` in the
+  folder), it must include the backed Assay commit (7-40 hex).
 - `check-pin` without `runner-commit` is only valid when `hardware: hardware`
   (native/Assay checks that never execute inside `ounce-core`).
 - `hardware: unknown` and `environment: not recorded` are only allowed on a

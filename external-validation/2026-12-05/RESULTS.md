@@ -2,7 +2,6 @@
 
 - **`ounce-core` commit:** `bee80e4f766e58d80aa6e23a3ea33e757ccb9140` (`v0.13.1`, built with `--features native-jit` on `ubuntu-24.04-arm`)
 - **Workflow:** `differential.yml` (`runners=linux-arm`, `engines="interpreter tier3 tier4"`, `opt=O1`)
-- **Rerun (workflow dispatch at `bee80e4f766e58d80aa6e23a3ea33e757ccb9140`):** `gh workflow run differential.yml --repo hffgzktbcc-blip/ounce-core --ref bee80e4f766e58d80aa6e23a3ea33e757ccb9140 -f target=<arm-routines|xxhash|testfloat|crate-byteorder> -f runners=linux-arm -f engines="interpreter tier3 tier4" -f opt=O1`
 
 | Target | Run ID | Upstream Commit | Result | Wall Seconds | Log |
 |---|---|---|---|---|---|

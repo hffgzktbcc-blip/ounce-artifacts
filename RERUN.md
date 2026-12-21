@@ -19,7 +19,7 @@ pins (`ran: check ...`) come from an `Assay` commit or a pinned `check.py`
 SHA-256 hash on the same line. When several pins are listed, read the folder's
 README/RECEIPT for which is which.
 
-31 results: 11 rerunnable, 8 commit only, 12 not rerunnable.
+31 results: 9 rerunnable, 10 commit only, 12 not rerunnable.
 
 - `analogue-hawking/2026-12-02/` | ran: not rerunnable | rerun: not recorded
 - `analogue-hawking/2026-12-09-ounce-core/` | ran: `3759bf0` | rerun: `env -i PATH=/usr/bin OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 OPENBLAS_CORETYPE=ARMV8 PYTHONDONTWRITEBYTECODE=1 HOME=/tmp ounce-core run-elf ~/hawking-rootfs/usr/bin/python3.12 --cpu=<interpreter|tier3|tier4> --root=~/hawking-rootfs --deterministic --inherit-env --max-insns=1000000000000 -- /work/ounce_twa_small.py > out_<engine>.txt`
@@ -32,7 +32,7 @@ README/RECEIPT for which is which.
 - `bigtech-m3/2026-11-29/` | ran: `6124d860814f794be0d35e4f0d510f4ef91ab8f8`, `801536a75a714c3c2e3cc779d9e8d7b76daf6f2e` | rerun: not recorded
 - `decode-oracle/2026-12-06/` | ran: `a04a8e5029a33e304f00832eabc0777d77b8a127` | rerun: `sh -c 'cd tools/decode-oracle && cargo build --release --locked && cd ../.. && ./tools/decode-oracle/target/release/decode-oracle --sweep --seed 20261206 --count 1000000 --elf tests/linux-elf/bin/*.elf --out decode-oracle-1m-20261206.json'`
 - `external-validation/2026-12-04/` | ran: `a5dad958addc5d09c76061cf0e87c026e3f0dd9c`, `a513488` | rerun: not recorded
-- `external-validation/2026-12-05/` | ran: `bee80e4f766e58d80aa6e23a3ea33e757ccb9140` | rerun: `gh workflow run differential.yml --repo hffgzktbcc-blip/ounce-core --ref bee80e4f766e58d80aa6e23a3ea33e757ccb9140 -f target=<arm-routines|xxhash|testfloat|crate-byteorder> -f runners=linux-arm -f engines="interpreter tier3 tier4" -f opt=O1`
+- `external-validation/2026-12-05/` | ran: `bee80e4f766e58d80aa6e23a3ea33e757ccb9140` | rerun: not recorded
 - `f1-telemetry/2026-12-07/` | ran: not rerunnable | rerun: not recorded
 - `f1-telemetry/2026-12-07-openf1/` | ran: not rerunnable | rerun: not recorded
 - `genomics-tools/2026-12-07/` | ran: `ae4795a1fb2e7be054417d1189070b71542327e0` | rerun: not recorded
@@ -40,8 +40,8 @@ README/RECEIPT for which is which.
 - `papers/2202.03401/2026-12-09/` | ran: check `8ba11dc63c172681fcd254ff11aa269ae0a616c641e98dc67d84d4d12d879286` | rerun: `python3 -I check.py .`
 - `papers/2202.03401/2026-12-11/` | ran: not rerunnable | rerun: not recorded
 - `papers/2202.03401/2026-12-12/` | ran: not rerunnable | rerun: not recorded
-- `papers/2605.19850/2026-12-13/` | ran: check `d4f21b6c7fd56707d70598eb13c5d62a99dfbf1f`, `4a9df0bb11028bfd4b0bdf2e4aa36a7a149aef3107ce2379cb0516edf2ba76cb` | rerun: `sh -c 'git clone https://github.com/hffgzktbcc-blip/assay && cd assay && git checkout d4f21b6c7fd56707d70598eb13c5d62a99dfbf1f && python3 checks/paper-2605.19850/fetch_data.py && python3 checks/paper-2605.19850/check.py'`
-- `papers/2610.19328/2026-12-13/` | ran: check `03846888b3b3a3baa18cef1fffc97665416a5b5f`, `256dc8de08b9965521319bddef7b2a44b0f6a61bfdb800cf00ea2efd8b8a55d0` | rerun: `sh -c 'git clone https://github.com/hffgzktbcc-blip/assay && cd assay && git checkout 03846888b3b3a3baa18cef1fffc97665416a5b5f && python3 checks/paper-2610.19328/fetch_repo.py && python3 checks/paper-2610.19328/check.py'`
+- `papers/2605.19850/2026-12-13/` | ran: check `d4f21b6c7fd56707d70598eb13c5d62a99dfbf1f`, `8b8f71009667595d99bc889a17893c2223f2c3a9c42deaef3d5e45b99fec9b2c`, `4a9df0bb11028bfd4b0bdf2e4aa36a7a149aef3107ce2379cb0516edf2ba76cb` | rerun: `sh -c 'git clone https://github.com/hffgzktbcc-blip/assay && cd assay && git checkout d4f21b6c7fd56707d70598eb13c5d62a99dfbf1f && python3 checks/paper-2605.19850/fetch_data.py && python3 checks/paper-2605.19850/check.py'`
+- `papers/2610.19328/2026-12-13/` | ran: check `03846888b3b3a3baa18cef1fffc97665416a5b5f`, `f2450f81193ce5d8656b6261036b02078eb0ba614ce5eb0bbc170fe0fa462853`, `256dc8de08b9965521319bddef7b2a44b0f6a61bfdb800cf00ea2efd8b8a55d0` | rerun: `sh -c 'git clone https://github.com/hffgzktbcc-blip/assay && cd assay && git checkout 03846888b3b3a3baa18cef1fffc97665416a5b5f && python3 checks/paper-2610.19328/fetch_repo.py && python3 checks/paper-2610.19328/check.py'`
 - `papers/32678530/2026-12-09/` | ran: `347cd2e` | stored: `d4d6d73` | rerun: `ounce-core run-elf check.elf --cpu=tier4 --deterministic`
 - `papers/s42496/2026-12-08/` | ran: check `0409051ae1beaa2620c27e9a1671ab07100a2c2cf5675f86d61902d266a6958a` | stored: `1fa46d0` | rerun: `python3 -I check.py`
 - `probes/` | ran: `341ac42` | rerun: not recorded
@@ -49,6 +49,6 @@ README/RECEIPT for which is which.
 - `skeptic/2026-12-09/` | ran: `2d9cb4e`, `3759bf0`, `a56ab72`, `447cac5`, `39403a9`, `3bbf060`, `c69908c` | rerun: not recorded
 - `skeptic/2026-12-10-preadv2/` | ran: not rerunnable | rerun: not recorded
 - `skeptic/rebuild-2026-12-14/` | ran: not rerunnable | rerun: `python3 scripts/rebuild_skeptic_elfs.py --zig /path/to/zig-aarch64-macos-0.17.1 --check`
-- `spacetrack-sgp4/2026-12-02/` | ran: `0b58f11` | rerun: `./run.sh`
+- `spacetrack-sgp4/2026-12-02/` | ran: `61904a5`, `0b58f11` | rerun: `./run.sh`
 - `synthetic-sgp4/2026-12-02/` | ran: `3cf7df7ee38cc4f28519ad2cbe6722b0f653830a` | rerun: not recorded | inputs: `python3 gen_tles.py OUT`
-- `ubuntu-arm-fuzz/2026-12-04/` | ran: `013f94e36e12602c24c3f06b44a57ce61a544f3d` | rerun: `gh workflow run nightly-fuzz.yml --repo hffgzktbcc-blip/ounce-core --ref 013f94e36e12602c24c3f06b44a57ce61a544f3d -f runner=ubuntu-24.04-arm -f testfloat=true -f testfloat_ops=all && gh workflow run nightly-fuzz.yml --repo hffgzktbcc-blip/ounce-core --ref 013f94e36e12602c24c3f06b44a57ce61a544f3d -f runner=ubuntu-24.04-arm -f seed=20261204 -f words=1000000`
+- `ubuntu-arm-fuzz/2026-12-04/` | ran: `013f94e36e12602c24c3f06b44a57ce61a544f3d` | rerun: not recorded

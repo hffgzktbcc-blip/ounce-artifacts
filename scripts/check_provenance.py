@@ -27,7 +27,10 @@ Fail-closed rules:
 - check-pin without a runner-commit is only valid when hardware is "hardware";
 - a "not rerunnable" value must carry a real reason, not a placeholder;
 - every named runner commit and check-pin must also be named in the folder's
-  other evidence files: PROVENANCE.md indexes a record, it does not create one.
+  other evidence files: PROVENANCE.md indexes a record, it does not create one;
+- when check.py exists in the folder, check-pin must match the actual sha256
+  of check.py on disk; for an Assay check (no check.py in the folder),
+  check-pin must include a backed Assay commit (7-40 lowercase hex).
 
 Usage:
   python3 scripts/check_provenance.py            # check the repository
@@ -35,6 +38,7 @@ Usage:
 """
 
 import argparse
+import hashlib
 import re
 import sys
 from pathlib import Path
@@ -94,14 +98,23 @@ def commits_backed_by_folder(folder):
 
 
 def check_pins_backed_by_folder(folder):
-    """Check-code pins named in the folder's files other than PROVENANCE.md."""
-    found = []
+    """(all_pins, assay_commits) named in the folder's files other than PROVENANCE.md."""
+    all_pins = []
+    assay_commits = []
     for path in rerun_index.record_files(folder):
         if path.name == FILE_NAME:
             continue
-        for pin in rerun_index.check_pins_in(rerun_index.read_text(path)):
-            found.append(pin.lower())
-    return found
+        text = rerun_index.read_text(path)
+        for pin in rerun_index.check_pins_in(text):
+            all_pins.append(pin.lower())
+        for commit in rerun_index.assay_commits_in(text):
+            assay_commits.append(commit.lower())
+    return all_pins, assay_commits
+
+
+def file_sha256(path):
+    """Lowercase hex SHA-256 of a file on disk."""
+    return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
 def same_commit(a, b):
@@ -181,11 +194,31 @@ def validate(folder, fields):
                     f"runner-commit {part} is not named in any of the folder's other files"
                 )
     if pins:
-        backed_pins = check_pins_backed_by_folder(folder)
+        backed_pins, backed_assay = check_pins_backed_by_folder(folder)
         for part in pins:
             if not any(same_commit(part, other) for other in backed_pins):
                 errors.append(
                     f"check-pin {part} is not named in any of the folder's other files"
+                )
+        check_py = folder / "check.py"
+        if check_py.is_file():
+            actual_sha = file_sha256(check_py)
+            if actual_sha not in pins:
+                errors.append(
+                    f"check-pin does not match check.py sha256 on disk ({actual_sha})"
+                )
+            for part in pins:
+                if SHA256_RE.match(part) and part != actual_sha:
+                    errors.append(
+                        f"check-pin sha256 {part} does not match check.py on disk ({actual_sha})"
+                    )
+        else:
+            commit_pins = [p for p in pins if HEX_RE.match(p)]
+            if not commit_pins or not any(
+                any(same_commit(cp, ac) for ac in backed_assay) for cp in commit_pins
+            ):
+                errors.append(
+                    "Assay check-pin must include a backed Assay commit (7-40 hex)"
                 )
     return errors
 

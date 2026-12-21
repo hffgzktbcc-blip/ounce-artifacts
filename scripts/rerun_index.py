@@ -46,7 +46,7 @@ LABEL_RE = re.compile(r"(?i)\b(rerun|re-run|reproduce|check, from|to verify)\b")
 GENERATOR_RE = re.compile(r"(?i)\b(generates?|regenerates?|rebuilds?|recreates?)\b")
 CODE_SPAN_RE = re.compile(r"`([^`]+)`")
 COMMAND_RE = re.compile(
-    r"^(?:\$ )?(?:sudo )?(?:env\b|OUNCE_CORE=|python3?\b|bash\b|sh\b|cargo\b|ounce-core\b|gh\b|\./)"
+    r"^(?:\$ )?(?:sudo )?(?:env\b|OUNCE_CORE=|python3?\b|bash\b|sh\b|cargo\b|ounce-core\b|\./)"
 )
 
 
@@ -113,6 +113,20 @@ def commits_in(text):
         prefix = match.group(0)[:match.start(1) - match.start(0)]
         kind = "stored" if STORED_RE.search(prefix) else "ran"
         out.append((hash_, kind))
+    return out
+
+
+def assay_commits_in(text):
+    """Assay commits named next to Assay in order of appearance."""
+    out = []
+    for match in ASSAY_COMMIT_RE.finditer(text):
+        hash_ = match.group(1)
+        before = text[max(0, match.start(1) - 3):match.start(1)]
+        after = text[match.end(1):match.end(1) + 3]
+        if before.endswith("...") or after.startswith("..."):
+            continue
+        if commit_ok(hash_, match.group(0)):
+            out.append(hash_)
     return out
 
 

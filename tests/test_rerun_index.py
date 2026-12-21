@@ -166,13 +166,13 @@ class RerunIndexTest(unittest.TestCase):
         make_file(self.root / "native/2026-01-09/MANIFEST.txt", "")
         make_file(
             self.root / "assay/2026-01-10/README.md",
-            "Assay commit `d4f21b6`.\nRerun: `gh workflow run check.yml`\n",
+            "Assay commit `d4f21b6`.\nRerun: `python3 check.py`\n",
         )
         make_file(self.root / "assay/2026-01-10/MANIFEST.txt", "")
         text = rerun_index.build(self.root)
         lines = {line.split("`")[1]: line for line in text.splitlines() if line.startswith("- `")}
         self.assertIn(f"ran: check `{sha}` | rerun: `python3 -I check.py`", lines["native/2026-01-09/"])
-        self.assertIn("ran: check `d4f21b6` | rerun: `gh workflow run check.yml`", lines["assay/2026-01-10/"])
+        self.assertIn("ran: check `d4f21b6` | rerun: `python3 check.py`", lines["assay/2026-01-10/"])
         self.assertIn("10 results: 3 rerunnable, 3 commit only, 4 not rerunnable.", text)
 
 

@@ -155,7 +155,10 @@ class ProvenanceTest(unittest.TestCase):
         self.assertEqual(self.errors(), [])
 
     def test_native_check_with_check_pin_sha256_passes(self):
-        sha = "a" * 64
+        import hashlib
+        body = "print('ok')\n"
+        sha = hashlib.sha256(body.encode("utf-8")).hexdigest()
+        write(self.root / "result/2026-01-01/check.py", body)
         write(self.root / "result/2026-01-01/RECEIPT.md", f"- `check.py` SHA-256: `{sha}`\n")
         write(
             self.root / "result/2026-01-01/PROVENANCE.md",
@@ -166,6 +169,22 @@ class ProvenanceTest(unittest.TestCase):
             "rerun: python3 -I check.py\n",
         )
         self.assertEqual(self.errors(), [])
+
+    def test_tampered_check_py_fails_even_if_text_matches(self):
+        import hashlib
+        real = "print('ok')\n"
+        fake_sha = hashlib.sha256(real.encode("utf-8")).hexdigest()
+        write(self.root / "result/2026-01-01/check.py", "print('tampered')\n")
+        write(self.root / "result/2026-01-01/RECEIPT.md", f"- `check.py` SHA-256: `{fake_sha}`\n")
+        write(
+            self.root / "result/2026-01-01/PROVENANCE.md",
+            "runner-commit: not recorded\n"
+            f"check-pin: {fake_sha}\n"
+            "environment: macOS arm64, Python 3.9.6\n"
+            "hardware: hardware\n"
+            "rerun: python3 -I check.py\n",
+        )
+        self.assert_error("does not match check.py sha256 on disk")
 
     def test_assay_check_with_check_pin_commit_passes(self):
         write(
@@ -182,6 +201,22 @@ class ProvenanceTest(unittest.TestCase):
         )
         self.assertEqual(self.errors(), [])
 
+    def test_assay_check_without_assay_commit_fails(self):
+        sha = "a1b2c3d4" * 8
+        write(
+            self.root / "result/2026-01-01/README.md",
+            f"Assay check; `check.py` SHA-256: `{sha}`.\n",
+        )
+        write(
+            self.root / "result/2026-01-01/PROVENANCE.md",
+            "runner-commit: not recorded\n"
+            f"check-pin: {sha}\n"
+            "environment: macOS arm64, Python 3.14.7\n"
+            "hardware: hardware\n"
+            "rerun: python3 check.py\n",
+        )
+        self.assert_error("Assay check-pin must include a backed Assay commit")
+
     def test_unbacked_check_pin_fails(self):
         sha = "b" * 64
         write(
@@ -195,7 +230,10 @@ class ProvenanceTest(unittest.TestCase):
         self.assert_error("not named in any of the folder's other files")
 
     def test_check_pin_without_runner_commit_rejects_emulated(self):
-        sha = "a" * 64
+        body = "print('ok')\n"
+        import hashlib
+        sha = hashlib.sha256(body.encode("utf-8")).hexdigest()
+        write(self.root / "result/2026-01-01/check.py", body)
         write(self.root / "result/2026-01-01/RECEIPT.md", f"- `check.py` SHA-256: `{sha}`\n")
         write(
             self.root / "result/2026-01-01/PROVENANCE.md",

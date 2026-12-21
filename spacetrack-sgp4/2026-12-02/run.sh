@@ -4,7 +4,7 @@
 #
 # Required:
 #   ZIG=/path/to/zig-0.17.1
-#   OUNCE_CORE=/path/to/ounce-core   (release build with --features native-jit at 0b58f11)
+#   OUNCE_CORE=/path/to/ounce-core   (release build with --features native-jit; 61904a5 for local runs, 0b58f11 for ARM run)
 #   OUNCE_CORE_REPO=/path/to/ounce-core-checkout (for docs/verify/bigtech/sgp4_drv.cpp and scripts/verify/sgp4_ulp.py)
 set -euo pipefail
 
@@ -29,7 +29,7 @@ sha256() {
 
 ZIG=${ZIG:?set ZIG to a Zig 0.17.1 binary}
 OC=${OUNCE_CORE:?set OUNCE_CORE to an ounce-core binary built with --features native-jit}
-OC_REPO=${OUNCE_CORE_REPO:?set OUNCE_CORE_REPO to an ounce-core checkout at 0b58f11}
+OC_REPO=${OUNCE_CORE_REPO:?set OUNCE_CORE_REPO to an ounce-core checkout (61904a5 or 0b58f11)}
 "$ZIG" version | grep -qx '0.17.1' || { echo "ZIG must be 0.17.1" >&2; exit 2; }
 [ -x "$OC" ] || { echo "ounce-core not executable at $OC" >&2; exit 2; }
 [ -f "$OC_REPO/docs/verify/bigtech/sgp4_drv.cpp" ] || { echo "missing sgp4_drv.cpp in $OC_REPO" >&2; exit 2; }
@@ -71,4 +71,4 @@ fi
 
 python3 "$HERE/cross_vallado.py" "$TLE" "$GUEST" > "$WORK/cross_vallado.txt"
 python3 "$HERE/residuals.py" "$TLE" "$WORK/residuals" > "$WORK/residuals_summary.txt"
-echo "OK: all 6 engine runs matched $EXPECTED_OUT_SHA256 and cross-checks completed in $WORK"
+echo "completed: 6 engine runs matched $EXPECTED_OUT_SHA256; cross_vallado.py and residuals.py wrote outputs to $WORK (cross-check outputs not compared with archived files)"
