@@ -17,6 +17,8 @@ cd tools/decode-oracle && cargo build --release --locked && cd ../..
 
 The 19 ELFs are every `tests/linux-elf/bin/*.elf` at that commit. Exit status 0 (`"failed": false`).
 
+- **Rerun (from the `ounce-core` root at `a04a8e5029a33e304f00832eabc0777d77b8a127`):** `sh -c 'cd tools/decode-oracle && cargo build --release --locked && cd ../.. && ./tools/decode-oracle/target/release/decode-oracle --sweep --seed 20261206 --count 1000000 --elf tests/linux-elf/bin/*.elf --out decode-oracle-1m-20261206.json'`
+
 ## Random words (1,000,000)
 
 | Tier A bucket | Words |

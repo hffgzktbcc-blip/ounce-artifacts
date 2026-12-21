@@ -1,17 +1,21 @@
 #!/usr/bin/env python3
-"""Build RERUN.md: for every archived result folder, the ounce-core commit that ran it and the rerun command it records.
+"""Build RERUN.md: for every archived result folder, the runner/check pin that ran it and the rerun command it records.
 
 Rules, kept deliberately strict so nothing is guessed:
 
 - A result folder is the outermost folder with its own MANIFEST.txt; nested
   manifests belong to the parent archive.
-- A commit is recorded only when a text file inside the folder ties a 7-40
-  character hex hash to "ounce-core" on the same line. Hashes next to
+- A runner commit is recorded only when a text file inside the folder ties a
+  7-40 character hex hash to "ounce-core" on the same line. Hashes next to
   sha256/md5, or with an ellipsis, are ignored.
+- For native/Assay checks with no ounce-core commit, a check-code pin is
+  recorded when a text file inside the folder ties a 7-40 hex commit to "Assay"
+  on the same line or pins `check.py` with a 64-character SHA-256 hash.
 - A hash introduced by "merge"/"merged"/"squash-merged" is a storage commit and
   goes under "stored", never under "ran": it stored the receipt, it did not run
   the check. No commit is inferred from a date, a branch, a PR number or a
-  version tag; a folder with no runner commit says exactly "not rerunnable".
+  version tag; a folder with no runner commit or check pin says exactly
+  "not rerunnable".
 - A rerun command must rerun the result: an explicit rerun/check line, or the
   first ounce-core command in commands.txt, or a top-level run.sh. A command
   that only rebuilds the archived inputs (a generator verb on its line, and no
@@ -32,14 +36,17 @@ TEXT_SUFFIXES = {".md", ".txt", ".json", ".sh", ".py", ".log"}
 # Not inside a longer name such as analogue-hawking/2026-12-13-ounce-core-science.
 OUNCE_CORE = r"ounce[-_ ]core(?!-[a-z])"
 HEX = r"(?<![0-9A-Za-z])([0-9a-f]{7,40})(?![0-9A-Za-z])"
+SHA256_HEX = r"(?<![0-9A-Za-z])([0-9a-f]{64})(?![0-9A-Za-z])"
 COMMIT_RE = re.compile(OUNCE_CORE + r"[^\n]{0,100}?" + HEX, re.IGNORECASE)
+ASSAY_COMMIT_RE = re.compile(r"\bAssay\b[^\n]{0,60}?" + HEX, re.IGNORECASE)
+CHECK_SHA256_RE = re.compile(r"`check\.py`[^\n]{0,40}?" + SHA256_HEX)
 # "merged at `x`", "(merge `x`)", "squash-merged as `x`": a storage commit.
 STORED_RE = re.compile(r"(?i)\b(merge[sd]?|squash(?:ed)?)\b[^\n]{0,25}$")
 LABEL_RE = re.compile(r"(?i)\b(rerun|re-run|reproduce|check, from|to verify)\b")
 GENERATOR_RE = re.compile(r"(?i)\b(generates?|regenerates?|rebuilds?|recreates?)\b")
 CODE_SPAN_RE = re.compile(r"`([^`]+)`")
 COMMAND_RE = re.compile(
-    r"^(?:\$ )?(?:sudo )?(?:env\b|OUNCE_CORE=|python3?\b|bash\b|sh\b|cargo\b|ounce-core\b|\./)"
+    r"^(?:\$ )?(?:sudo )?(?:env\b|OUNCE_CORE=|python3?\b|bash\b|sh\b|cargo\b|ounce-core\b|gh\b|\./)"
 )
 
 
@@ -107,6 +114,28 @@ def commits_in(text):
         kind = "stored" if STORED_RE.search(prefix) else "ran"
         out.append((hash_, kind))
     return out
+
+
+def check_pins_in(text):
+    """Check-code pins (Assay commit or `check.py` sha256) in order of appearance."""
+    found = []
+    for match in ASSAY_COMMIT_RE.finditer(text):
+        hash_ = match.group(1)
+        before = text[max(0, match.start(1) - 3):match.start(1)]
+        after = text[match.end(1):match.end(1) + 3]
+        if before.endswith("...") or after.startswith("..."):
+            continue
+        if commit_ok(hash_, match.group(0)):
+            found.append((match.start(1), hash_))
+    for match in CHECK_SHA256_RE.finditer(text):
+        hash_ = match.group(1)
+        before = text[max(0, match.start(1) - 3):match.start(1)]
+        after = text[match.end(1):match.end(1) + 3]
+        if before.endswith("...") or after.startswith("..."):
+            continue
+        found.append((match.start(1), hash_))
+    found.sort(key=lambda item: item[0])
+    return [pin for _pos, pin in found]
 
 
 def looks_like_command(line):
@@ -217,20 +246,30 @@ def entry(folder, root):
     rel = folder.relative_to(root).as_posix()
     files = record_files(folder)
     pairs = []
+    pin_pairs = []
     for path in files:
-        pairs.extend(commits_in(read_text(path)))
+        text = read_text(path)
+        pairs.extend(commits_in(text))
+        pin_pairs.extend((pin, "pin") for pin in check_pins_in(text))
     folded = fold_commits(pairs)
     ran = [commit for commit, kinds in folded if "ran" in kinds]
     stored = [commit for commit, kinds in folded if "stored" in kinds]
+    check_pins = [pin for pin, _kinds in fold_commits(pin_pairs)]
     rerun, inputs = recorded_commands(folder, files)
 
-    fields = ["ran: " + (", ".join(f"`{c}`" for c in ran) if ran else "not rerunnable")]
+    if ran:
+        ran_field = "ran: " + ", ".join(f"`{c}`" for c in ran)
+    elif check_pins:
+        ran_field = "ran: check " + ", ".join(f"`{p}`" for p in check_pins)
+    else:
+        ran_field = "ran: not rerunnable"
+    fields = [ran_field]
     if stored:
         fields.append("stored: " + ", ".join(f"`{c}`" for c in stored))
     fields.append("rerun: " + (f"`{rerun}`" if rerun else "not recorded"))
     if inputs:
         fields.append(f"inputs: `{inputs}`")
-    return f"- `{rel}/` | " + " | ".join(fields), bool(ran), bool(rerun)
+    return f"- `{rel}/` | " + " | ".join(fields), bool(ran or check_pins), bool(rerun)
 
 
 NOTE = """\
@@ -241,18 +280,19 @@ outermost folder with its own `MANIFEST.txt`. Generated by
 `scripts/rerun_index.py` from the folders' own files: regenerate with
 `python3 scripts/rerun_index.py`, check with `--check`.
 
-- **rerunnable** - the folder names an exact `ounce-core` commit that ran it and records a rerun command.
-- **commit only** - the folder names an exact `ounce-core` commit that ran it but records no rerun command.
-- **not rerunnable** - the folder names no runner commit; the field says exactly `not rerunnable`. No commit is guessed or backfilled from dates, branches, PR numbers or version tags, even when a rerun command is recorded.
+- **rerunnable** - the folder names an exact `ounce-core` commit (or a check-code pin for a native/Assay check) and records a rerun command.
+- **commit only** - the folder names an exact `ounce-core` commit or check-code pin that ran it, but records no rerun command.
+- **not rerunnable** - the folder names neither a runner commit nor a check-code pin; the field says exactly `not rerunnable`. No commit or hash is guessed or backfilled from dates, branches, PR numbers or version tags, even when a rerun command is recorded.
 
 `stored:` lists merge or squash commits that only stored the receipt; they are
 never counted as the commit that ran it. `inputs:` lists a command that only
-rebuilds the archived inputs; it is not a rerun command. Commits are recorded
-only when a file inside the folder ties a 7-40 character hex hash to
+rebuilds the archived inputs; it is not a rerun command. Runner commits are
+recorded only when a file inside the folder ties a 7-40 character hex hash to
 `ounce-core` on the same line (hashes next to `sha256`/`md5`, or with an
-ellipsis, are ignored). When several runner commits are listed, the folder names
-all of them, for example a before and an after build; read its README for which
-is which.
+ellipsis, are ignored). For native/Assay checks without `ounce-core`, check-code
+pins (`ran: check ...`) come from an `Assay` commit or a pinned `check.py`
+SHA-256 hash on the same line. When several pins are listed, read the folder's
+README/RECEIPT for which is which.
 """
 
 

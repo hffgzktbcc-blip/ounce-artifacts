@@ -154,6 +154,59 @@ class ProvenanceTest(unittest.TestCase):
         # sub/ is not a result folder, so its missing PROVENANCE.md is not an error.
         self.assertEqual(self.errors(), [])
 
+    def test_native_check_with_check_pin_sha256_passes(self):
+        sha = "a" * 64
+        write(self.root / "result/2026-01-01/RECEIPT.md", f"- `check.py` SHA-256: `{sha}`\n")
+        write(
+            self.root / "result/2026-01-01/PROVENANCE.md",
+            "runner-commit: not recorded\n"
+            f"check-pin: {sha}\n"
+            "environment: macOS arm64, Python 3.9.6\n"
+            "hardware: hardware\n"
+            "rerun: python3 -I check.py\n",
+        )
+        self.assertEqual(self.errors(), [])
+
+    def test_assay_check_with_check_pin_commit_passes(self):
+        write(
+            self.root / "result/2026-01-01/README.md",
+            "Check code lives in Assay commit `d4f21b6`.\n",
+        )
+        write(
+            self.root / "result/2026-01-01/PROVENANCE.md",
+            "runner-commit: not recorded\n"
+            "check-pin: d4f21b6\n"
+            "environment: macOS arm64, Python 3.14.7\n"
+            "hardware: hardware\n"
+            "rerun: python3 check.py\n",
+        )
+        self.assertEqual(self.errors(), [])
+
+    def test_unbacked_check_pin_fails(self):
+        sha = "b" * 64
+        write(
+            self.root / "result/2026-01-01/PROVENANCE.md",
+            "runner-commit: not recorded\n"
+            f"check-pin: {sha}\n"
+            "environment: macOS arm64, Python 3.9.6\n"
+            "hardware: hardware\n"
+            "rerun: python3 -I check.py\n",
+        )
+        self.assert_error("not named in any of the folder's other files")
+
+    def test_check_pin_without_runner_commit_rejects_emulated(self):
+        sha = "a" * 64
+        write(self.root / "result/2026-01-01/RECEIPT.md", f"- `check.py` SHA-256: `{sha}`\n")
+        write(
+            self.root / "result/2026-01-01/PROVENANCE.md",
+            "runner-commit: not recorded\n"
+            f"check-pin: {sha}\n"
+            "environment: macOS arm64\n"
+            "hardware: emulated\n"
+            "rerun: python3 -I check.py\n",
+        )
+        self.assert_error("check-pin without runner-commit is only allowed for hardware checks")
+
     def test_repository_is_valid(self):
         checked, errors = check_provenance.check_root(Path(__file__).resolve().parents[1])
         self.assertGreaterEqual(checked, 30)

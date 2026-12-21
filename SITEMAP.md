@@ -2,7 +2,7 @@
 
 Navigation map for every evidence folder in [`hffgzktbcc-blip/ounce-artifacts`](https://github.com/hffgzktbcc-blip/ounce-artifacts), paired with [`hffgzktbcc-blip/ounce-core`](https://github.com/hffgzktbcc-blip/ounce-core).
 
-Every dated folder contains a `MANIFEST.txt` with SHA-256 checksums; run `./verify.sh` from the repository root to verify all tracked files against their manifests. Each result's recorded `ounce-core` commit and rerun command is indexed in [`RERUN.md`](RERUN.md); `not rerunnable` means the folder names no exact commit.
+Every dated folder contains a `MANIFEST.txt` with SHA-256 checksums; run `./verify.sh` from the repository root to verify all tracked files against their manifests. Each result's recorded `ounce-core` commit (or check-code pin for native/Assay checks) and rerun command is indexed in [`RERUN.md`](RERUN.md); `not rerunnable` means the folder names neither an exact runner commit nor a check-code pin.
 
 ## Classification Legend
 

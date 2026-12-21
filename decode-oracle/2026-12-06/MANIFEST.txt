@@ -1,4 +1,4 @@
 Decode-oracle 1M sweep, 6 Dec 2026, ounce-core a04a8e50 (v1.1/decode-oracle), seed 20261206 (see RESULTS.md). sha256 of every file:
-da2fa6ccb3ba766aa326b1c0d05de1de18110862523c1847c1c67f3b58da418c  PROVENANCE.md
-7a8f9ab84f3a750f08729a37350de9743202b47e7c517aed062ad8f1d44f8501  RESULTS.md
+229b448ab90be33af2eaf5c7cbb94e2d76c2c7765e7fd025648e24815b4aa8e5  PROVENANCE.md
+8d9e5032d58cf900da361a49c9aa05888ed1778f329e4f8eff2c78d753dcfa9d  RESULTS.md
 f7e7a2398195af6059b50d6aa1b495d5335b498b768cc188992144e0db2844ac  decode-oracle-1m-20261206.json
