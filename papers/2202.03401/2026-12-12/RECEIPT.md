@@ -11,9 +11,9 @@ Data: MAST search XO-3 resolves to TIC 8400842 (the suggested TIC 185483304 retu
 ## Rerun it
 
 - Date: 2026-12-12 (archive date; the folder records no timezone).
-- Runner commit: not recorded (PROVENANCE.md: ounce-core v1.0.1 with the binary sha256 in README.md, no commit).
+- Runner commit: `3fb4908d3c963bccec738d5e5c9f84d8eb140441` (git HEAD in machine-check/MACHINE-CHECK.md: the checkout the sha256-pinned binary came from; the binary itself is pinned by sha256, not by commit. PROVENANCE.md does not record one).
 - Environment: Apple M3 with Docker arm64; Ubuntu 24.04 arm64 guest rootfs; host uv environment with astroquery, lightkurve, astropy, scipy and pandas.
-- Not rerunnable: no runner commit is recorded and the fit needs network access to MAST (PROVENANCE.md).
+- Not rerunnable as one command: the fit needs network access to MAST (PROVENANCE.md); the machine check's binary is pinned by sha256 in machine-check/MACHINE-CHECK.md.
 
 ## Limits of this check
 

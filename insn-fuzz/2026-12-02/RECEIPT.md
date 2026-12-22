@@ -12,7 +12,7 @@ The runs are the `Nightly instruction fuzz` workflow (nightly-fuzz.yml, manual r
 
 - Date: 2026-12-02 (archive date; the folder records no timezone).
 - Runner commits: `7a70d747423be02c345b4d539eafb7ac537f8ea1`, `abd1201acdedb44b515c8c80f07b9dbd2ea8d46f`, `9b15167b7219e95940d4a5105d080563ebb1808d`, `4085b46` (PROVENANCE.md).
-- Environment: ubuntu-24.04-arm (rustc 1.100.1), macos-latest Apple M2 Pro VM and the owner's Apple M3 MacBook; TestFloat-3e and SoftFloat-3e pinned by sha256 in TESTFLOAT_VS_HARDWARE.md.
+- Environment: ubuntu-24.04-arm (rustc 1.100.1 per PROVENANCE.md; no archived log shows it), macos-latest Apple M2 Pro VM and the owner's Apple M3 MacBook; TestFloat-3e and SoftFloat-3e pinned by sha256 in TESTFLOAT_VS_HARDWARE.md.
 - Not rerunnable: no single rerun command is recorded; the evidence mixes workflow runs and hand runs on different commits and hosts (PROVENANCE.md).
 
 ## Limits of this check

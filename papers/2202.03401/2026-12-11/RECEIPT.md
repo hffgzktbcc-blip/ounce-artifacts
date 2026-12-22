@@ -23,4 +23,5 @@ This compares fitted ephemerides, not raw observations: a newer fit includes new
 - Different papers use different T0 epochs and time definitions; cycle alignment handles epochs, not definition changes.
 - TTVs, underestimated errors or systematics can inflate pulls after many cycles.
 - No check of the paper's period-change claims beyond a quadratic correction: it reduced WASP-161's pull from 45 to 18 sigma but made WASP-12's and CoRoT-2's worse.
+- The independent redo (343 matched / 326 agree / 17 disagree) has no archived output in the folder; could not check it here.
 - One hand run; not independently reviewed.
