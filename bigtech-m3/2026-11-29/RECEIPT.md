@@ -19,6 +19,6 @@ The two READMEs inside the folder record the details, and summary.log is each ru
 
 - Two workloads, one Mac, one run per engine.
 - The MANIFEST header says the binaries were omitted when the evidence was archived from Google Drive.
-- The archive holds 4 of the 6 raw run directories; O2-tier3 and O3-tier4 appear only in summary.log.
+- The archive holds 4 of the 6 raw run directories; O2-tier3 and O3-tier4 appear only in run.log and summary.log, with no raw run directory.
 - The secp256k1 run is default coverage only (one build, one engine).
 - Not independently reviewed.
