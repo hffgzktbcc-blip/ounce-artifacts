@@ -1,0 +1,5 @@
+Race data: TracingInsights/2024 (MIT), commit d1543a71370d9b617b627319f8ad80b2f85dfd5e,
+Bahrain Grand Prix, race. https://github.com/TracingInsights/2024
+It is a third-party export made with FastF1 from Formula 1 live timing, not a direct download.
+No race data is stored here; data.sha256 lists the sha256 of the eight files fetched.
+Library: FastF1 3.6.1 (MIT), https://github.com/theOehrly/Fast-F1
