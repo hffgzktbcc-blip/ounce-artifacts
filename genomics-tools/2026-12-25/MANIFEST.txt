@@ -1,0 +1,5 @@
+# sha256 of every file here. RESULTS.md and the .sha256 file are what ounce-core Actions run 51759318899 produced; the outputs they hash are not stored.
+61659fe0c088c1f222b272c4c9e02394a2ef71820e9b4fb83bfe20755ee7cfa2  CITATION.txt
+d99ba366c137f6e3a19f866db2110680915a8fa2094c4f746449c11e716f1743  PROVENANCE.md
+cde40ecf2685c6ea225a1293fc345837046a3bf76f6bfa2c7f7af164a3afb7af  RESULTS.md
+f0421a1f2c983d465090bcce69f1833093a1892bd9bf5c4e5f1212cddebe4623  ci-run-51759318899.sha256
