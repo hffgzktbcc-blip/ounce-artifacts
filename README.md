@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/ounce-artifacts-banner.svg" alt="ounce-artifacts, part of the Ounce ecosystem with ounce-core and assay" width="100%"></p>
+
 # ounce-artifacts
 
 [![Verify manifests](https://github.com/hffgzktbcc-blip/ounce-artifacts/actions/workflows/verify.yml/badge.svg)](https://github.com/hffgzktbcc-blip/ounce-artifacts/actions/workflows/verify.yml)
