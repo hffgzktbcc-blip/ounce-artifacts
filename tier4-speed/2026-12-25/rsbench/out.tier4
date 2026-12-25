@@ -1,0 +1,50 @@
+================================================================================
+                    _____   _____ ____                  _     
+                   |  __ \ / ____|  _ \                | |    
+                   | |__) | (___ | |_) | ___ _ __   ___| |__  
+                   |  _  / \___ \|  _ < / _ \ '_ \ / __| '_ \ 
+                   | | \ \ ____) | |_) |  __/ | | | (__| | | |
+                   |_|  \_\_____/|____/ \___|_| |_|\___|_| |_|
+
+================================================================================
+                    Developed at Argonne National Laboratory
+                                   Version: 13
+================================================================================
+                                  INPUT SUMMARY
+================================================================================
+Simulation Method:           History Based
+Materials:                   12
+H-M Benchmark Size:          Small
+Temperature Dependence:      ON
+Total Nuclides:              68
+Avg Poles per Nuclide:       1,000
+Avg Windows per Nuclide:     100
+Particles:                   2,000
+XS Lookups per Particle:     34
+Total XS Lookups:            68,000
+Threads:                     1
+Est. Memory Usage (MB):      4.9
+================================================================================
+                                 INITIALIZATION
+================================================================================
+Loading Hoogenboom-Martin material data...
+Generating resonance distributions...
+Generating window distributions...
+Generating resonance parameter grid...
+Generating window parameter grid...
+Generating 0K l_value data...
+Initialization Complete. (0.17 seconds)
+================================================================================
+                                   SIMULATION
+================================================================================
+Beginning history based simulation...
+Simulation Complete.
+================================================================================
+                                     RESULTS
+================================================================================
+Threads:               1
+Runtime:               13.544 seconds
+Lookups:               68,000
+Lookups/s:             5,020
+Verification checksum: 238981 (WARNING - INAVALID CHECKSUM!)
+================================================================================

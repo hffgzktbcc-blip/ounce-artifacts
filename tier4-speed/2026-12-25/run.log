@@ -1,0 +1,34 @@
+old: 7517e8dec6b53e3ca56c9c37648982aa5d296d86; new: bdc3e252ebb7e61e54f686d912f31c6b2e9abf50; Linux aarch64, 3 runs each
+host: Linux aarch64; zig: 0.17.1; reference: native AArch64 Linux; work: /home/runner/work/_temp/ounce-dispatch-51739244767-1/work/xsbench
+xsbench at ba08e5221af6106252b866e50ea123c69d31a4e2; built /home/runner/work/_temp/ounce-dispatch-51739244767-1/work/xsbench/XSBench (-O3, static musl)
+native rc=0 Verification checksum: 941535 (Valid)
+tier3 full rc=0 native-identical=yes time=814s Verification checksum: 941535 (Valid)
+tier4 full rc=0 native-identical=yes time=295s Verification checksum: 941535 (Valid)
+interpreter reduced (-s small -m history -t 1 -p 20000) rc=1 native-identical=yes time=107s Verification checksum: 36691 (WARNING - INVALID CHECKSUM!)
+RESULT: xsbench ba08e5221af6106252b866e50ea123c69d31a4e2: native, Tier-3 and Tier-4 exit 0 with a Valid checksum and identical output; the interpreter matches native on the reduced problem (timing lines excluded)
+xsbench old run 1: 67958 ms rc=1 output-identical=yes
+xsbench new run 1: 33344 ms rc=1 output-identical=yes
+xsbench old run 2: 68400 ms rc=1 output-identical=yes
+xsbench new run 2: 33294 ms rc=1 output-identical=yes
+xsbench old run 3: 67264 ms rc=1 output-identical=yes
+xsbench new run 3: 32950 ms rc=1 output-identical=yes
+xsbench median old 67958 ms, new 33294 ms, 51.0% less time
+xsbench old [run-elf] tier4-fallback-histogram (native=3550009986 fallback=292199289):
+xsbench new [run-elf] tier4-fallback-histogram (native=3830988929 fallback=11220346):
+host: Linux aarch64; zig: 0.17.1; reference: native AArch64 Linux; work: /home/runner/work/_temp/ounce-dispatch-51739244767-1/work/rsbench
+rsbench at 34b644787ea9af4fb188e1253da72e09bbed9989; built /home/runner/work/_temp/ounce-dispatch-51739244767-1/work/rsbench/RSBench (-O3, static musl)
+native rc=0 Verification checksum: 879693 (Valid)
+interpreter reduced (-s small -m history -t 1 -p 2000) rc=1 native-identical=yes time=63s [run-elf] engine=Interpreter instructions=1751854872 syscalls=23
+tier3 reduced (-s small -m history -t 1 -p 2000) rc=1 native-identical=yes time=63s [run-elf] engine=Tier-3 instructions=1751854667 syscalls=23
+tier4 reduced (-s small -m history -t 1 -p 2000) rc=1 native-identical=yes time=14s [run-elf] engine=Tier-4 instructions=1751854542 syscalls=23
+RESULT: rsbench 34b644787ea9af4fb188e1253da72e09bbed9989: native gives a Valid checksum on the full problem; all 3 engines match native byte for byte on the reduced problem (timing lines excluded)
+rsbench old run 1: 44551 ms rc=1 output-identical=yes
+rsbench new run 1: 13838 ms rc=1 output-identical=yes
+rsbench old run 2: 44506 ms rc=1 output-identical=yes
+rsbench new run 2: 13863 ms rc=1 output-identical=yes
+rsbench old run 3: 44494 ms rc=1 output-identical=yes
+rsbench new run 3: 13845 ms rc=1 output-identical=yes
+rsbench median old 44506 ms, new 13845 ms, 68.9% less time
+rsbench old [run-elf] tier4-fallback-histogram (native=1454030830 fallback=297823176):
+rsbench new [run-elf] tier4-fallback-histogram (native=1699179976 fallback=52674605):
+RESULT: xsbench median old 67958 ms, new 33294 ms, 51.0% less time; rsbench median old 44506 ms, new 13845 ms, 68.9% less time; output identical: yes

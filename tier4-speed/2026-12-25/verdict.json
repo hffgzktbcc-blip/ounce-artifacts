@@ -1,0 +1,14 @@
+{
+  "target": "tier4-speed",
+  "kind": "suite",
+  "runner": "Linux/ARM64",
+  "cpu": "Neoverse-N2 (0xd49)",
+  "sha": "bdc3e252ebb7e61e54f686d912f31c6b2e9abf50",
+  "engines": "interpreter tier3 tier4",
+  "opt": "O1",
+  "rc": "0",
+  "wall_seconds": "2266",
+  "verdict": "pass",
+  "result_line": "RESULT: xsbench median old 67958 ms, new 33294 ms, 51.0% less time; rsbench median old 44506 ms, new 13845 ms, 68.9% less time; output identical: yes",
+  "note": ""
+}
