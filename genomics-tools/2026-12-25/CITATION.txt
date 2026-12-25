@@ -1,0 +1,4 @@
+Reads and reference: nf-core/test-datasets (MIT), commit e5a49a97da999f18313b24727683506f89ddce37,
+data/genomics/sarscov2 (genome MT192765.1; test_1/test_2.fastq.gz). https://github.com/nf-core/test-datasets
+Tools: samtools/htslib 1.22.1 and bcftools 1.22 (Danecek et al., GigaScience 2021, doi:10.1093/gigascience/giab008);
+BWA 0.7.19 (Li and Durbin, Bioinformatics 2009, doi:10.1093/bioinformatics/btp324); seqtk 1.5 (github.com/lh3/seqtk).

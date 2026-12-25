@@ -19,7 +19,7 @@ pins (`ran: check ...`) come from an `Assay` commit or a pinned `check.py`
 SHA-256 hash on the same line. When several pins are listed, read the folder's
 README/RECEIPT for which is which.
 
-32 results: 10 rerunnable, 10 commit only, 12 not rerunnable.
+33 results: 10 rerunnable, 11 commit only, 12 not rerunnable.
 
 - `analogue-hawking/2026-12-02/` | ran: not rerunnable | rerun: not recorded
 - `analogue-hawking/2026-12-09-ounce-core/` | ran: `3759bf0` | rerun: `env -i PATH=/usr/bin OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 OPENBLAS_CORETYPE=ARMV8 PYTHONDONTWRITEBYTECODE=1 HOME=/tmp ounce-core run-elf ~/hawking-rootfs/usr/bin/python3.12 --cpu=<interpreter|tier3|tier4> --root=~/hawking-rootfs --deterministic --inherit-env --max-insns=1000000000000 -- /work/ounce_twa_small.py > out_<engine>.txt`
@@ -36,6 +36,7 @@ README/RECEIPT for which is which.
 - `f1-telemetry/2026-12-07/` | ran: not rerunnable | rerun: not recorded
 - `f1-telemetry/2026-12-07-openf1/` | ran: not rerunnable | rerun: not recorded
 - `genomics-tools/2026-12-07/` | ran: `ae4795a1fb2e7be054417d1189070b71542327e0` | rerun: not recorded
+- `genomics-tools/2026-12-25/` | ran: `b729c9a1960bffec5d86a21588db653b49a812ef` | rerun: not recorded
 - `insn-fuzz/2026-12-02/` | ran: `7a70d747423be02c345b4d539eafb7ac537f8ea1`, `abd1201acdedb44b515c8c80f07b9dbd2ea8d46f`, `9b15167b7219e95940d4a5105d080563ebb1808d`, `4085b46` | rerun: not recorded
 - `papers/2202.03401/2026-12-09/` | ran: check `8ba11dc63c172681fcd254ff11aa269ae0a616c641e98dc67d84d4d12d879286` | rerun: `python3 -I check.py .`
 - `papers/2202.03401/2026-12-11/` | ran: not rerunnable | rerun: not recorded
