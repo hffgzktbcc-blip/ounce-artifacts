@@ -1,0 +1,14 @@
+[run-elf] engine=Tier-4 instructions=1751854581 syscalls=23
+[run-elf] tier4-fallback-histogram (native=1699179976 fallback=52674605):
+  SimdDupElement: events=22996051 insns=22996051 (43.66%)
+  SimdDupScalar: events=12847739 insns=12847739 (24.39%)
+  SimdFpTwoMisc: events=9606952 insns=9606952 (18.24%)
+  SimdInsElement: events=4969894 insns=4969894 (9.44%)
+  SimdFpReduce: events=1048694 insns=1048694 (1.99%)
+  FpFixedConv: events=702743 insns=702743 (1.33%)
+  SimdFpThreeSame: events=135874 insns=135874 (0.26%)
+  SimdAcross: events=99837 insns=99837 (0.19%)
+  <cold>: events=99045 insns=99045 (0.19%)
+  FpData2: events=67967 insns=67967 (0.13%)
+  SimdPermute: events=67937 insns=67937 (0.13%)
+  SimdTwoMisc.Cnt: events=31872 insns=31872 (0.06%)

@@ -1,0 +1,17 @@
+[run-elf] engine=Tier-4 instructions=3842209275 syscalls=26
+[run-elf] tier4-fallback-histogram (native=3550009986 fallback=292199289):
+  SimdLoadStore: events=86528425 insns=86528425 (29.61%)
+  SimdLoadStoreReg: events=67153894 insns=67153894 (22.98%)
+  SimdLoadStorePair: events=52831183 insns=52831183 (18.08%)
+  SimdFpByElement: events=42111276 insns=42111276 (14.41%)
+  SimdVec2D: events=21055638 insns=21055638 (7.21%)
+  MultiplyLong: events=11296262 insns=11296262 (3.87%)
+  FpFixedConv: events=5991614 insns=5991614 (2.05%)
+  SimdDupScalar: events=1359932 insns=1359932 (0.47%)
+  SimdFpThreeSame: events=1359874 insns=1359874 (0.47%)
+  FpData2: events=679937 insns=679937 (0.23%)
+  SimdAcross: events=679937 insns=679937 (0.23%)
+  SimdPermute: events=679937 insns=679937 (0.23%)
+  SimdLoadStoreSingle: events=384174 insns=384174 (0.13%)
+  <cold>: events=84338 insns=84338 (0.03%)
+  DataProc1: events=2868 insns=2868 (0.00%)

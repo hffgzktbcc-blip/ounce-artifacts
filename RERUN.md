@@ -19,7 +19,7 @@ pins (`ran: check ...`) come from an `Assay` commit or a pinned `check.py`
 SHA-256 hash on the same line. When several pins are listed, read the folder's
 README/RECEIPT for which is which.
 
-31 results: 9 rerunnable, 10 commit only, 12 not rerunnable.
+32 results: 10 rerunnable, 10 commit only, 12 not rerunnable.
 
 - `analogue-hawking/2026-12-02/` | ran: not rerunnable | rerun: not recorded
 - `analogue-hawking/2026-12-09-ounce-core/` | ran: `3759bf0` | rerun: `env -i PATH=/usr/bin OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 OPENBLAS_CORETYPE=ARMV8 PYTHONDONTWRITEBYTECODE=1 HOME=/tmp ounce-core run-elf ~/hawking-rootfs/usr/bin/python3.12 --cpu=<interpreter|tier3|tier4> --root=~/hawking-rootfs --deterministic --inherit-env --max-insns=1000000000000 -- /work/ounce_twa_small.py > out_<engine>.txt`
@@ -51,4 +51,5 @@ README/RECEIPT for which is which.
 - `skeptic/rebuild-2026-12-14/` | ran: not rerunnable | rerun: `python3 scripts/rebuild_skeptic_elfs.py --zig /path/to/zig-aarch64-macos-0.17.1 --check`
 - `spacetrack-sgp4/2026-12-02/` | ran: `61904a5`, `0b58f11` | rerun: `./run.sh`
 - `synthetic-sgp4/2026-12-02/` | ran: `3cf7df7ee38cc4f28519ad2cbe6722b0f653830a` | rerun: not recorded | inputs: `python3 gen_tles.py OUT`
+- `tier4-speed/2026-12-25/` | ran: `bdc3e252ebb7e61e54f686d912f31c6b2e9abf50`, `7517e8dec6b53e3ca56c9c37648982aa5d296d86` | rerun: `OUNCE_CORE=target/release/ounce-core ZIG=/path/to/zig bash scripts/verify/tier4-speed.sh`
 - `ubuntu-arm-fuzz/2026-12-04/` | ran: `013f94e36e12602c24c3f06b44a57ce61a544f3d` | rerun: not recorded
