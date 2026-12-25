@@ -1,0 +1,5 @@
+Photographs: Kodak Lossless True Color Image Suite, https://r0k.us/graphics/kodak/
+Files: Silesia compression corpus, https://sun.aei.polsl.pl/~sdeor/index.php?page=silesia
+JSON: the jsonexamples/ files of https://github.com/simdjson/simdjson
+Programs: https://github.com/webmproject/libwebp, https://github.com/facebook/zstd, https://github.com/simdjson/simdjson
+No data is stored here; data.sha256 lists the sha256 of each download.

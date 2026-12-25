@@ -19,7 +19,7 @@ pins (`ran: check ...`) come from an `Assay` commit or a pinned `check.py`
 SHA-256 hash on the same line. When several pins are listed, read the folder's
 README/RECEIPT for which is which.
 
-35 results: 11 rerunnable, 12 commit only, 12 not rerunnable.
+36 results: 11 rerunnable, 13 commit only, 12 not rerunnable.
 
 - `analogue-hawking/2026-12-02/` | ran: not rerunnable | rerun: not recorded
 - `analogue-hawking/2026-12-09-ounce-core/` | ran: `3759bf0` | rerun: `env -i PATH=/usr/bin OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 OPENBLAS_CORETYPE=ARMV8 PYTHONDONTWRITEBYTECODE=1 HOME=/tmp ounce-core run-elf ~/hawking-rootfs/usr/bin/python3.12 --cpu=<interpreter|tier3|tier4> --root=~/hawking-rootfs --deterministic --inherit-env --max-insns=1000000000000 -- /work/ounce_twa_small.py > out_<engine>.txt`
@@ -39,7 +39,7 @@ README/RECEIPT for which is which.
 - `genomics-tools/2026-12-07/` | ran: `ae4795a1fb2e7be054417d1189070b71542327e0` | rerun: not recorded
 - `genomics-tools/2026-12-25/` | ran: `b729c9a1960bffec5d86a21588db653b49a812ef` | rerun: not recorded
 - `insn-fuzz/2026-12-02/` | ran: `7a70d747423be02c345b4d539eafb7ac537f8ea1`, `abd1201acdedb44b515c8c80f07b9dbd2ea8d46f`, `9b15167b7219e95940d4a5105d080563ebb1808d`, `4085b46` | rerun: not recorded
-- `outside-audit/2026-12-25/` | ran: `0d6765def6e0f019836839fa62c1a2bf5f34c116`, `bdc3e252ebb7e61e54f686d912f31c6b2e9abf50`, `760a1ae95fe228284e886daab50eb1c833e92728`, `b729c9a1960bffec5d86a21588db653b49a812ef` | rerun: `./out`
+- `outside-audit/2026-12-25/` | ran: `0d6765def6e0f019836839fa62c1a2bf5f34c116`, `bdc3e252ebb7e61e54f686d912f31c6b2e9abf50`, `760a1ae95fe228284e886daab50eb1c833e92728`, `b729c9a1960bffec5d86a21588db653b49a812ef`, `aaaaf0c4b1dc2b5d797e514fc4163d762e065666` | rerun: `./out`
 - `papers/2202.03401/2026-12-09/` | ran: check `8ba11dc63c172681fcd254ff11aa269ae0a616c641e98dc67d84d4d12d879286` | rerun: `python3 -I check.py .`
 - `papers/2202.03401/2026-12-11/` | ran: not rerunnable | rerun: not recorded
 - `papers/2202.03401/2026-12-12/` | ran: not rerunnable | rerun: not recorded
@@ -55,4 +55,5 @@ README/RECEIPT for which is which.
 - `spacetrack-sgp4/2026-12-02/` | ran: `61904a5`, `0b58f11` | rerun: `./run.sh`
 - `synthetic-sgp4/2026-12-02/` | ran: `3cf7df7ee38cc4f28519ad2cbe6722b0f653830a` | rerun: not recorded | inputs: `python3 gen_tles.py OUT`
 - `tier4-speed/2026-12-25/` | ran: `bdc3e252ebb7e61e54f686d912f31c6b2e9abf50`, `7517e8dec6b53e3ca56c9c37648982aa5d296d86` | rerun: `OUNCE_CORE=target/release/ounce-core ZIG=/path/to/zig bash scripts/verify/tier4-speed.sh`
+- `tier4-speed-real/2026-12-25/` | ran: `7517e8dec6b53e3ca56c9c37648982aa5d296d86`, `6fc4651919f0bef2f51646529b70715433b10d3a` | rerun: not recorded
 - `ubuntu-arm-fuzz/2026-12-04/` | ran: `013f94e36e12602c24c3f06b44a57ce61a544f3d` | rerun: not recorded
