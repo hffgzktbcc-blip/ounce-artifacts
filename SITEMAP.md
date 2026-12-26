@@ -55,6 +55,8 @@ Every dated folder contains a `MANIFEST.txt` with SHA-256 checksums; run `./veri
 | [`tier4-speed-real/2026-12-25/`](tier4-speed-real/2026-12-25/) | 2026-12-25 | Emulated + Hardware | Tier-4 run time on real programs and real data on Arm: 3.8% to 8.0% less than before; outputs identical. | [`RESULTS.md`](tier4-speed-real/2026-12-25/RESULTS.md) | run `51768987139` |
 | [`science-programs/2026-12-26/`](science-programs/2026-12-26/) | 2026-12-26 | Emulated + Hardware | Ubuntu science programs on real data against a native Arm run: 21 of 21 identical. Says nothing about whether the programs themselves are right. | [`RESULTS.md`](science-programs/2026-12-26/RESULTS.md) | ounce-core `4274fab` |
 | [`sve-programs/2026-12-26/`](sve-programs/2026-12-26/) | 2026-12-26 | Emulated + Hardware | Real programs built for SVE against a native run on a 128-bit Arm chip: 36 of 36 identical at 128 and 256 bits. No 256-bit chip ran it. | [`RESULTS.md`](sve-programs/2026-12-26/RESULTS.md) | ounce-core `fa61e45` |
+| [`sve-math/2026-12-26/`](sve-math/2026-12-26/) | 2026-12-26 | Emulated + Hardware | Arm's SVE maths library against a native run: 119 routines identical at 128 and 256 bits. No 256-bit chip ran it. | [`RESULTS.md`](sve-math/2026-12-26/RESULTS.md) | ounce-core `aa4cf26` |
+| [`sve-strings/2026-12-26/`](sve-strings/2026-12-26/) | 2026-12-26 | Emulated + Hardware | Arm's SVE string function tests against a native run: 22 of 22 runs identical. No 256-bit chip ran it. | [`RESULTS.md`](sve-strings/2026-12-26/RESULTS.md) | ounce-core `aa4cf26` |
 
 ---
 
