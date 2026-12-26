@@ -53,6 +53,8 @@ Every dated folder contains a `MANIFEST.txt` with SHA-256 checksums; run `./veri
 | [`tier4-speed/2026-12-25/`](tier4-speed/2026-12-25/) | 2026-12-25 | Synthetic / Superseded | Withdrawn: real `ubuntu-24.04-arm` timings (`51739244767`), but XSBench and RSBench compute on generated input. | [`RESULTS.md`](tier4-speed/2026-12-25/RESULTS.md), [`MANIFEST.txt`](tier4-speed/2026-12-25/MANIFEST.txt) | [`#1089`](https://github.com/hffgzktbcc-blip/ounce-core/issues/1089) |
 | [`outside-audit/2026-12-25/`](outside-audit/2026-12-25/) | 2026-12-25 | Emulated + Hardware | Four audit reports and two real Arm chip-run logs; found and tracked faults, some still open. | [`README.md`](outside-audit/2026-12-25/README.md), [`MANIFEST.txt`](outside-audit/2026-12-25/MANIFEST.txt) | runs `51744422863`, `51759565928` |
 | [`tier4-speed-real/2026-12-25/`](tier4-speed-real/2026-12-25/) | 2026-12-25 | Emulated + Hardware | Tier-4 run time on real programs and real data on Arm: 3.8% to 8.0% less than before; outputs identical. | [`RESULTS.md`](tier4-speed-real/2026-12-25/RESULTS.md) | run `51768987139` |
+| [`science-programs/2026-12-26/`](science-programs/2026-12-26/) | 2026-12-26 | Emulated + Hardware | Ubuntu science programs on real data against a native Arm run: 21 of 21 identical. Says nothing about whether the programs themselves are right. | [`RESULTS.md`](science-programs/2026-12-26/RESULTS.md) | ounce-core `4274fab` |
+| [`sve-programs/2026-12-26/`](sve-programs/2026-12-26/) | 2026-12-26 | Emulated + Hardware | Real programs built for SVE against a native run on a 128-bit Arm chip: 36 of 36 identical at 128 and 256 bits. No 256-bit chip ran it. | [`RESULTS.md`](sve-programs/2026-12-26/RESULTS.md) | ounce-core `fa61e45` |
 
 ---
 

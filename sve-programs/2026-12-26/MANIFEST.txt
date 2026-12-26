@@ -1,0 +1,5 @@
+# sha256 of every file here. ounce-core Actions run 51935429177, 26 December 2026.
+0c037b9734cac6f1f6715d0d7237ba4f5c7bc315c22bc8833d063c5ca378224b  CITATION.txt
+df414c6092aecb7455d1adb547f773fb69a384ec4bddd0ac5d2c64dedc590110  PROVENANCE.md
+6fd1e73b989a5574dcac62dfab9f40e4a0bd034d6fb2dee3b601718867e21f41  RESULTS.md
+01fc7df4d6cb13e4b5e21a4cf6a75bfdcfab584c18edb14406a4bdd21b10c101  ci-run-51935429177.log

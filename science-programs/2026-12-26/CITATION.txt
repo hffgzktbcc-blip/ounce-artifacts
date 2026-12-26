@@ -1,0 +1,6 @@
+Programs: Ubuntu 24.04 arm64 packages (HMMER, minimap2, samtools, seqtk, bwa, BEDTools, MAFFT, FastTree, Clustal Omega,
+MUSCLE, PhyML, Primer3, SQLite, zstd, xz, bzip2, gzip, R, NumPy, SciPy); versions are listed in RESULTS.md.
+Inputs: the HMMER tutorial files (package hmmer-examples), the human and orangutan mitochondrial genomes shipped in the
+minimap2 package, and the datasets built into R. ounce-core's scripts/verify/science_programs.sh pins the files by
+SHA-256. No input data is stored here.
+Run on ounce-core commit 4274fabbcc90f743754f5c6fcabf357a968f9324; the runner built GitHub's test merge eebbe0a, which has the same files.
