@@ -1,0 +1,574 @@
+﻿2026-12-26T11:57:59.4862755Z Current runner version: '2.338.2'
+2026-12-26T11:57:59.4893176Z ##[group]Runner Image Provisioner
+2026-12-26T11:57:59.4894093Z Hosted Compute Agent
+2026-12-26T11:57:59.4895214Z Version: 20261207.648
+2026-12-26T11:57:59.4895992Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+2026-12-26T11:57:59.4896846Z Build Date: 2026-12-07T12:11:09Z
+2026-12-26T11:57:59.4897622Z Worker ID: {2f5d7174-cf0b-488e-89c7-e8cf3b149e98}
+2026-12-26T11:57:59.4898403Z Region: eastus2
+2026-12-26T11:57:59.4899025Z Cloud: Azure
+2026-12-26T11:57:59.4899628Z ##[endgroup]
+2026-12-26T11:57:59.4901654Z ##[group]Operating System
+2026-12-26T11:57:59.4902328Z Ubuntu
+2026-12-26T11:57:59.4902968Z 24.04.5
+2026-12-26T11:57:59.4903548Z LTS
+2026-12-26T11:57:59.4904149Z ##[endgroup]
+2026-12-26T11:57:59.4905174Z ##[group]Runner Image
+2026-12-26T11:57:59.4905869Z Image: ubuntu-24.04-arm
+2026-12-26T11:57:59.4906596Z Version: 20261213.212.1
+2026-12-26T11:57:59.4908044Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24-arm64/20261213.212/images/ubuntu/Ubuntu2404-Arm64-Readme.md
+2026-12-26T11:57:59.4909823Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24-arm64%2F20261213.212
+2026-12-26T11:57:59.4910922Z ##[endgroup]
+2026-12-26T11:57:59.4912249Z ##[group]GITHUB_TOKEN Permissions
+2026-12-26T11:57:59.4915251Z Contents: read
+2026-12-26T11:57:59.4916234Z Metadata: read
+2026-12-26T11:57:59.4916830Z ##[endgroup]
+2026-12-26T11:57:59.4919777Z Secret source: Actions
+2026-12-26T11:57:59.4920920Z Cache mode: write
+2026-12-26T11:57:59.4921968Z Prepare workflow directory
+2026-12-26T11:57:59.5356960Z Prepare all required actions
+2026-12-26T11:57:59.5430536Z Getting action download info
+2026-12-26T11:57:59.8479999Z Download action repository 'actions/checkout@11d5960a326750d5838078e36cf38b85af677262' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-12-26T11:57:59.9590351Z Download action repository 'actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333' (SHA:9000827ccba6bdab643e8b6fd33ac0654aef8333)
+2026-12-26T11:58:00.2600768Z Download action repository 'actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9' (SHA:cf430e030ddbb5b0abf93d22962f4752f3646cd9)
+2026-12-26T11:58:00.4485373Z Complete job name: results
+2026-12-26T11:58:00.5642197Z ##[group]Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+2026-12-26T11:58:00.5644650Z with:
+2026-12-26T11:58:00.5645774Z   repository: hffgzktbcc-blip/ounce-core
+2026-12-26T11:58:00.5652050Z   token: ***
+2026-12-26T11:58:00.5652831Z   ssh-strict: true
+2026-12-26T11:58:00.5654489Z   ssh-user: git
+2026-12-26T11:58:00.5655369Z   persist-credentials: true
+2026-12-26T11:58:00.5656320Z   clean: true
+2026-12-26T11:58:00.5657175Z   sparse-checkout-cone-mode: true
+2026-12-26T11:58:00.5658087Z   fetch-depth: 1
+2026-12-26T11:58:00.5658997Z   fetch-tags: false
+2026-12-26T11:58:00.5659851Z   show-progress: true
+2026-12-26T11:58:00.5660679Z   lfs: false
+2026-12-26T11:58:00.5661531Z   submodules: false
+2026-12-26T11:58:00.5662376Z   set-safe-directory: true
+2026-12-26T11:58:00.5663418Z   allow-unsafe-pr-checkout: false
+2026-12-26T11:58:00.5665829Z env:
+2026-12-26T11:58:00.5667635Z   CLEAN: env -i HOME=/tmp PATH=/usr/bin:/bin LC_ALL=C.UTF-8 OPENBLAS_CORETYPE=ARMV8 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+2026-12-26T11:58:00.5669424Z   SCRIPT: tools/analogue-hawking/ounce_twa_full.py
+2026-12-26T11:58:00.5670463Z ##[endgroup]
+2026-12-26T11:58:00.6625130Z Syncing repository: hffgzktbcc-blip/ounce-core
+2026-12-26T11:58:00.6628329Z ##[group]Getting Git version info
+2026-12-26T11:58:00.6629662Z Working directory is '/home/runner/work/ounce-core/ounce-core'
+2026-12-26T11:58:00.6631810Z [command]/usr/bin/git version
+2026-12-26T11:58:00.6638712Z git version 2.56.1
+2026-12-26T11:58:00.6658853Z ##[endgroup]
+2026-12-26T11:58:00.6676608Z Temporarily overriding HOME='/home/runner/work/_temp/91610ba6-8aac-4b0b-84a0-09a5662e8db6' before making global git config changes
+2026-12-26T11:58:00.6679594Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-26T11:58:00.6682078Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/ounce-core/ounce-core
+2026-12-26T11:58:00.6737654Z Deleting the contents of '/home/runner/work/ounce-core/ounce-core'
+2026-12-26T11:58:00.6739836Z ##[group]Initializing the repository
+2026-12-26T11:58:00.6741045Z [command]/usr/bin/git init /home/runner/work/ounce-core/ounce-core
+2026-12-26T11:58:00.6848042Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-26T11:58:00.6851466Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-26T11:58:00.6853462Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-26T11:58:00.6855337Z hint: call:
+2026-12-26T11:58:00.6856725Z hint:
+2026-12-26T11:58:00.6858018Z hint: 	git config --global init.defaultBranch <name>
+2026-12-26T11:58:00.6859525Z hint:
+2026-12-26T11:58:00.6860998Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-26T11:58:00.6862865Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-26T11:58:00.6864996Z hint:
+2026-12-26T11:58:00.6866156Z hint: 	git branch -m <name>
+2026-12-26T11:58:00.6867557Z hint:
+2026-12-26T11:58:00.6869124Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-26T11:58:00.6871430Z Initialized empty Git repository in /home/runner/work/ounce-core/ounce-core/.git/
+2026-12-26T11:58:00.6876208Z [command]/usr/bin/git remote add origin https://github.com/hffgzktbcc-blip/ounce-core
+2026-12-26T11:58:00.6909844Z ##[endgroup]
+2026-12-26T11:58:00.6911824Z ##[group]Disabling automatic garbage collection
+2026-12-26T11:58:00.6913645Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-26T11:58:00.6945372Z ##[endgroup]
+2026-12-26T11:58:00.6947897Z ##[group]Setting up auth
+2026-12-26T11:58:00.6950257Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-26T11:58:00.6995368Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-26T11:58:00.7316525Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-26T11:58:00.7352965Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-26T11:58:00.7590233Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-26T11:58:00.7626080Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-26T11:58:00.7857946Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-26T11:58:00.7903556Z ##[endgroup]
+2026-12-26T11:58:00.7905350Z ##[group]Fetching the repository
+2026-12-26T11:58:00.7914214Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +02e354ea166bc04f241e6e301b1a97954f6268c9:refs/remotes/pull/1687/merge
+2026-12-26T11:58:01.5540526Z From https://github.com/hffgzktbcc-blip/ounce-core
+2026-12-26T11:58:01.5541790Z  * [new ref]         02e354ea166bc04f241e6e301b1a97954f6268c9 -> pull/1687/merge
+2026-12-26T11:58:01.5545759Z ##[endgroup]
+2026-12-26T11:58:01.5546665Z ##[group]Determining the checkout info
+2026-12-26T11:58:01.5548409Z ##[endgroup]
+2026-12-26T11:58:01.5554349Z [command]/usr/bin/git sparse-checkout disable
+2026-12-26T11:58:01.5603793Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-26T11:58:01.5638305Z ##[group]Checking out the ref
+2026-12-26T11:58:01.5641264Z [command]/usr/bin/git checkout --progress --force refs/remotes/pull/1687/merge
+2026-12-26T11:58:01.6860504Z Note: switching to 'refs/remotes/pull/1687/merge'.
+2026-12-26T11:58:01.6861794Z 
+2026-12-26T11:58:01.6863417Z You are in 'detached HEAD' state. You can look around, make experimental
+2026-12-26T11:58:01.6864554Z changes and commit them, and you can discard any commits you make in this
+2026-12-26T11:58:01.6865586Z state without impacting any branches by switching back to a branch.
+2026-12-26T11:58:01.6865985Z 
+2026-12-26T11:58:01.6866339Z If you want to create a new branch to retain commits you create, you may
+2026-12-26T11:58:01.6867103Z do so (now or later) by using -c with the switch command. Example:
+2026-12-26T11:58:01.6867582Z 
+2026-12-26T11:58:01.6867810Z   git switch -c <new-branch-name>
+2026-12-26T11:58:01.6868099Z 
+2026-12-26T11:58:01.6868265Z Or undo this operation with:
+2026-12-26T11:58:01.6868619Z 
+2026-12-26T11:58:01.6868779Z   git switch -
+2026-12-26T11:58:01.6869037Z 
+2026-12-26T11:58:01.6869384Z Turn off this advice by setting config variable advice.detachedHead to false
+2026-12-26T11:58:01.6869813Z 
+2026-12-26T11:58:01.6870494Z HEAD is now at 02e354e Merge d3e165658c59b35b3dccf31141b0e15520639d3a into 102011ebc64dbe48d01a8adb66a131b3e11465ae
+2026-12-26T11:58:01.6872484Z ##[endgroup]
+2026-12-26T11:58:01.6909511Z [command]/usr/bin/git log -1 --format=%H
+2026-12-26T11:58:01.6937233Z 02e354ea166bc04f241e6e301b1a97954f6268c9
+2026-12-26T11:58:01.7261099Z ##[group]Run actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+2026-12-26T11:58:01.7261999Z with:
+2026-12-26T11:58:01.7262427Z   pattern: seed2026-*
+2026-12-26T11:58:01.7262842Z   path: /home/runner/work/_temp/seed2026
+2026-12-26T11:58:01.7263351Z   merge-multiple: true
+2026-12-26T11:58:01.7263837Z   repository: hffgzktbcc-blip/ounce-core
+2026-12-26T11:58:01.7264699Z   run-id: 51940260295
+2026-12-26T11:58:01.7265302Z   skip-decompress: false
+2026-12-26T11:58:01.7265712Z   digest-mismatch: error
+2026-12-26T11:58:01.7266201Z env:
+2026-12-26T11:58:01.7266895Z   CLEAN: env -i HOME=/tmp PATH=/usr/bin:/bin LC_ALL=C.UTF-8 OPENBLAS_CORETYPE=ARMV8 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+2026-12-26T11:58:01.7267676Z   SCRIPT: tools/analogue-hawking/ounce_twa_full.py
+2026-12-26T11:58:01.7268327Z ##[endgroup]
+2026-12-26T11:58:01.9880068Z Found 36 artifact(s)
+2026-12-26T11:58:01.9881845Z Filtering artifacts by pattern 'seed2026-*'
+2026-12-26T11:58:01.9899685Z Preparing to download the following artifacts:
+2026-12-26T11:58:01.9900762Z - seed2026-horizon-1 (ID: 17910981354, Size: 477750, Expected Digest: sha256:33e50f861f68be250d7a50a1a1500c4a3a277c92b369255ee1f18bc1c84f7533)
+2026-12-26T11:58:01.9902020Z - seed2026-control_uniform-5 (ID: 17910935593, Size: 475065, Expected Digest: sha256:e1d71d47e2da084c0b1cea49ec8d12aa9e949e7eeffd80f5f9e89f545c94e301)
+2026-12-26T11:58:01.9903285Z - seed2026-control_uniform-2 (ID: 17910722442, Size: 475021, Expected Digest: sha256:8f1b2a715678826d8dfc22107fe1fa3abacd85816e6676dac872da06db094312)
+2026-12-26T11:58:01.9904997Z - seed2026-control_uniform-3 (ID: 17910592778, Size: 475068, Expected Digest: sha256:dd14e15403effe584d9437bd7e4271947b4b3cb1729af9de27dce8662953ffb9)
+2026-12-26T11:58:01.9906268Z - seed2026-control_step-3 (ID: 17910455217, Size: 475217, Expected Digest: sha256:1dd52022e286e7b1a6db5dc76b58c34de9a814d023aa50128f1d91111061096c)
+2026-12-26T11:58:01.9907583Z - seed2026-horizon-4 (ID: 17910406171, Size: 477845, Expected Digest: sha256:96cc0bca8666c1f2cf8f1abd5645ec72d77c60fef92e76223475a8a375ea4b04)
+2026-12-26T11:58:01.9908776Z - seed2026-horizon-7 (ID: 17910370823, Size: 477892, Expected Digest: sha256:d678cd94b7f3d05b9c98f4b593665300243f0c03089ef3329bdc0a1e50197ab3)
+2026-12-26T11:58:01.9909910Z - seed2026-horizon-0 (ID: 17910317576, Size: 477572, Expected Digest: sha256:d16fc4a528329076fe947d29260f88ed66080ccfb0d00c75781f42f20207d272)
+2026-12-26T11:58:01.9911175Z - seed2026-control_uniform-0 (ID: 17910281066, Size: 474985, Expected Digest: sha256:011ac5f166c6f633f6cd02201c28c3f75542d87a91ba3879c6fae1f091144b21)
+2026-12-26T11:58:01.9912324Z - seed2026-horizon-2 (ID: 17910047351, Size: 477750, Expected Digest: sha256:04ef0c0d4a96e22f5d364aa6c4f790905df8217c7403ef0053a22d39f590c6ab)
+2026-12-26T11:58:01.9914100Z - seed2026-control_step-0 (ID: 17910007065, Size: 475235, Expected Digest: sha256:8802a264a957084dbe5067a0f7256ffa3ac1ccd55f6670414dbf94a649ae3525)
+2026-12-26T11:58:01.9916199Z - seed2026-control_step-7 (ID: 17909829290, Size: 475100, Expected Digest: sha256:487ad668192d46938ee68d0e4f01f181ab12e17a742794b281f2570f2260809f)
+2026-12-26T11:58:01.9917470Z - seed2026-horizon-6 (ID: 17909793743, Size: 477826, Expected Digest: sha256:7c45e8d9f6e519e42e94cf645859a4a72d491cefcb3662538395abeaab6943e3)
+2026-12-26T11:58:01.9918872Z - seed2026-control_uniform-1 (ID: 17909553019, Size: 475138, Expected Digest: sha256:4162d07d8e4ca876411313791fcca66e50bd32869b5115ecf50c7c02bb88f245)
+2026-12-26T11:58:01.9920183Z - seed2026-control_uniform-7 (ID: 17909537684, Size: 475154, Expected Digest: sha256:3e53ddbad91c091d8ba7cc189b97fb976fb2bb7feab9b0dc1a6a52c927489641)
+2026-12-26T11:58:01.9921473Z - seed2026-horizon-5 (ID: 17909444735, Size: 477469, Expected Digest: sha256:aa96d4bb077563ed26cca447513bd35eecfcb751a07dea7b840bf60bdd034184)
+2026-12-26T11:58:01.9922671Z - seed2026-control_step-6 (ID: 17909428000, Size: 475243, Expected Digest: sha256:153856fe6dc60aad9d2f8f7751fe8e1e1f5b1e76d3803b586046a4d62010ad04)
+2026-12-26T11:58:01.9924216Z - seed2026-control_step-1 (ID: 17909424503, Size: 475267, Expected Digest: sha256:1d0a70729f559b30ce7db12ac0f285b9d54efb923987a2d5068bb8e3f9b238fb)
+2026-12-26T11:58:01.9925823Z - seed2026-control_uniform-4 (ID: 17909309618, Size: 475094, Expected Digest: sha256:ff705f7beded1897b318f1efe40ca2d7d6eae8081cc1f8c1ae2769e10669fa51)
+2026-12-26T11:58:01.9927041Z - seed2026-control_uniform-6 (ID: 17909134287, Size: 475077, Expected Digest: sha256:399b9ffcbdd276f763732bac99a413d116d54e8735692e731252b73f15961fff)
+2026-12-26T11:58:01.9928187Z - seed2026-horizon-3 (ID: 17909113533, Size: 477498, Expected Digest: sha256:02759cb344d530565207d420fbb27eb7cd49f8eb1423fdf42faf5e551a1a9ee0)
+2026-12-26T11:58:01.9929450Z - seed2026-control_step-5 (ID: 17909068985, Size: 475105, Expected Digest: sha256:3ddfd3122e7c0035fb7143d4f7de855b3c58184b66183734388a9a14a992db45)
+2026-12-26T11:58:01.9930683Z - seed2026-control_step-4 (ID: 17908974978, Size: 475171, Expected Digest: sha256:56d699ac421ec2328b6b458e2f85df30dbf5f5492080005e9988f10c5f5946a2)
+2026-12-26T11:58:01.9931909Z - seed2026-control_step-2 (ID: 17908864433, Size: 475217, Expected Digest: sha256:e1f06ef4e5d11ad6c800eb9fd06619d3972f0603e73348a917cd0a39f99e5f7e)
+2026-12-26T11:58:02.2102322Z Redirecting to blob download url: https://productionresultssa32.blob.core.windows.net/actions-results/eb91a4a9-3b4a-8d6a-860d-f81bcfdfea1c/workflow-job-run-172f26a9-7ebf-520e-9c48-3ac9d8f0736d/artifacts/e3b00b782ce265e2092c067f67e2a253b91abc2befe8548382d24100a7708b88.zip
+2026-12-26T11:58:02.2103948Z Starting download of artifact to: /home/runner/work/_temp/seed2026
+2026-12-26T11:58:02.2142471Z Redirecting to blob download url: https://productionresultssa32.blob.core.windows.net/actions-results/eb91a4a9-3b4a-8d6a-860d-f81bcfdfea1c/workflow-job-run-e3bb1d0a-aa32-559b-8391-4010cd641509/artifacts/2f43c6674edcbc0a2821492ab4e649e842a2fd22f176cfe383437505a8ff21fb.zip
+2026-12-26T11:58:02.2144942Z Starting download of artifact to: /home/runner/work/_temp/seed2026
+2026-12-26T11:58:02.2159337Z Redirecting to blob download url: https://productionresultssa32.blob.core.windows.net/actions-results/eb91a4a9-3b4a-8d6a-860d-f81bcfdfea1c/workflow-job-run-3a3d33ef-832e-5512-b7b8-8abb5f6200c3/artifacts/d596f3df16c9a3774954306e2d975ffc78a1485986ae9a22d524cac5bbf16783.zip
+2026-12-26T11:58:02.2161203Z Starting download of artifact to: /home/runner/work/_temp/seed2026
+2026-12-26T11:58:02.2177483Z Redirecting to blob download url: https://productionresultssa32.blob.core.windows.net/actions-results/eb91a4a9-3b4a-8d6a-860d-f81bcfdfea1c/workflow-job-run-7be658d8-9c9b-5f85-8cb9-36c7198fd369/artifacts/53c0fe76f0c6df08701ca7f8a76af57be3548e6be015239480d1bf7c604e9388.zip
+2026-12-26T11:58:02.2179479Z Starting download of artifact to: /home/runner/work/_temp/seed2026
+2026-12-26T11:58:02.2185340Z Redirecting to blob download url: https://productionresultssa32.blob.core.windows.net/actions-results/eb91a4a9-3b4a-8d6a-860d-f81bcfdfea1c/workflow-job-run-c6722eaa-8731-5ddf-8195-640055d4b5a1/artifacts/27e63c546844dc95c68855a7424dbe6697587adc6bd13941a2efd942db9eff63.zip
+2026-12-26T11:58:02.2187512Z Starting download of artifact to: /home/runner/work/_temp/seed2026
+2026-12-26T11:58:02.2207970Z Redirecting to blob download url: https://productionresultssa32.blob.core.windows.net/actions-results/eb91a4a9-3b4a-8d6a-860d-f81bcfdfea1c/workflow-job-run-c774b380-0a63-5f66-85f8-f066fbbfd031/artifacts/fbbdea766460769ec265bba55b850a4cafe63c18efb1e06f52180803df7355b5.zip
+2026-12-26T11:58:02.2209711Z Starting download of artifact to: /home/runner/work/_temp/seed2026
+2026-12-26T11:58:02.2287985Z Redirecting to blob download url: https://productionresultssa32.blob.core.windows.net/actions-results/eb91a4a9-3b4a-8d6a-860d-f81bcfdfea1c/workflow-job-run-9c2ff3cc-0411-5a9b-8174-727d80c81dd9/artifacts/b4324ac6da8877ba35ee7fd0352a139e5ba438fa8b98ac7fb60b4b727f810ee8.zip
+2026-12-26T11:58:02.2289776Z Starting download of artifact to: /home/runner/work/_temp/seed2026
+2026-12-26T11:58:02.2377057Z Redirecting to blob download url: https://productionresultssa32.blob.core.windows.net/actions-results/eb91a4a9-3b4a-8d6a-860d-f81bcfdfea1c/workflow-job-run-de14cd33-c1de-519e-bc41-cd817939ebea/artifacts/f9c8b5b7e935613ce9c920b0ecb94b05d81151299890ffe2af3ef1988644063b.zip
+2026-12-26T11:58:02.2378911Z Starting download of artifact to: /home/runner/work/_temp/seed2026
+2026-12-26T11:58:02.2448810Z Redirecting to blob download url: https://productionresultssa32.blob.core.windows.net/actions-results/eb91a4a9-3b4a-8d6a-860d-f81bcfdfea1c/workflow-job-run-8d4434f1-a613-570a-beeb-6d87231702fa/artifacts/104b87c69d09ba3791ff725100e6ff3eabd7370c423082b1d0f82611a82d9a5e.zip
+2026-12-26T11:58:02.2450566Z Starting download of artifact to: /home/runner/work/_temp/seed2026
+2026-12-26T11:58:02.2484768Z Redirecting to blob download url: https://productionresultssa32.blob.core.windows.net/actions-results/eb91a4a9-3b4a-8d6a-860d-f81bcfdfea1c/workflow-job-run-1b989587-a3ce-51ca-b6a3-4bd51a1e8791/artifacts/5c628248ec2af65ffb62b9da968dfcb0d2d7cd639efdb3c83cc723eb3c945a1b.zip
+2026-12-26T11:58:02.2486545Z Starting download of artifact to: /home/runner/work/_temp/seed2026
+2026-12-26T11:58:02.2493490Z Redirecting to blob download url: https://productionresultssa32.blob.core.windows.net/actions-results/eb91a4a9-3b4a-8d6a-860d-f81bcfdfea1c/workflow-job-run-e704f86c-ff0d-5179-a904-1d061a78efc1/artifacts/e1ea3c72986905ae3fed126edfe3abafb40e3beab6fd3e941874ec4bf16a5804.zip
+2026-12-26T11:58:02.2495490Z Starting download of artifact to: /home/runner/work/_temp/seed2026
+2026-12-26T11:58:02.2536635Z Redirecting to blob download url: https://productionresultssa32.blob.core.windows.net/actions-results/eb91a4a9-3b4a-8d6a-860d-f81bcfdfea1c/workflow-job-run-774e3dc0-56b1-51a2-be69-fbf6f9643a86/artifacts/565f622783cde22e57e3f845956c74ca7294d7a7ff0f9e298d59db31516f1219.zip
+2026-12-26T11:58:02.2538471Z Starting download of artifact to: /home/runner/work/_temp/seed2026
+2026-12-26T11:58:02.2549385Z Redirecting to blob download url: https://productionresultssa32.blob.core.windows.net/actions-results/eb91a4a9-3b4a-8d6a-860d-f81bcfdfea1c/workflow-job-run-76702b81-b357-5bae-9e98-d5577e524675/artifacts/e55d36be89332b1289adfec771c8f4e73d0498db1ed84dc3025ab9082140aa68.zip
+2026-12-26T11:58:02.2551518Z Starting download of artifact to: /home/runner/work/_temp/seed2026
+2026-12-26T11:58:02.2582991Z Redirecting to blob download url: https://productionresultssa32.blob.core.windows.net/actions-results/eb91a4a9-3b4a-8d6a-860d-f81bcfdfea1c/workflow-job-run-5d1237c5-11c4-5384-ab64-db2611fcf227/artifacts/2f6daa37f4c87bb25992849bd719e60a637d1350cf16d67bfb90b3e727e8b9ef.zip
+2026-12-26T11:58:02.2585977Z Starting download of artifact to: /home/runner/work/_temp/seed2026
+2026-12-26T11:58:02.2591912Z Redirecting to blob download url: https://productionresultssa32.blob.core.windows.net/actions-results/eb91a4a9-3b4a-8d6a-860d-f81bcfdfea1c/workflow-job-run-488fc5de-2eb8-5892-a005-7dd45e953ef6/artifacts/4a12081d0d8fb170e03109a01ae0795f64d02b61c7e468238b68e0a9f33b037b.zip
+2026-12-26T11:58:02.2593962Z Starting download of artifact to: /home/runner/work/_temp/seed2026
+2026-12-26T11:58:02.2599763Z Redirecting to blob download url: https://productionresultssa32.blob.core.windows.net/actions-results/eb91a4a9-3b4a-8d6a-860d-f81bcfdfea1c/workflow-job-run-8b430e92-5eea-5ad5-9b49-29b17945a457/artifacts/0ce6e89b5a8a33f6dd5ea94cf2c6948a18fcd2133d316dd087503ab472d079b5.zip
+2026-12-26T11:58:02.2601511Z Starting download of artifact to: /home/runner/work/_temp/seed2026
+2026-12-26T11:58:02.2607458Z Redirecting to blob download url: https://productionresultssa32.blob.core.windows.net/actions-results/eb91a4a9-3b4a-8d6a-860d-f81bcfdfea1c/workflow-job-run-9cf488c9-0136-5429-a877-491628fa77f0/artifacts/02a5bd791ece1f5940055ac3ec8cee28166f560f192e393e0d4d07752b27ec35.zip
+2026-12-26T11:58:02.2609162Z Starting download of artifact to: /home/runner/work/_temp/seed2026
+2026-12-26T11:58:02.2669230Z Redirecting to blob download url: https://productionresultssa32.blob.core.windows.net/actions-results/eb91a4a9-3b4a-8d6a-860d-f81bcfdfea1c/workflow-job-run-df37983d-440f-5631-9379-73e29739c139/artifacts/375f515be6ae087e13738d3d468e436a80a06ae5e679bac7e936511c3884427a.zip
+2026-12-26T11:58:02.2671188Z Starting download of artifact to: /home/runner/work/_temp/seed2026
+2026-12-26T11:58:02.2706845Z (node:2186) [DEP0005] DeprecationWarning: Buffer() is deprecated due to security and usability issues. Please use the Buffer.alloc(), Buffer.allocUnsafe(), or Buffer.from() methods instead.
+2026-12-26T11:58:02.2708342Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-26T11:58:02.2726889Z Redirecting to blob download url: https://productionresultssa32.blob.core.windows.net/actions-results/eb91a4a9-3b4a-8d6a-860d-f81bcfdfea1c/workflow-job-run-39c98399-ac84-58dd-9038-4cfda2f8bab7/artifacts/6a56aa509fd8bac013f637afe7d48e5d89de3a1187a80f132feca03a1b40e73b.zip
+2026-12-26T11:58:02.2728745Z Starting download of artifact to: /home/runner/work/_temp/seed2026
+2026-12-26T11:58:02.2741004Z Redirecting to blob download url: https://productionresultssa32.blob.core.windows.net/actions-results/eb91a4a9-3b4a-8d6a-860d-f81bcfdfea1c/workflow-job-run-80b323b7-6004-5317-934c-3a837cd76b8a/artifacts/68870373843af1ad1eee7bd8ced4c039e7896648452706c2031bd98a40bb82fc.zip
+2026-12-26T11:58:02.2743000Z Starting download of artifact to: /home/runner/work/_temp/seed2026
+2026-12-26T11:58:02.2749136Z Redirecting to blob download url: https://productionresultssa32.blob.core.windows.net/actions-results/eb91a4a9-3b4a-8d6a-860d-f81bcfdfea1c/workflow-job-run-a05954df-c622-5b4b-8c94-d7f27e1d8879/artifacts/072d8bfde783017b1ed556a20710ac4370caed85289ea00e248a1392dc703f5c.zip
+2026-12-26T11:58:02.2750975Z Starting download of artifact to: /home/runner/work/_temp/seed2026
+2026-12-26T11:58:02.2871386Z Redirecting to blob download url: https://productionresultssa32.blob.core.windows.net/actions-results/eb91a4a9-3b4a-8d6a-860d-f81bcfdfea1c/workflow-job-run-4e980eaa-19e8-5fa1-ad59-daacd09e2ffb/artifacts/73b0c317cc27b65814e5b51348e1aff13600b7b92b34a2bf5501d7c2924995df.zip
+2026-12-26T11:58:02.2873750Z Starting download of artifact to: /home/runner/work/_temp/seed2026
+2026-12-26T11:58:02.2904851Z Redirecting to blob download url: https://productionresultssa32.blob.core.windows.net/actions-results/eb91a4a9-3b4a-8d6a-860d-f81bcfdfea1c/workflow-job-run-be2889ac-ef65-5fea-b43e-a9e2ae5a6137/artifacts/7c3d9e3c46e76905b7f4f1a9cba2093eec0e74ba1eb853f83e99881605f1f868.zip
+2026-12-26T11:58:02.2907240Z Starting download of artifact to: /home/runner/work/_temp/seed2026
+2026-12-26T11:58:02.3356004Z Redirecting to blob download url: https://productionresultssa32.blob.core.windows.net/actions-results/eb91a4a9-3b4a-8d6a-860d-f81bcfdfea1c/workflow-job-run-c15b6650-d709-58aa-85c6-e36bdbafae34/artifacts/947cedbefdccd75f490424fd2987fa8bffb1be00ebd9a26a4bd6b801a4b36aca.zip
+2026-12-26T11:58:02.3358181Z Starting download of artifact to: /home/runner/work/_temp/seed2026
+2026-12-26T11:58:02.5001686Z SHA256 digest of downloaded artifact is 011ac5f166c6f633f6cd02201c28c3f75542d87a91ba3879c6fae1f091144b21
+2026-12-26T11:58:02.5003444Z Artifact download completed successfully.
+2026-12-26T11:58:02.5005025Z SHA256 digest of downloaded artifact is e1d71d47e2da084c0b1cea49ec8d12aa9e949e7eeffd80f5f9e89f545c94e301
+2026-12-26T11:58:02.5006188Z Artifact download completed successfully.
+2026-12-26T11:58:02.5013439Z SHA256 digest of downloaded artifact is d678cd94b7f3d05b9c98f4b593665300243f0c03089ef3329bdc0a1e50197ab3
+2026-12-26T11:58:02.5015439Z Artifact download completed successfully.
+2026-12-26T11:58:02.5024059Z SHA256 digest of downloaded artifact is 8802a264a957084dbe5067a0f7256ffa3ac1ccd55f6670414dbf94a649ae3525
+2026-12-26T11:58:02.5025856Z Artifact download completed successfully.
+2026-12-26T11:58:02.5027456Z SHA256 digest of downloaded artifact is d16fc4a528329076fe947d29260f88ed66080ccfb0d00c75781f42f20207d272
+2026-12-26T11:58:02.5028846Z Artifact download completed successfully.
+2026-12-26T11:58:02.5042108Z SHA256 digest of downloaded artifact is dd14e15403effe584d9437bd7e4271947b4b3cb1729af9de27dce8662953ffb9
+2026-12-26T11:58:02.5045606Z Artifact download completed successfully.
+2026-12-26T11:58:02.5047146Z SHA256 digest of downloaded artifact is 7c45e8d9f6e519e42e94cf645859a4a72d491cefcb3662538395abeaab6943e3
+2026-12-26T11:58:02.5048860Z Artifact download completed successfully.
+2026-12-26T11:58:02.5050440Z SHA256 digest of downloaded artifact is 4162d07d8e4ca876411313791fcca66e50bd32869b5115ecf50c7c02bb88f245
+2026-12-26T11:58:02.5054559Z Artifact download completed successfully.
+2026-12-26T11:58:02.5056297Z SHA256 digest of downloaded artifact is ff705f7beded1897b318f1efe40ca2d7d6eae8081cc1f8c1ae2769e10669fa51
+2026-12-26T11:58:02.5057822Z Artifact download completed successfully.
+2026-12-26T11:58:02.5059446Z SHA256 digest of downloaded artifact is 33e50f861f68be250d7a50a1a1500c4a3a277c92b369255ee1f18bc1c84f7533
+2026-12-26T11:58:02.5072038Z Artifact download completed successfully.
+2026-12-26T11:58:02.5073843Z SHA256 digest of downloaded artifact is 04ef0c0d4a96e22f5d364aa6c4f790905df8217c7403ef0053a22d39f590c6ab
+2026-12-26T11:58:02.5075645Z Artifact download completed successfully.
+2026-12-26T11:58:02.5077516Z SHA256 digest of downloaded artifact is aa96d4bb077563ed26cca447513bd35eecfcb751a07dea7b840bf60bdd034184
+2026-12-26T11:58:02.5078917Z Artifact download completed successfully.
+2026-12-26T11:58:02.5080414Z SHA256 digest of downloaded artifact is 399b9ffcbdd276f763732bac99a413d116d54e8735692e731252b73f15961fff
+2026-12-26T11:58:02.5088113Z Artifact download completed successfully.
+2026-12-26T11:58:02.5089897Z SHA256 digest of downloaded artifact is 3ddfd3122e7c0035fb7143d4f7de855b3c58184b66183734388a9a14a992db45
+2026-12-26T11:58:02.5091460Z Artifact download completed successfully.
+2026-12-26T11:58:02.5092953Z SHA256 digest of downloaded artifact is 487ad668192d46938ee68d0e4f01f181ab12e17a742794b281f2570f2260809f
+2026-12-26T11:58:02.5094736Z Artifact download completed successfully.
+2026-12-26T11:58:02.5096551Z SHA256 digest of downloaded artifact is 153856fe6dc60aad9d2f8f7751fe8e1e1f5b1e76d3803b586046a4d62010ad04
+2026-12-26T11:58:02.5098057Z Artifact download completed successfully.
+2026-12-26T11:58:02.5099784Z SHA256 digest of downloaded artifact is 8f1b2a715678826d8dfc22107fe1fa3abacd85816e6676dac872da06db094312
+2026-12-26T11:58:02.5101274Z Artifact download completed successfully.
+2026-12-26T11:58:02.5102750Z SHA256 digest of downloaded artifact is 1dd52022e286e7b1a6db5dc76b58c34de9a814d023aa50128f1d91111061096c
+2026-12-26T11:58:02.5104096Z Artifact download completed successfully.
+2026-12-26T11:58:02.5105982Z SHA256 digest of downloaded artifact is 96cc0bca8666c1f2cf8f1abd5645ec72d77c60fef92e76223475a8a375ea4b04
+2026-12-26T11:58:02.5107456Z Artifact download completed successfully.
+2026-12-26T11:58:02.5111074Z SHA256 digest of downloaded artifact is 3e53ddbad91c091d8ba7cc189b97fb976fb2bb7feab9b0dc1a6a52c927489641
+2026-12-26T11:58:02.5112737Z Artifact download completed successfully.
+2026-12-26T11:58:02.5115787Z SHA256 digest of downloaded artifact is e1f06ef4e5d11ad6c800eb9fd06619d3972f0603e73348a917cd0a39f99e5f7e
+2026-12-26T11:58:02.5117406Z Artifact download completed successfully.
+2026-12-26T11:58:02.5118955Z SHA256 digest of downloaded artifact is 56d699ac421ec2328b6b458e2f85df30dbf5f5492080005e9988f10c5f5946a2
+2026-12-26T11:58:02.5120444Z Artifact download completed successfully.
+2026-12-26T11:58:02.5121927Z SHA256 digest of downloaded artifact is 02759cb344d530565207d420fbb27eb7cd49f8eb1423fdf42faf5e551a1a9ee0
+2026-12-26T11:58:02.5123363Z Artifact download completed successfully.
+2026-12-26T11:58:02.5127796Z SHA256 digest of downloaded artifact is 1d0a70729f559b30ce7db12ac0f285b9d54efb923987a2d5068bb8e3f9b238fb
+2026-12-26T11:58:02.5129364Z Artifact download completed successfully.
+2026-12-26T11:58:02.5130544Z Total of 24 artifact(s) downloaded
+2026-12-26T11:58:02.5133965Z Download artifact has finished successfully
+2026-12-26T11:58:02.5375097Z ##[group]Run actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+2026-12-26T11:58:02.5376358Z with:
+2026-12-26T11:58:02.5377074Z   pattern: seed2028-*
+2026-12-26T11:58:02.5377892Z   path: /home/runner/work/_temp/seed2028
+2026-12-26T11:58:02.5378681Z   merge-multiple: true
+2026-12-26T11:58:02.5379337Z   repository: hffgzktbcc-blip/ounce-core
+2026-12-26T11:58:02.5380062Z   run-id: 51940260295
+2026-12-26T11:58:02.5380644Z   skip-decompress: false
+2026-12-26T11:58:02.5381439Z   digest-mismatch: error
+2026-12-26T11:58:02.5382128Z env:
+2026-12-26T11:58:02.5383063Z   CLEAN: env -i HOME=/tmp PATH=/usr/bin:/bin LC_ALL=C.UTF-8 OPENBLAS_CORETYPE=ARMV8 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+2026-12-26T11:58:02.5384129Z   SCRIPT: tools/analogue-hawking/ounce_twa_full.py
+2026-12-26T11:58:02.5385225Z ##[endgroup]
+2026-12-26T11:58:02.7744004Z Found 36 artifact(s)
+2026-12-26T11:58:02.7745677Z Filtering artifacts by pattern 'seed2028-*'
+2026-12-26T11:58:02.7763622Z Preparing to download the following artifacts:
+2026-12-26T11:58:02.7765229Z - seed2028-control_step-1 (ID: 17909820340, Size: 3715331, Expected Digest: sha256:b513e3f419bf7f05fa9835d667e6130d025b236245b4a6a24179db54af777152)
+2026-12-26T11:58:02.7766867Z - seed2028-control_uniform-1 (ID: 17909755224, Size: 3713960, Expected Digest: sha256:0d1f57ed40dd320423f21102131e4eca665295ab46a819b8b84e3924ea947afa)
+2026-12-26T11:58:02.7768484Z - seed2028-control_step-2 (ID: 17909596570, Size: 3715307, Expected Digest: sha256:674c8042d0957597b5ae3e5edec5ea68ac597cbe5b9fc1dd4f8e7c61242c54ad)
+2026-12-26T11:58:02.7770051Z - seed2028-control_uniform-2 (ID: 17909551127, Size: 3713867, Expected Digest: sha256:7677327d1f5071602167381d6ecc3341e5bf1195e724d0b3c164398dbb7ad8a2)
+2026-12-26T11:58:02.7771689Z - seed2028-control_step-0 (ID: 17909511776, Size: 3715235, Expected Digest: sha256:92da3236c7952f8272f9e2e3346b21463021aa8371e4638997611612353a9d4c)
+2026-12-26T11:58:02.7773302Z - seed2028-horizon-3 (ID: 17909452276, Size: 3736351, Expected Digest: sha256:9e61a0b553fe212cf9e990afe3dab06be7e4c675f02abf293ab3e4d6b62bf194)
+2026-12-26T11:58:02.7775287Z - seed2028-horizon-1 (ID: 17909247189, Size: 3735885, Expected Digest: sha256:b821f7bc3c8ecc62dbe445dbf8b07d26ff2296dcf777da8a9a1052f101906c64)
+2026-12-26T11:58:02.7776821Z - seed2028-horizon-0 (ID: 17909151826, Size: 3736444, Expected Digest: sha256:24f9f77d8a79231ecbe0f57798215d7bdbbfd8e5f1e9515f2ea0479a6e87b032)
+2026-12-26T11:58:02.7778315Z - seed2028-control_uniform-3 (ID: 17909037242, Size: 3713770, Expected Digest: sha256:27406df1334986f6a0848b338fa5ac82a59cb3202139362ade525bf5275b68f4)
+2026-12-26T11:58:02.7779888Z - seed2028-horizon-2 (ID: 17909029266, Size: 3736772, Expected Digest: sha256:18a153be4027f25abd7ae03d10b8c6c4dd3ba4a2f8f2051578394ab4dd2765b6)
+2026-12-26T11:58:02.7781318Z - seed2028-control_step-3 (ID: 17908469968, Size: 3715015, Expected Digest: sha256:06b0a212872cd577f3dde4319c27929597de60a53c3772b1b4078073a9484049)
+2026-12-26T11:58:02.7782880Z - seed2028-control_uniform-0 (ID: 17908199525, Size: 3714386, Expected Digest: sha256:035a693faf0a3ae57e0e1628d1cae1d26015b017d4348dc46028eb36bb8197e1)
+2026-12-26T11:58:02.9747369Z Redirecting to blob download url: https://productionresultssa32.blob.core.windows.net/actions-results/eb91a4a9-3b4a-8d6a-860d-f81bcfdfea1c/workflow-job-run-08dd66dd-1141-59c1-9550-f73cce9fa0b5/artifacts/623f477e9f1e727c82ffb592f20eefd85c0a723a2697e528808bc002173730e2.zip
+2026-12-26T11:58:02.9749380Z Starting download of artifact to: /home/runner/work/_temp/seed2028
+2026-12-26T11:58:02.9764886Z Redirecting to blob download url: https://productionresultssa32.blob.core.windows.net/actions-results/eb91a4a9-3b4a-8d6a-860d-f81bcfdfea1c/workflow-job-run-853adb8b-6ab6-5f4e-907e-b6e4736fb45f/artifacts/e99477b26b1e896a169626c378bff5b0b65606c678a506c1065b35cbbee7a7a4.zip
+2026-12-26T11:58:02.9766933Z Starting download of artifact to: /home/runner/work/_temp/seed2028
+2026-12-26T11:58:02.9847682Z Redirecting to blob download url: https://productionresultssa32.blob.core.windows.net/actions-results/eb91a4a9-3b4a-8d6a-860d-f81bcfdfea1c/workflow-job-run-32f94f1a-3276-5065-8a6c-9ad9d438fe02/artifacts/f28112f4b6823aa32b610d5c4f3107a3c8144cc0cb7e3bd13d6b87bb792ca5bf.zip
+2026-12-26T11:58:02.9849853Z Starting download of artifact to: /home/runner/work/_temp/seed2028
+2026-12-26T11:58:02.9860675Z Redirecting to blob download url: https://productionresultssa32.blob.core.windows.net/actions-results/eb91a4a9-3b4a-8d6a-860d-f81bcfdfea1c/workflow-job-run-5448aea6-adbf-51a9-98d8-1c5adc3ce8a9/artifacts/17e79ecc56a99e969fcad63ecddfe386ea685fea0591015a06f8ee9190bacfe9.zip
+2026-12-26T11:58:02.9863509Z Starting download of artifact to: /home/runner/work/_temp/seed2028
+2026-12-26T11:58:02.9895315Z Redirecting to blob download url: https://productionresultssa32.blob.core.windows.net/actions-results/eb91a4a9-3b4a-8d6a-860d-f81bcfdfea1c/workflow-job-run-520fba08-8e66-5101-b743-e47620d930ac/artifacts/eff9b4dd17ffa7cc875a6081cdf6eee20d6822389c0e0acadcdc47a246a44556.zip
+2026-12-26T11:58:02.9897512Z Starting download of artifact to: /home/runner/work/_temp/seed2028
+2026-12-26T11:58:02.9929849Z Redirecting to blob download url: https://productionresultssa32.blob.core.windows.net/actions-results/eb91a4a9-3b4a-8d6a-860d-f81bcfdfea1c/workflow-job-run-da9fa250-649e-529c-b042-ab882603edfb/artifacts/80313ef6ac8abc6ef37612a596b43dda9090a6b4670ad0f375d1349c7a71f34a.zip
+2026-12-26T11:58:02.9932013Z Starting download of artifact to: /home/runner/work/_temp/seed2028
+2026-12-26T11:58:02.9944794Z Redirecting to blob download url: https://productionresultssa32.blob.core.windows.net/actions-results/eb91a4a9-3b4a-8d6a-860d-f81bcfdfea1c/workflow-job-run-7ae7a987-f34a-5fc2-bbc7-c8908aec99d2/artifacts/88a8ac892d0a8c289ebc47348349d1e8673417b1eddb21acbbe35a829e13bb68.zip
+2026-12-26T11:58:02.9947054Z Starting download of artifact to: /home/runner/work/_temp/seed2028
+2026-12-26T11:58:02.9966896Z Redirecting to blob download url: https://productionresultssa32.blob.core.windows.net/actions-results/eb91a4a9-3b4a-8d6a-860d-f81bcfdfea1c/workflow-job-run-3ca444d6-1623-587c-88f3-d0cb992b6271/artifacts/6acbf94a9a742ddbebe8f7d19b49363ee59f8878a519045d5d838cddab403b4e.zip
+2026-12-26T11:58:02.9969049Z Starting download of artifact to: /home/runner/work/_temp/seed2028
+2026-12-26T11:58:02.9976837Z Redirecting to blob download url: https://productionresultssa32.blob.core.windows.net/actions-results/eb91a4a9-3b4a-8d6a-860d-f81bcfdfea1c/workflow-job-run-f94eb11f-692b-58e0-abab-bd8c029130f2/artifacts/2373e0e06f50696c48afcacc79ec3fc0a52da83c7c72e4fab086787a2d30f684.zip
+2026-12-26T11:58:02.9978963Z Starting download of artifact to: /home/runner/work/_temp/seed2028
+2026-12-26T11:58:03.0028440Z Redirecting to blob download url: https://productionresultssa32.blob.core.windows.net/actions-results/eb91a4a9-3b4a-8d6a-860d-f81bcfdfea1c/workflow-job-run-f7935db3-48e3-5117-9aa6-39f0e3501da6/artifacts/cef2890b9d6728b3ad5438adcdab9e61e6c1680ebb5be4cb0a7d29dfaab14810.zip
+2026-12-26T11:58:03.0030555Z Starting download of artifact to: /home/runner/work/_temp/seed2028
+2026-12-26T11:58:03.0152537Z Redirecting to blob download url: https://productionresultssa32.blob.core.windows.net/actions-results/eb91a4a9-3b4a-8d6a-860d-f81bcfdfea1c/workflow-job-run-e4ef230a-4c26-5767-94ae-cc1cde8a977a/artifacts/64878d5c3e44811e6b47825a140c2a6c4e5cfd1d0a52a4290ca7f3ea86cefc0d.zip
+2026-12-26T11:58:03.0155498Z Starting download of artifact to: /home/runner/work/_temp/seed2028
+2026-12-26T11:58:03.0207763Z Redirecting to blob download url: https://productionresultssa32.blob.core.windows.net/actions-results/eb91a4a9-3b4a-8d6a-860d-f81bcfdfea1c/workflow-job-run-d953fd24-cdf2-5b10-b770-4e4e5302e381/artifacts/a867eb65f4919303164ac3380e5d8a4b999c98ef259c95144dbc989e46d370e4.zip
+2026-12-26T11:58:03.0210279Z Starting download of artifact to: /home/runner/work/_temp/seed2028
+2026-12-26T11:58:03.0613506Z (node:2202) [DEP0005] DeprecationWarning: Buffer() is deprecated due to security and usability issues. Please use the Buffer.alloc(), Buffer.allocUnsafe(), or Buffer.from() methods instead.
+2026-12-26T11:58:03.0616334Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-26T11:58:03.5553357Z SHA256 digest of downloaded artifact is 035a693faf0a3ae57e0e1628d1cae1d26015b017d4348dc46028eb36bb8197e1
+2026-12-26T11:58:03.5555178Z Artifact download completed successfully.
+2026-12-26T11:58:03.5556431Z SHA256 digest of downloaded artifact is b513e3f419bf7f05fa9835d667e6130d025b236245b4a6a24179db54af777152
+2026-12-26T11:58:03.5557519Z Artifact download completed successfully.
+2026-12-26T11:58:03.5558602Z SHA256 digest of downloaded artifact is 0d1f57ed40dd320423f21102131e4eca665295ab46a819b8b84e3924ea947afa
+2026-12-26T11:58:03.5559622Z Artifact download completed successfully.
+2026-12-26T11:58:03.5564997Z SHA256 digest of downloaded artifact is 27406df1334986f6a0848b338fa5ac82a59cb3202139362ade525bf5275b68f4
+2026-12-26T11:58:03.5566342Z Artifact download completed successfully.
+2026-12-26T11:58:03.5591874Z SHA256 digest of downloaded artifact is 674c8042d0957597b5ae3e5edec5ea68ac597cbe5b9fc1dd4f8e7c61242c54ad
+2026-12-26T11:58:03.5593183Z Artifact download completed successfully.
+2026-12-26T11:58:03.5715733Z SHA256 digest of downloaded artifact is 06b0a212872cd577f3dde4319c27929597de60a53c3772b1b4078073a9484049
+2026-12-26T11:58:03.5716763Z Artifact download completed successfully.
+2026-12-26T11:58:03.5717492Z SHA256 digest of downloaded artifact is 7677327d1f5071602167381d6ecc3341e5bf1195e724d0b3c164398dbb7ad8a2
+2026-12-26T11:58:03.5718207Z Artifact download completed successfully.
+2026-12-26T11:58:03.5718990Z SHA256 digest of downloaded artifact is 18a153be4027f25abd7ae03d10b8c6c4dd3ba4a2f8f2051578394ab4dd2765b6
+2026-12-26T11:58:03.5719807Z Artifact download completed successfully.
+2026-12-26T11:58:03.5720530Z SHA256 digest of downloaded artifact is b821f7bc3c8ecc62dbe445dbf8b07d26ff2296dcf777da8a9a1052f101906c64
+2026-12-26T11:58:03.5721255Z Artifact download completed successfully.
+2026-12-26T11:58:03.5722006Z SHA256 digest of downloaded artifact is 9e61a0b553fe212cf9e990afe3dab06be7e4c675f02abf293ab3e4d6b62bf194
+2026-12-26T11:58:03.5722727Z Artifact download completed successfully.
+2026-12-26T11:58:03.5723449Z SHA256 digest of downloaded artifact is 92da3236c7952f8272f9e2e3346b21463021aa8371e4638997611612353a9d4c
+2026-12-26T11:58:03.5724155Z Artifact download completed successfully.
+2026-12-26T11:58:03.5725188Z SHA256 digest of downloaded artifact is 24f9f77d8a79231ecbe0f57798215d7bdbbfd8e5f1e9515f2ea0479a6e87b032
+2026-12-26T11:58:03.5725964Z Artifact download completed successfully.
+2026-12-26T11:58:03.5726449Z Total of 12 artifact(s) downloaded
+2026-12-26T11:58:03.5726915Z Download artifact has finished successfully
+2026-12-26T11:58:03.5801740Z ##[group]Run sudo apt-get update -q
+2026-12-26T11:58:03.5802421Z [36;1msudo apt-get update -q[0m
+2026-12-26T11:58:03.5802985Z [36;1msudo apt-get install -y -q python3-numpy python3-scipy[0m
+2026-12-26T11:58:03.5841626Z shell: /usr/bin/bash -e {0}
+2026-12-26T11:58:03.5842096Z env:
+2026-12-26T11:58:03.5842761Z   CLEAN: env -i HOME=/tmp PATH=/usr/bin:/bin LC_ALL=C.UTF-8 OPENBLAS_CORETYPE=ARMV8 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+2026-12-26T11:58:03.5844121Z   SCRIPT: tools/analogue-hawking/ounce_twa_full.py
+2026-12-26T11:58:03.5844892Z ##[endgroup]
+2026-12-26T11:58:03.6753187Z Get:1 https://packages.microsoft.com/ubuntu/24.04/prod noble InRelease [3600 B]
+2026-12-26T11:58:03.7341422Z Get:2 https://packages.microsoft.com/ubuntu/24.04/prod noble/main amd64 Packages [1025 kB]
+2026-12-26T11:58:03.7513955Z Get:3 https://packages.microsoft.com/ubuntu/24.04/prod noble/main arm64 Packages [947 kB]
+2026-12-26T11:58:04.0423659Z Hit:4 http://ports.ubuntu.com/ubuntu-ports noble InRelease
+2026-12-26T11:58:04.1521888Z Get:5 http://ports.ubuntu.com/ubuntu-ports noble-updates InRelease [126 kB]
+2026-12-26T11:58:04.6250357Z Get:6 http://ports.ubuntu.com/ubuntu-ports noble-backports InRelease [126 kB]
+2026-12-26T11:58:04.8162603Z Get:7 http://ports.ubuntu.com/ubuntu-ports noble-security InRelease [126 kB]
+2026-12-26T11:58:04.9922403Z Get:8 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 Packages [1670 kB]
+2026-12-26T11:58:05.4952397Z Get:9 http://ports.ubuntu.com/ubuntu-ports noble-updates/main Translation-en [336 kB]
+2026-12-26T11:58:05.6203753Z Get:10 http://ports.ubuntu.com/ubuntu-ports noble-updates/universe arm64 Packages [1838 kB]
+2026-12-26T11:58:05.8157810Z Get:11 http://ports.ubuntu.com/ubuntu-ports noble-updates/universe Translation-en [365 kB]
+2026-12-26T11:58:05.9381807Z Get:12 http://ports.ubuntu.com/ubuntu-ports noble-updates/restricted arm64 Packages [3214 kB]
+2026-12-26T11:58:06.1765322Z Get:13 http://ports.ubuntu.com/ubuntu-ports noble-updates/restricted Translation-en [488 kB]
+2026-12-26T11:58:06.2926646Z Get:14 http://ports.ubuntu.com/ubuntu-ports noble-updates/multiverse arm64 Packages [97.3 kB]
+2026-12-26T11:58:06.4033316Z Get:15 http://ports.ubuntu.com/ubuntu-ports noble-updates/multiverse Translation-en [15.2 kB]
+2026-12-26T11:58:06.5135719Z Get:16 http://ports.ubuntu.com/ubuntu-ports noble-backports/main arm64 Packages [64.9 kB]
+2026-12-26T11:58:06.6241453Z Get:17 http://ports.ubuntu.com/ubuntu-ports noble-backports/universe arm64 Packages [34.8 kB]
+2026-12-26T11:58:06.8847948Z Get:18 http://ports.ubuntu.com/ubuntu-ports noble-security/main arm64 Packages [1397 kB]
+2026-12-26T11:58:07.0139712Z Get:19 http://ports.ubuntu.com/ubuntu-ports noble-security/main Translation-en [261 kB]
+2026-12-26T11:58:07.1271144Z Get:20 http://ports.ubuntu.com/ubuntu-ports noble-security/universe arm64 Packages [1391 kB]
+2026-12-26T11:58:07.2558915Z Get:21 http://ports.ubuntu.com/ubuntu-ports noble-security/universe Translation-en [275 kB]
+2026-12-26T11:58:07.3709650Z Get:22 http://ports.ubuntu.com/ubuntu-ports noble-security/restricted arm64 Packages [3009 kB]
+2026-12-26T11:58:07.5928877Z Get:23 http://ports.ubuntu.com/ubuntu-ports noble-security/restricted Translation-en [453 kB]
+2026-12-26T11:58:12.0088904Z Fetched 17.3 MB in 4s (4206 kB/s)
+2026-12-26T11:58:14.2543437Z Reading package lists...
+2026-12-26T11:58:14.2889956Z Reading package lists...
+2026-12-26T11:58:14.7467451Z Building dependency tree...
+2026-12-26T11:58:14.7475077Z Reading state information...
+2026-12-26T11:58:15.0048502Z The following additional packages will be installed:
+2026-12-26T11:58:15.0054100Z   libblas3 libimagequant0 liblapack3 liblbfgsb0 libraqm0 python3-decorator
+2026-12-26T11:58:15.0055034Z   python3-olefile python3-pil
+2026-12-26T11:58:15.0063359Z Suggested packages:
+2026-12-26T11:58:15.0063957Z   python3-pytest python-pil-doc python-scipy-doc
+2026-12-26T11:58:15.0279535Z The following NEW packages will be installed:
+2026-12-26T11:58:15.0286259Z   libblas3 libimagequant0 liblapack3 liblbfgsb0 libraqm0 python3-decorator
+2026-12-26T11:58:15.0286999Z   python3-numpy python3-olefile python3-pil python3-scipy
+2026-12-26T11:58:15.0881214Z 0 upgraded, 10 newly installed, 0 to remove and 119 not upgraded.
+2026-12-26T11:58:15.0881830Z Need to get 21.5 MB of archives.
+2026-12-26T11:58:15.0882392Z After this operation, 90.0 MB of additional disk space will be used.
+2026-12-26T11:58:15.0883229Z Get:1 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libblas3 arm64 3.12.0-3build1.1 [144 kB]
+2026-12-26T11:58:15.1667509Z Get:2 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libimagequant0 arm64 2.18.0-1build1 [37.1 kB]
+2026-12-26T11:58:15.1865692Z Get:3 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 liblapack3 arm64 3.12.0-3build1.1 [2241 kB]
+2026-12-26T11:58:15.2769404Z Get:4 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 liblbfgsb0 arm64 3.0+dfsg.4-1build1 [27.7 kB]
+2026-12-26T11:58:15.2946103Z Get:5 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libraqm0 arm64 0.10.1-1build1 [14.7 kB]
+2026-12-26T11:58:15.3122644Z Get:6 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 python3-decorator all 5.1.1-5 [10.1 kB]
+2026-12-26T11:58:15.3299925Z Get:7 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 python3-numpy arm64 1:1.26.4+ds-6ubuntu1 [3565 kB]
+2026-12-26T11:58:15.3717742Z Get:8 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 python3-olefile all 0.46-3 [33.8 kB]
+2026-12-26T11:58:15.3898696Z Get:9 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 python3-pil arm64 10.2.0-1ubuntu1.5 [447 kB]
+2026-12-26T11:58:15.4104575Z Get:10 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 python3-scipy arm64 1.11.4-6build1 [15.0 MB]
+2026-12-26T11:58:15.7816080Z Fetched 21.5 MB in 0s (46.8 MB/s)
+2026-12-26T11:58:15.8046873Z Selecting previously unselected package libblas3:arm64.
+2026-12-26T11:58:15.8223740Z (Reading database ... 
+2026-12-26T11:58:15.8224455Z (Reading database ... 5%
+2026-12-26T11:58:15.8224915Z (Reading database ... 10%
+2026-12-26T11:58:15.8225634Z (Reading database ... 15%
+2026-12-26T11:58:15.8226086Z (Reading database ... 20%
+2026-12-26T11:58:15.8226489Z (Reading database ... 25%
+2026-12-26T11:58:15.8226890Z (Reading database ... 30%
+2026-12-26T11:58:15.8227299Z (Reading database ... 35%
+2026-12-26T11:58:15.8227711Z (Reading database ... 40%
+2026-12-26T11:58:15.8229132Z (Reading database ... 45%
+2026-12-26T11:58:15.8229755Z (Reading database ... 50%
+2026-12-26T11:58:15.8349135Z (Reading database ... 55%
+2026-12-26T11:58:16.0176000Z (Reading database ... 60%
+2026-12-26T11:58:16.0927578Z (Reading database ... 65%
+2026-12-26T11:58:16.2100868Z (Reading database ... 70%
+2026-12-26T11:58:16.3698074Z (Reading database ... 75%
+2026-12-26T11:58:16.5111653Z (Reading database ... 80%
+2026-12-26T11:58:16.6209911Z (Reading database ... 85%
+2026-12-26T11:58:16.6923429Z (Reading database ... 90%
+2026-12-26T11:58:16.7772948Z (Reading database ... 95%
+2026-12-26T11:58:16.7773407Z (Reading database ... 100%
+2026-12-26T11:58:16.7773992Z (Reading database ... 220464 files and directories currently installed.)
+2026-12-26T11:58:16.7823503Z Preparing to unpack .../0-libblas3_3.12.0-3build1.1_arm64.deb ...
+2026-12-26T11:58:16.7931937Z Unpacking libblas3:arm64 (3.12.0-3build1.1) ...
+2026-12-26T11:58:16.8188819Z Selecting previously unselected package libimagequant0:arm64.
+2026-12-26T11:58:16.8294795Z Preparing to unpack .../1-libimagequant0_2.18.0-1build1_arm64.deb ...
+2026-12-26T11:58:16.8307311Z Unpacking libimagequant0:arm64 (2.18.0-1build1) ...
+2026-12-26T11:58:16.8544805Z Selecting previously unselected package liblapack3:arm64.
+2026-12-26T11:58:16.8649351Z Preparing to unpack .../2-liblapack3_3.12.0-3build1.1_arm64.deb ...
+2026-12-26T11:58:16.8686986Z Unpacking liblapack3:arm64 (3.12.0-3build1.1) ...
+2026-12-26T11:58:16.9332306Z Selecting previously unselected package liblbfgsb0:arm64.
+2026-12-26T11:58:16.9438679Z Preparing to unpack .../3-liblbfgsb0_3.0+dfsg.4-1build1_arm64.deb ...
+2026-12-26T11:58:16.9450573Z Unpacking liblbfgsb0:arm64 (3.0+dfsg.4-1build1) ...
+2026-12-26T11:58:16.9679997Z Selecting previously unselected package libraqm0:arm64.
+2026-12-26T11:58:16.9785574Z Preparing to unpack .../4-libraqm0_0.10.1-1build1_arm64.deb ...
+2026-12-26T11:58:16.9798412Z Unpacking libraqm0:arm64 (0.10.1-1build1) ...
+2026-12-26T11:58:17.0025778Z Selecting previously unselected package python3-decorator.
+2026-12-26T11:58:17.0132386Z Preparing to unpack .../5-python3-decorator_5.1.1-5_all.deb ...
+2026-12-26T11:58:17.0143910Z Unpacking python3-decorator (5.1.1-5) ...
+2026-12-26T11:58:17.0366414Z Selecting previously unselected package python3-numpy.
+2026-12-26T11:58:17.0476978Z Preparing to unpack .../6-python3-numpy_1%3a1.26.4+ds-6ubuntu1_arm64.deb ...
+2026-12-26T11:58:17.0488684Z Unpacking python3-numpy (1:1.26.4+ds-6ubuntu1) ...
+2026-12-26T11:58:17.2444484Z Selecting previously unselected package python3-olefile.
+2026-12-26T11:58:17.2554574Z Preparing to unpack .../7-python3-olefile_0.46-3_all.deb ...
+2026-12-26T11:58:17.2565421Z Unpacking python3-olefile (0.46-3) ...
+2026-12-26T11:58:17.2792124Z Selecting previously unselected package python3-pil:arm64.
+2026-12-26T11:58:17.2896170Z Preparing to unpack .../8-python3-pil_10.2.0-1ubuntu1.5_arm64.deb ...
+2026-12-26T11:58:17.2905681Z Unpacking python3-pil:arm64 (10.2.0-1ubuntu1.5) ...
+2026-12-26T11:58:17.3355113Z Selecting previously unselected package python3-scipy.
+2026-12-26T11:58:17.3465899Z Preparing to unpack .../9-python3-scipy_1.11.4-6build1_arm64.deb ...
+2026-12-26T11:58:17.3477312Z Unpacking python3-scipy (1.11.4-6build1) ...
+2026-12-26T11:58:17.7567817Z Setting up python3-olefile (0.46-3) ...
+2026-12-26T11:58:17.8673660Z Setting up python3-decorator (5.1.1-5) ...
+2026-12-26T11:58:17.9633605Z Setting up libblas3:arm64 (3.12.0-3build1.1) ...
+2026-12-26T11:58:17.9690926Z update-alternatives: using /usr/lib/aarch64-linux-gnu/blas/libblas.so.3 to provide /usr/lib/aarch64-linux-gnu/libblas.so.3 (libblas.so.3-aarch64-linux-gnu) in auto mode
+2026-12-26T11:58:17.9711627Z Setting up libraqm0:arm64 (0.10.1-1build1) ...
+2026-12-26T11:58:17.9735877Z Setting up libimagequant0:arm64 (2.18.0-1build1) ...
+2026-12-26T11:58:17.9760624Z Setting up liblapack3:arm64 (3.12.0-3build1.1) ...
+2026-12-26T11:58:17.9815474Z update-alternatives: using /usr/lib/aarch64-linux-gnu/lapack/liblapack.so.3 to provide /usr/lib/aarch64-linux-gnu/liblapack.so.3 (liblapack.so.3-aarch64-linux-gnu) in auto mode
+2026-12-26T11:58:17.9835412Z Setting up python3-pil:arm64 (10.2.0-1ubuntu1.5) ...
+2026-12-26T11:58:18.2322381Z Setting up python3-numpy (1:1.26.4+ds-6ubuntu1) ...
+2026-12-26T11:58:19.5336081Z Setting up liblbfgsb0:arm64 (3.0+dfsg.4-1build1) ...
+2026-12-26T11:58:19.5362230Z Setting up python3-scipy (1.11.4-6build1) ...
+2026-12-26T11:58:21.7159921Z Processing triggers for man-db (2.12.0-4build2) ...
+2026-12-26T11:58:21.7187241Z Not building database; man-db/auto-update is not 'true'.
+2026-12-26T11:58:21.7203621Z Processing triggers for libc-bin (2.39-0ubuntu8.13) ...
+2026-12-26T11:58:24.1174217Z 
+2026-12-26T11:58:24.1175296Z Running kernel seems to be up-to-date.
+2026-12-26T11:58:24.1175822Z 
+2026-12-26T11:58:24.1176007Z No services need to be restarted.
+2026-12-26T11:58:24.1176321Z 
+2026-12-26T11:58:24.1176500Z No containers need to be restarted.
+2026-12-26T11:58:24.1176785Z 
+2026-12-26T11:58:24.1176995Z No user sessions are running outdated binaries.
+2026-12-26T11:58:24.1177321Z 
+2026-12-26T11:58:24.1177626Z No VM guests are running outdated hypervisor (qemu) binaries on this host.
+2026-12-26T11:58:25.7553029Z ##[group]Run cd "$RUNNER_TEMP/seed2026"
+2026-12-26T11:58:25.7553646Z [36;1mcd "$RUNNER_TEMP/seed2026"[0m
+2026-12-26T11:58:25.7554167Z [36;1mcompared=$(cat ./*.ounce-core.txt | wc -l)[0m
+2026-12-26T11:58:25.7554945Z [36;1mtest "$compared" -eq 480[0m
+2026-12-26T11:58:25.7555392Z [36;1mcd "$GITHUB_WORKSPACE"[0m
+2026-12-26T11:58:25.7555817Z [36;1m{[0m
+2026-12-26T11:58:25.7556248Z [36;1m  echo "# Analogue Hawking, full length (t = 150)"[0m
+2026-12-26T11:58:25.7556752Z [36;1m  echo[0m
+2026-12-26T11:58:25.7557533Z [36;1m  echo "ounce-core commit: $(git rev-parse HEAD). Python packages: $(dpkg-query -W -f='${Package} ${Version}; ' python3-numpy python3-scipy)"[0m
+2026-12-26T11:58:25.7558346Z [36;1m  echo[0m
+2026-12-26T11:58:25.7558981Z [36;1m  echo "$compared trajectories of seed 2026 (20 from each batch of each case) run under ounce-core: all"[0m
+2026-12-26T11:58:25.7559849Z [36;1m  echo "identical to the same trajectories run natively on this runner's chip."[0m
+2026-12-26T11:58:25.7560515Z [36;1m  echo[0m
+2026-12-26T11:58:25.7561449Z [36;1m  echo "## Seed 2026, 2000 trajectories per case (native)"[0m
+2026-12-26T11:58:25.7561976Z [36;1m  echo[0m
+2026-12-26T11:58:25.7562558Z [36;1m  $CLEAN /usr/bin/python3 -B "$SCRIPT" verdict "$RUNNER_TEMP/seed2026" 2000 | sed 's/^/    /'[0m
+2026-12-26T11:58:25.7563201Z [36;1m  echo[0m
+2026-12-26T11:58:25.7563761Z [36;1m  echo "## Seed 2028, 8000 trajectories per case (native, not run under ounce-core)"[0m
+2026-12-26T11:58:25.7564653Z [36;1m  echo[0m
+2026-12-26T11:58:25.7565242Z [36;1m  $CLEAN /usr/bin/python3 -B "$SCRIPT" verdict "$RUNNER_TEMP/seed2028" 8000 | sed 's/^/    /'[0m
+2026-12-26T11:58:25.7565899Z [36;1m} > "$RUNNER_TEMP/RESULTS.md"[0m
+2026-12-26T11:58:25.7566479Z [36;1mcat "$RUNNER_TEMP/RESULTS.md" | tee -a "$GITHUB_STEP_SUMMARY"[0m
+2026-12-26T11:58:25.7567254Z [36;1mcat "$RUNNER_TEMP"/seed2026/*.ounce-core.txt > "$RUNNER_TEMP/ounce-core-trajectories.txt"[0m
+2026-12-26T11:58:25.7590403Z shell: /usr/bin/bash -e {0}
+2026-12-26T11:58:25.7590829Z env:
+2026-12-26T11:58:25.7591493Z   CLEAN: env -i HOME=/tmp PATH=/usr/bin:/bin LC_ALL=C.UTF-8 OPENBLAS_CORETYPE=ARMV8 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+2026-12-26T11:58:25.7592287Z   SCRIPT: tools/analogue-hawking/ounce_twa_full.py
+2026-12-26T11:58:25.7592770Z ##[endgroup]
+2026-12-26T12:00:08.5565872Z # Analogue Hawking, full length (t = 150)
+2026-12-26T12:00:08.5572042Z 
+2026-12-26T12:00:08.5572800Z ounce-core commit: 02e354ea166bc04f241e6e301b1a97954f6268c9. Python packages: python3-numpy 1:1.26.4+ds-6ubuntu1; python3-scipy 1.11.4-6build1; 
+2026-12-26T12:00:08.5573511Z 
+2026-12-26T12:00:08.5573859Z 480 trajectories of seed 2026 (20 from each batch of each case) run under ounce-core: all
+2026-12-26T12:00:08.5574793Z identical to the same trajectories run natively on this runner's chip.
+2026-12-26T12:00:08.5575199Z 
+2026-12-26T12:00:08.5575418Z ## Seed 2026, 2000 trajectories per case (native)
+2026-12-26T12:00:08.5575739Z 
+2026-12-26T12:00:08.5576351Z     horizon: 2000 trajectories; window statistic R = -2.402e-06 +- 7.74e-07 (-3.10 sigma); deepest A(rho) for 1.0..1.6 = -3.58e-05 +- 1.86e-06 at rho 1.25
+2026-12-26T12:00:08.5577565Z     control_step: 2000 trajectories; window statistic R = -8.770e-08 +- 2.73e-07 (-0.32 sigma); deepest A(rho) for 1.0..1.6 = -2.25e-06 +- 1.32e-06 at rho 1.55
+2026-12-26T12:00:08.5578796Z     control_uniform: 2000 trajectories; window statistic R = -5.238e-07 +- 2.74e-07 (-1.91 sigma); deepest A(rho) for 1.0..1.6 = -9.62e-07 +- 1.38e-06 at rho 1.05
+2026-12-26T12:00:08.5579810Z     pass mark (horizon R at least 3 sigma below zero, both controls within 2 sigma): PASS
+2026-12-26T12:00:08.5580262Z 
+2026-12-26T12:00:08.5580564Z ## Seed 2028, 8000 trajectories per case (native, not run under ounce-core)
+2026-12-26T12:00:08.5580972Z 
+2026-12-26T12:00:08.5581514Z     horizon: 8000 trajectories; window statistic R = -2.132e-06 +- 4.25e-07 (-5.01 sigma); deepest A(rho) for 1.0..1.6 = -3.49e-05 +- 9.04e-07 at rho 1.25
+2026-12-26T12:00:08.5583099Z     control_step: 8000 trajectories; window statistic R = 7.991e-08 +- 1.49e-07 (+0.54 sigma); deepest A(rho) for 1.0..1.6 = -4.83e-07 +- 6.11e-07 at rho 1.35
+2026-12-26T12:00:08.5585096Z     control_uniform: 8000 trajectories; window statistic R = -3.706e-08 +- 1.32e-07 (-0.28 sigma); deepest A(rho) for 1.0..1.6 = -1.59e-06 +- 5.44e-07 at rho 1.15
+2026-12-26T12:00:08.5586117Z     pass mark (horizon R at least 3 sigma below zero, both controls within 2 sigma): PASS
+2026-12-26T12:00:08.5688034Z ##[group]Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+2026-12-26T12:00:08.5688702Z with:
+2026-12-26T12:00:08.5689053Z   name: hawking-results
+2026-12-26T12:00:08.5689659Z   path: /home/runner/work/_temp/RESULTS.md
+/home/runner/work/_temp/ounce-core-trajectories.txt
+
+2026-12-26T12:00:08.5690324Z   if-no-files-found: error
+2026-12-26T12:00:08.5690738Z   compression-level: 6
+2026-12-26T12:00:08.5691125Z   overwrite: false
+2026-12-26T12:00:08.5691508Z   include-hidden-files: false
+2026-12-26T12:00:08.5691941Z   archive: true
+2026-12-26T12:00:08.5692715Z env:
+2026-12-26T12:00:08.5693361Z   CLEAN: env -i HOME=/tmp PATH=/usr/bin:/bin LC_ALL=C.UTF-8 OPENBLAS_CORETYPE=ARMV8 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+2026-12-26T12:00:08.5694161Z   SCRIPT: tools/analogue-hawking/ounce_twa_full.py
+2026-12-26T12:00:08.5694999Z ##[endgroup]
+2026-12-26T12:00:08.6997371Z Multiple search paths detected. Calculating the least common ancestor of all paths
+2026-12-26T12:00:08.6999419Z The least common ancestor is /home/runner/work/_temp. This will be the root directory of the artifact
+2026-12-26T12:00:08.7000183Z With the provided path, there will be 2 files uploaded
+2026-12-26T12:00:08.7003762Z Artifact name is valid!
+2026-12-26T12:00:08.7004563Z Root directory input is valid!
+2026-12-26T12:00:08.8900069Z Uploading artifact: hawking-results.zip
+2026-12-26T12:00:08.8935480Z Beginning upload of artifact content to blob storage
+2026-12-26T12:00:08.9584066Z Uploaded bytes 20040
+2026-12-26T12:00:08.9705210Z Finished uploading artifact content to blob storage!
+2026-12-26T12:00:08.9706091Z SHA256 digest of uploaded artifact is 1016feb7cbaad267e37ecadbdf5e9be197dd9dd1dc3615789490f3cd66d974cf
+2026-12-26T12:00:08.9706808Z Finalizing artifact upload
+2026-12-26T12:00:09.3153318Z Artifact hawking-results successfully finalized. Artifact ID 17911360087
+2026-12-26T12:00:09.3154560Z Artifact hawking-results has been successfully uploaded! Final size is 20040 bytes. Artifact ID is 17911360087
+2026-12-26T12:00:09.3165498Z Artifact download URL: https://github.com/hffgzktbcc-blip/ounce-core/actions/runs/51940260295/artifacts/17911360087
+2026-12-26T12:00:09.3369236Z Post job cleanup.
+2026-12-26T12:00:09.4140048Z [command]/usr/bin/git version
+2026-12-26T12:00:09.4178598Z git version 2.56.1
+2026-12-26T12:00:09.4215735Z Temporarily overriding HOME='/home/runner/work/_temp/644b2771-b512-428e-8913-644bb556e414' before making global git config changes
+2026-12-26T12:00:09.4216958Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-26T12:00:09.4221190Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/ounce-core/ounce-core
+2026-12-26T12:00:09.4265628Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-26T12:00:09.4301436Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-26T12:00:09.4563375Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-26T12:00:09.4590161Z http.https://github.com/.extraheader
+2026-12-26T12:00:09.4604533Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-26T12:00:09.4641584Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-26T12:00:09.4889547Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-26T12:00:09.4927197Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-26T12:00:09.5322896Z Cleaning up orphan processes
+2026-12-26T12:00:09.5756675Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@11d5960a326750d5838078e36cf38b85af677262. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

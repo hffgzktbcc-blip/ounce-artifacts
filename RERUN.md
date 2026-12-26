@@ -19,7 +19,7 @@ pins (`ran: check ...`) come from an `Assay` commit or a pinned `check.py`
 SHA-256 hash on the same line. When several pins are listed, read the folder's
 README/RECEIPT for which is which.
 
-38 results: 11 rerunnable, 15 commit only, 12 not rerunnable.
+39 results: 11 rerunnable, 16 commit only, 12 not rerunnable.
 
 - `analogue-hawking/2026-12-02/` | ran: not rerunnable | rerun: not recorded
 - `analogue-hawking/2026-12-09-ounce-core/` | ran: `3759bf0` | rerun: `env -i PATH=/usr/bin OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 OPENBLAS_CORETYPE=ARMV8 PYTHONDONTWRITEBYTECODE=1 HOME=/tmp ounce-core run-elf ~/hawking-rootfs/usr/bin/python3.12 --cpu=<interpreter|tier3|tier4> --root=~/hawking-rootfs --deterministic --inherit-env --max-insns=1000000000000 -- /work/ounce_twa_small.py > out_<engine>.txt`
@@ -29,6 +29,7 @@ README/RECEIPT for which is which.
 - `analogue-hawking/2026-12-13-native-reference/` | ran: not rerunnable | rerun: not recorded
 - `analogue-hawking/2026-12-13-ounce-core-science/` | ran: not rerunnable | rerun: `/tmp/fuzzbuild-njit/release/ounce-core run-elf /tmp/hawking-rootfs/usr/bin/python3.12 --cpu=tier4 --root=/tmp/hawking-rootfs --deterministic --inherit-env --max-insns=1000000000000 -- /work/hawking_twa_science.py > out_tier4.txt`
 - `analogue-hawking/2026-12-13-tier4-count/` | ran: not rerunnable | rerun: `./run.sh`
+- `analogue-hawking/2026-12-26-full-length/` | ran: `d3e165658c59b35b3dccf31141b0e15520639d3a`, `02e354ea166bc04f241e6e301b1a97954f6268c9` | rerun: not recorded
 - `bigtech-m3/2026-11-29/` | ran: `6124d860814f794be0d35e4f0d510f4ef91ab8f8`, `801536a75a714c3c2e3cc779d9e8d7b76daf6f2e` | rerun: not recorded
 - `decode-oracle/2026-12-06/` | ran: `a04a8e5029a33e304f00832eabc0777d77b8a127` | rerun: `sh -c 'cd tools/decode-oracle && cargo build --release --locked && cd ../.. && ./tools/decode-oracle/target/release/decode-oracle --sweep --seed 20261206 --count 1000000 --elf tests/linux-elf/bin/*.elf --out decode-oracle-1m-20261206.json'`
 - `external-validation/2026-12-04/` | ran: `a5dad958addc5d09c76061cf0e87c026e3f0dd9c`, `a513488` | rerun: not recorded

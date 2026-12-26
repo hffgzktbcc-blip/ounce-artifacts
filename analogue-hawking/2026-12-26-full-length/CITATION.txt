@@ -1,0 +1,19 @@
+The full-length analogue Hawking simulation (tools/analogue-hawking/hawking_tw.py, t = 150, N = 512, sound speed
+stepping from 1.0 to 0.25; controls without a horizon) on ARM64 runners, with 480 of its trajectories also run under
+ounce-core. ounce-core Actions run 51940260295, workflow verify-hawking.yml, 26 December 2026.
+Run on ounce-core commit d3e165658c59b35b3dccf31141b0e15520639d3a; the runner built GitHub's test merge 02e354e, which has the same files.
+
+Emulator: the first 20 trajectories of each of the 8 batches of each of the 3 cases (480 of 6,000, seed 2026) gave the
+same sha256, one by one, under ounce-core Tier-3 and natively on the same runner. The other 5,520 ran natively only.
+
+Model, seed 2026 (2,000 trajectories per case, native): horizon window statistic 3.10 sigma below zero, controls
+0.32 and 1.91 sigma. These are the values of the x86-64 run in ../2026-12-02/ to every printed digit; the final-time
+densities differ from that archive by at most 4.6e-7, on densities of about 1,000 to 2,000.
+Model, seed 2028 (8,000 trajectories per case, native): horizon 5.01 sigma below zero, controls 0.54 and 0.28 sigma.
+The seed, the sample count and the pass mark (horizon at least 3 sigma below zero, both controls within 2 sigma) were
+committed before this run. An earlier repeat with seed 2027 and 2,000 trajectories missed the mark (2.84 sigma,
+../2026-12-13-native-reference/).
+
+This checks a computer model of a fluid analogue, and an emulator. It is not a measurement of any black hole.
+No input data: the simulation draws its own vacuum noise from the seeds. The density arrays are not stored here; the
+runner artifacts that hold them expire 90 days after the run.
