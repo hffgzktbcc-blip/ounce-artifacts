@@ -1,0 +1,3 @@
+Arm's own test programs for the SVE string functions of ARM-software/optimized-routines, run natively and under
+ounce-core. No source or input data is stored here: the upstream commit is pinned in RESULTS.md.
+Run on ounce-core commit aa4cf269285b51af521cb5261e5fe10068916c72; the runner built GitHub's test merge caaab50, which has the same files.
