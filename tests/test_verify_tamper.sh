@@ -36,7 +36,7 @@ if ! (cd "$scratch" && tar xf "$tmp/tree.tar"); then
 fi
 
 expect_pass() {
-  out=$(cd "$scratch" && ./verify.sh 2>&1)
+  out=$(cd "$scratch" && PATH="${2:-$PATH}" ./verify.sh 2>&1)
   rc=$?
   if [ "$rc" -eq 0 ]; then
     passed=$((passed + 1))
@@ -73,6 +73,34 @@ restore() {
 }
 
 expect_pass "baseline clean scratch copy"
+
+# Exercise both hash implementations on the same complete archive, with a
+# restricted PATH so the fallback cannot accidentally use sha256sum.
+for tool in sha256sum shasum; do
+  hashbin="$tmp/path-$tool"
+  mkdir "$hashbin" || exit 1
+  for t in sh find dirname awk cut; do
+    ln -s "$(command -v "$t")" "$hashbin/$t" || exit 1
+  done
+  if command -v "$tool" >/dev/null 2>&1; then
+    ln -s "$(command -v "$tool")" "$hashbin/$tool" || exit 1
+    expect_pass "archive with only $tool" "$hashbin"
+  else
+    echo "SKIP archive with only $tool: not installed"
+  fi
+done
+
+nohash="$tmp/path-nohash"
+mkdir "$nohash" || exit 1
+out=$(cd "$scratch" && PATH="$nohash" ./verify.sh 2>&1)
+rc=$?
+if [ "$rc" -eq 1 ] && [ "$out" = "ERROR: need sha256sum or shasum" ]; then
+  passed=$((passed + 1))
+  echo "PASS no hash tool: exit 1 with one clear message"
+else
+  failed=$((failed + 1))
+  echo "FAIL no hash tool: exit $rc: $out"
+fi
 
 tamper SITEMAP.md
 expect_fail "top-level file edit (SITEMAP.md)" "MISMATCH ./SITEMAP.md"
