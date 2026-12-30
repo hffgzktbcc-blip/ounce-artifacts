@@ -30,3 +30,12 @@ after tier4    best  3242.12 s  median  3242.12 s  best CPU  3238.40 s
 ## workload 3, BENCH_ONLY='before tier4'
 == build Lua with make and gcc, then run it (stdout 7688c1233c7d)
 before tier4   best  3432.89 s  median  3432.89 s  best CPU  3428.70 s
+
+## workload 4, BENCH_ONLY='after tier3,qemu-user' (qemu-aarch64 8.2.2)
+== published transit-timing check (Python) (stdout febec7dc6659)
+after tier3    best  2362.87 s  median  2362.87 s  best CPU  2362.33 s
+qemu-user      best   126.75 s  median   126.75 s  best CPU   126.68 s
+
+## workload 4, BENCH_ONLY='after tier4'
+== published transit-timing check (Python) (stdout febec7dc6659)
+after tier4    best  1239.53 s  median  1239.53 s  best CPU  1239.22 s
