@@ -1,0 +1,8 @@
+# strace -f -qq -e trace=%network over: run-elf /usr/bin/python3 --root=ROOT -- -c "$(cat curl.py)"
+0 'hello\n' 
+0 'sent by curl' 
+7 curl: (7) Failed to connect to 192.0.2.1:80 after 2 ms: Could not connect to server
+host network system calls recorded by strace: 0
+
+# control: the same filter over a native python3 that makes, binds and listens on one socket
+host network system calls recorded by strace: 5
