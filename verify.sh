@@ -9,6 +9,17 @@
 # Exits 1 on a malformed hash, a mismatch, a missing or unlisted file, or zero verified files.
 # Run from the repository or extracted archive root.
 fail=0; files=0
+# macOS commonly provides shasum rather than GNU sha256sum.
+if command -v sha256sum >/dev/null 2>&1; then
+  hash_tool=sha256sum
+  hash_file() { sha256sum "$1"; }
+elif command -v shasum >/dev/null 2>&1; then
+  hash_tool='shasum -a 256'
+  hash_file() { shasum -a 256 "$1"; }
+else
+  echo "ERROR: need sha256sum or shasum" >&2
+  exit 1
+fi
 # An extracted archive may itself be inside another checkout.
 if [ -e .git ] && git rev-parse --is-inside-work-tree >/dev/null 2>&1; then
   manifests=$(
@@ -34,11 +45,11 @@ while IFS= read -r m; do
       bad="${bad:+$bad and }has ${#h} characters instead of 64"
     fi
     if [ -n "$bad" ]; then
-      echo "MALFORMED $m:$line: malformed hash '$h' for '$f' $bad; expected exactly 64 lowercase hex characters in '<hash>  <file>'. Fix the line with the output of: sha256sum '$d/$f'"
+      echo "MALFORMED $m:$line: malformed hash '$h' for '$f' $bad; expected exactly 64 lowercase hex characters in '<hash>  <file>'. Fix the line with the output of: $hash_tool '$d/$f'"
       fail=1; continue
     fi
     if [ ! -f "$d/$f" ]; then echo "MISSING $d/$f"; fail=1; continue; fi
-    got=$(sha256sum "$d/$f" | cut -d' ' -f1)
+    got=$(hash_file "$d/$f" | cut -d' ' -f1)
     if [ "$got" != "$h" ]; then echo "MISMATCH $d/$f"; fail=1; else files=$((files+1)); fi
   done < "$m"
 done <<EOF
@@ -55,7 +66,7 @@ fi
 # consistently is a forged copy; the git commit is the external anchor.
 if [ -f ./verify.sh ] && [ -f ./README.md ]; then
   pinned=$(awk '$2 == "verify.sh" && $3 == "sha256:" { print $4; exit }' README.md)
-  got=$(sha256sum ./verify.sh | cut -d' ' -f1)
+  got=$(hash_file ./verify.sh | cut -d' ' -f1)
   if [ "$got" != "$pinned" ]; then
     echo "MISMATCH verify.sh (sha256 $got does not match the hash pinned in README.md${pinned:+: $pinned})"
     fail=1

@@ -143,7 +143,7 @@ docker run --rm -it --network none --read-only -v "$PWD":/data:ro -w /data pytho
 
 Every result folder has a `MANIFEST.txt` listing the sha256 checksum of each file in it. A checksum is a fingerprint of the file's contents; it changes if the file changes. The root `MANIFEST.txt` lists the top-level files, the files under `scripts/` and `.github/`, `tests/test_verify_tamper.sh`, and `verify.sh` itself, so edits to any of those are checked too.
 
-- verify.sh sha256: e660f7f7cc3319935f702bf44f7ff0d6c9423625bc97b0dafed3d106712c858a
+- verify.sh sha256: e954918ec8e80899979ef444a7377a9787f4d9f96c77a9f896e4dba01888c7b6
 
 That line pins the sha256 of `verify.sh`. `./verify.sh` reads it and fails if `verify.sh` on disk has a different hash, and the root `MANIFEST.txt` lists the same hash.
 
