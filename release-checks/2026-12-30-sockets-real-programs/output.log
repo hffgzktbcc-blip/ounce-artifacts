@@ -1,0 +1,52 @@
+=== versions
+Python 3.14.11
+v26.15.1
+curl 8.24.0 (aarch64-alpine-linux-musl) libcurl/8.24.0 OpenSSL/3.5.10 zlib/1.4 brotli/1.2.1 zstd/1.6.0 c-ares/1.34.9 libidn2/2.3.8 libpsl/0.21.5 nghttp2/1.71.0
+Redis server v=8.8.1 sha=00000000:1 malloc=libc bits=64 build=7cd0060c10a37eaa
+git version 2.56.1
+ruby 4.0.10 (2026-11-19 revision a704b7cd95) +PRISM [aarch64-linux-musl]
+openjdk version "21.0.13.1" 2026-11-17
+=== python: threaded HTTP server and urllib
+you asked for /one
+you asked for /two
+you asked for /three
+you asked for /by-name
+done
+=== python: asyncio over TCP and a Unix socket
+['CLIENT 0', 'CLIENT 1', 'CLIENT 2', 'CLIENT 3', 'CLIENT 4', 'CLIENT 5', 'CLIENT 6', 'CLIENT 7', 'CLIENT 8', 'CLIENT 9', 'CLIENT 10', 'CLIENT 11', 'CLIENT 12', 'CLIENT 13', 'CLIENT 14', 'CLIENT 15', 'CLIENT 16', 'CLIENT 17', 'CLIENT 18', 'CLIENT 19']
+OVER A UNIX SOCKET
+=== python server, curl client
+0 'hello\n' 
+0 'sent by curl' 
+7 curl: (7) Failed to connect to 192.0.2.1:80 after 5 ms: Could not connect to server
+=== node: http server and client
+node answers /0
+node answers /1
+node answers /2
+node answers /3
+node answers /4
+closed
+=== redis-server and redis-cli
+OK
+hello from redis
+1
+2
+3
+c
+b
+a
+server exit 0
+=== git clone over HTTP from python
+served over a socket
+first
+=== ruby: TCPServer
+0 hello
+1 hello
+2 hello
+=== java: ServerSocket
+java heard you
+=== what stays refused (ends as a deadlock: nothing connects)
+lookup: [Errno 97] Address family not supported by protocol
+inet6: [Errno 97] Address family not supported by protocol
+waiting
+run-elf: DIAGNOSIS: deadlock: every guest thread is blocked and none can wake another (tid 1 waiting to read, write, select, accept or connect)
