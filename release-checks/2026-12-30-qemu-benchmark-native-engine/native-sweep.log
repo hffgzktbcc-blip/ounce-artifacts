@@ -1,0 +1,46 @@
+# 30 December 2026. Apple M3, Ubuntu aarch64 virtual machine, ounce-core 1ec5622f built with --features nce.
+# First: every tests/linux-elf program with an .expected file, --cpu=native, failures re-run on the default engine.
+blockedio native_rc=70 default_rc=0 [run-elf] engine=Native instructions=n/a syscalls=0 run-elf: DIAGNOSIS: fork under --cpu=native: the native address space cannot be copied at pc=0x210558
+busychild native_rc=70 default_rc=0 [run-elf] engine=Native instructions=n/a syscalls=0 run-elf: DIAGNOSIS: fork under --cpu=native: the native address space cannot be copied at pc=0x21020c
+cntvct not-comparable default_rc=0
+cpuitimer native_rc=70 default_rc=0 [run-elf] engine=Native instructions=n/a syscalls=0 run-elf: DIAGNOSIS: fork under --cpu=native: the native address space cannot be copied at pc=0x210984
+filetimes not-comparable default_rc=0
+forkrandom native_rc=70 default_rc=0 [run-elf] engine=Native instructions=n/a syscalls=0 run-elf: DIAGNOSIS: fork under --cpu=native: the native address space cannot be copied at pc=0x2101a0
+futexkeys native_rc=73 default_rc=0 [run-elf] engine=Native instructions=n/a syscalls=0 run-elf: DIAGNOSIS: deadlock: every guest thread is blocked and none can wake another (tid 1 in futex on 0x2
+itimer native_rc=73 default_rc=0 [run-elf] engine=Native instructions=n/a syscalls=0 run-elf: DIAGNOSIS: guest made no syscall for 5000 ms (pc=0x10126dc); stopped it as a spin loop
+lockfair native_rc=1 default_rc=0 [run-elf] engine=Native instructions=n/a syscalls=17
+pausewait native_rc=70 default_rc=0 [run-elf] engine=Native instructions=n/a syscalls=0 run-elf: DIAGNOSIS: fork under --cpu=native: the native address space cannot be copied at pc=0x210274
+pifutex native_rc=73 default_rc=0 [run-elf] engine=Native instructions=n/a syscalls=0 run-elf: DIAGNOSIS: deadlock: every guest thread is blocked and none can wake another (tid 1 in futex on 0x2
+pipebig native_rc=70 default_rc=0 [run-elf] engine=Native instructions=n/a syscalls=0 run-elf: DIAGNOSIS: fork under --cpu=native: the native address space cannot be copied at pc=0x210adc
+pipefull native_rc=70 default_rc=0 [run-elf] engine=Native instructions=n/a syscalls=0 run-elf: DIAGNOSIS: fork under --cpu=native: the native address space cannot be copied at pc=0x210fc8
+pipeline not-comparable default_rc=0
+pollsig native_rc=70 default_rc=0 [run-elf] engine=Native instructions=n/a syscalls=0 run-elf: DIAGNOSIS: fork under --cpu=native: the native address space cannot be copied at pc=0x210318
+polltimeout native_rc=70 default_rc=0 [run-elf] engine=Native instructions=n/a syscalls=0 run-elf: DIAGNOSIS: fork under --cpu=native: the native address space cannot be copied at pc=0x210350
+pollwait native_rc=70 default_rc=0 [run-elf] engine=Native instructions=n/a syscalls=0 run-elf: DIAGNOSIS: fork under --cpu=native: the native address space cannot be copied at pc=0x210324
+pollyield native_rc=70 default_rc=0 [run-elf] engine=Native instructions=n/a syscalls=0 run-elf: DIAGNOSIS: fork under --cpu=native: the native address space cannot be copied at pc=0x210768
+procsched native_rc=70 default_rc=0 [run-elf] engine=Native instructions=n/a syscalls=0 run-elf: DIAGNOSIS: fork under --cpu=native: the native address space cannot be copied at pc=0x2110cc
+robust native_rc=70 default_rc=0 [run-elf] engine=Native instructions=n/a syscalls=0 run-elf: DIAGNOSIS: fork under --cpu=native: the native address space cannot be copied at pc=0x210eac
+shmfork native_rc=70 default_rc=0 [run-elf] engine=Native instructions=n/a syscalls=0 run-elf: DIAGNOSIS: fork under --cpu=native: the native address space cannot be copied at pc=0x210350
+signalfd native_rc=124 default_rc=0
+sigpipe native_rc=70 default_rc=0 [run-elf] engine=Native instructions=n/a syscalls=0 run-elf: DIAGNOSIS: fork under --cpu=native: the native address space cannot be copied at pc=0x210880
+sigsuspend native_rc=70 default_rc=0 [run-elf] engine=Native instructions=n/a syscalls=0 run-elf: DIAGNOSIS: fork under --cpu=native: the native address space cannot be copied at pc=0x210404
+sigwait native_rc=124 default_rc=0
+sleepside native_rc=70 default_rc=0 [run-elf] engine=Native instructions=n/a syscalls=0 run-elf: DIAGNOSIS: fork under --cpu=native: the native address space cannot be copied at pc=0x2103c0
+stopcont native_rc=70 default_rc=0 [run-elf] engine=Native instructions=n/a syscalls=0 run-elf: DIAGNOSIS: fork under --cpu=native: the native address space cannot be copied at pc=0x2105fc
+threadsleep native_rc=124 default_rc=0
+timedwaits native_rc=73 default_rc=0 [run-elf] engine=Native instructions=n/a syscalls=0 run-elf: DIAGNOSIS: guest made no syscall for 5000 ms (pc=0x2107e0); stopped it as a spin loop
+timeorder native_rc=0 default_rc=0 [run-elf] engine=Native instructions=n/a syscalls=141
+waitintr native_rc=124 default_rc=0
+programs=51 native_only_failures=28
+
+# Then: the failures that are not fork, on c5ddb079 (before) and 1ec5622f (after).
+futexkeys before=73 after=73 same_stdout=yes
+itimer before=73 after=73 same_stdout=yes
+lockfair before=1 after=1 same_stdout=yes
+pifutex before=73 after=73 same_stdout=yes
+signalfd before=124 after=124 same_stdout=yes
+sigwait before=124 after=124 same_stdout=yes
+threadsleep before=124 after=124 same_stdout=yes
+timedwaits before=73 after=73 same_stdout=yes
+timeorder before=0 after=0 same_stdout=yes
+waitintr before=124 after=124 same_stdout=yes

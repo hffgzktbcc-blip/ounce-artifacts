@@ -19,7 +19,7 @@ pins (`ran: check ...`) come from an `Assay` commit or a pinned `check.py`
 SHA-256 hash on the same line. When several pins are listed, read the folder's
 README/RECEIPT for which is which.
 
-51 results: 17 rerunnable, 22 commit only, 12 not rerunnable.
+52 results: 17 rerunnable, 23 commit only, 12 not rerunnable.
 
 - `analogue-hawking/2026-12-02/` | ran: not rerunnable | rerun: not recorded
 - `analogue-hawking/2026-12-09-ounce-core/` | ran: `3759bf0` | rerun: `env -i PATH=/usr/bin OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 OPENBLAS_CORETYPE=ARMV8 PYTHONDONTWRITEBYTECODE=1 HOME=/tmp ounce-core run-elf ~/hawking-rootfs/usr/bin/python3.12 --cpu=<interpreter|tier3|tier4> --root=~/hawking-rootfs --deterministic --inherit-env --max-insns=1000000000000 -- /work/ounce_twa_small.py > out_<engine>.txt`
@@ -56,6 +56,7 @@ README/RECEIPT for which is which.
 - `quantum-software/2026-12-27/` | ran: `65369cb7709803513a0faf1ade4acb6662561844` | rerun: not recorded
 - `release-checks/2026-12-28-v1.3.0/` | ran: `a2daaf766ff9a34dc95bc1edd39648f0b2c46c50`, `3368938b5a8776ae31f6ba7b77ed4680545a56ba` | rerun: `./run.sh`
 - `release-checks/2026-12-29-speed-v1.2.0-v1.3.0/` | ran: `34b35a8030961b5bde128d48a4b17fbac0e35396`, `a2daaf766ff9a34dc95bc1edd39648f0b2c46c50` | rerun: not recorded
+- `release-checks/2026-12-30-qemu-benchmark-native-engine/` | ran: `1ec5622f0b5a0f675d2817a9a1882f56f306f8af`, `c5ddb07923f63e2543fe0242875dedb7fd6879a8` | rerun: not recorded
 - `release-checks/2026-12-30-real-programs-before-after/` | ran: `e7d1c8db99dbfa359903b009bed29418ea68d7ce`, `c5ddb07923f63e2543fe0242875dedb7fd6879a8`, `93ec3677a6798c2d186464baae8614781d391121` | rerun: not recorded
 - `science-programs/2026-12-26/` | ran: `4274fabbcc90f743754f5c6fcabf357a968f9324`, `eebbe0a4f159ab25f104f46fe3690a81420293a6` | rerun: not recorded
 - `skeptic/2026-12-08/` | ran: `0694f88`, `7896a37`, `cb2c69d`, `e810e41`, `15f315d` | rerun: not recorded
