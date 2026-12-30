@@ -22,6 +22,21 @@ Best time in seconds, with the slowest run in brackets.
 - Tier-3, the default, took 12 to 13% less time on the three pipelines.
 - The gcc build did not get faster: about 18 minutes on Tier-3 and 54 on Tier-4.
 
+## One check against QEMU
+
+The Python transit-timing check of [papers/2202.03401](../../papers/2202.03401/2026-12-09/) is one process, so it also
+ran under QEMU's user mode (`qemu-aarch64` 8.2.2, `-L` on the same root, same Python binary). One run each, on the
+"after" build only.
+
+| Engine | Seconds |
+|---|---|
+| QEMU | 127 |
+| ounce-core Tier-4 | 1240 |
+| ounce-core Tier-3 (default) | 2363 |
+
+All three printed the receipt's recorded output. ounce-core took about 10 times as long as QEMU on Tier-4 and 19 times
+as long on Tier-3.
+
 ## Checks
 
 Every run exited 0, and the four builds printed the same bytes for each job. The first three outputs also match the
@@ -38,5 +53,5 @@ aarch64 roots held BusyBox 1.38.0 for the pipelines, and gcc 15.2.0, make 4.4.1 
 ## Limits
 
 One machine and four jobs. The word-count runs differ by up to half between runs, so read its small Tier-3 change as
-noise. The Lua job ran once per build. There is no QEMU or native-speed comparison here: these jobs start other
-programs, which QEMU's user mode does not follow without `binfmt_misc`.
+noise. The Lua job ran once per build. The four jobs have no QEMU comparison: they start other programs, which
+QEMU's user mode does not follow without `binfmt_misc`. Nothing here is compared with native speed.
