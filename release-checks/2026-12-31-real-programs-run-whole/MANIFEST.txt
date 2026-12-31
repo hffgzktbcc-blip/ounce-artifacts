@@ -1,6 +1,6 @@
 # sha256 of every file here. Whole real programs under ounce-core, 31 December 2026.
 52abf9619b7519ddb66c53a49b887d6844fd68fbef22bb84bef8585441c11aba  PROVENANCE.md
-cc20cdeb159cdd22b88d8434593fc08deca70880ee5e873a97abe138e0c5ffa7  README.md
+e6be2ae3f5869555d0737b3667bb26d62813a7c8d649e35cc24d79ea6dd91ffe  README.md
 369b49759ef7393706169bcae6d55576edc6df4ef6376dc7f0839191afd0d87b  apk.py
 cfc7b1f58c8f0eae590a4fae4fb15d6902dc3ff66acab53c039baf03307fba88  assemble-and-run.sh
 742084af1b960b8ba09e68d463528e713322819ced41a7e9ac146f9314de3d2a  copylinks.py

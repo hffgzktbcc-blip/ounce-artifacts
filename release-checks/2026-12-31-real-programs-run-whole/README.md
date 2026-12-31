@@ -25,7 +25,7 @@ from [reference.log](reference.log), which [reference.sh](reference.sh) wrote wi
 ## What does not work
 
 nginx with worker processes stops at `ioctl(FIOASYNC)`, which answers "not a tty", so no worker starts
-([nginx-workers.log](nginx-workers.log), a short run of the same configuration by
+([nginx-workers.log](nginx-workers.log), a short run with the same worker settings by
 [nginx-workers.sh](nginx-workers.sh)). In [tier3.log](tier3.log) the job ran until the 900 second limit.
 
 ## The logs
