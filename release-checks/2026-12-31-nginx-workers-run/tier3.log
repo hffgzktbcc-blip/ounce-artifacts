@@ -1,0 +1,11 @@
+== nginx serves files: rc=0 7.4 s
+hello from nginx
+6251e5743b6fd6a7d606130bdf7c15077ce85ebd3a0fdee284d15a46df199e38  -
+6251e5743b6fd6a7d606130bdf7c15077ce85ebd3a0fdee284d15a46df199e38  -
+30
+33
+
+  stderr: [run-elf] unimplemented Linux syscall 0: returning -ENOSYS
+[run-elf] unimplemented Linux syscall 0: returning -ENOSYS
+[run-elf] engine=Tier-3 instructions=360190267 syscalls=16921
+

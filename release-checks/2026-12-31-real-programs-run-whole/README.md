@@ -28,6 +28,9 @@ nginx with worker processes stops at `ioctl(FIOASYNC)`, which answers "not a tty
 ([nginx-workers.log](nginx-workers.log), a short run with the same worker settings by
 [nginx-workers.sh](nginx-workers.sh)). In [tier3.log](tier3.log) the job ran until the 900 second limit.
 
+Since [pull request 1768](https://github.com/hffgzktbcc-blip/ounce-core/pull/1768) it runs: see
+[2026-12-31-nginx-workers-run](../2026-12-31-nginx-workers-run/).
+
 ## The logs
 
 - [tier3.log](tier3.log) comes from [jobs.py](jobs.py) before two changes: the one-process nginx job was added, and
