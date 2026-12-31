@@ -1,0 +1,12 @@
+tier3.log: php: matches
+tier3.log: postgres: matches
+tier3.log: ffmpeg: matches
+tier3.log: cmake: matches
+tier3-added.log: nginx: matches
+tier3-added.log: files: matches
+tier4.log: php: matches
+tier4.log: postgres: matches
+tier4.log: nginx: matches
+tier4.log: files: matches
+tier4.log: ffmpeg: matches
+tier4.log: cmake: matches

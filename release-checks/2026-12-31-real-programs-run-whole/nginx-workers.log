@@ -1,0 +1,7 @@
+curl=28
+2026/12/31 11:26:30 [notice] 4#4: using the "epoll" event method
+2026/12/31 11:26:30 [notice] 4#4: nginx/1.28.3
+2026/12/31 11:26:30 [notice] 4#4: OS: Linux 6.1.0-ounce-core
+2026/12/31 11:26:30 [notice] 4#4: getrlimit(RLIMIT_NOFILE): 1024:1024
+2026/12/31 11:26:30 [notice] 4#4: start worker processes
+2026/12/31 11:26:30 [alert] 4#4: ioctl(FIOASYNC) failed while spawning "worker process" (25: Not a tty)

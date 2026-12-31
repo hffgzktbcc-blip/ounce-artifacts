@@ -1,0 +1,60 @@
+== php script: rc=0 3.6 s
+977 add5ab9bfeb43da77b219e9be73a8e3e9cf9bea06f09cdbae43696035d14cafb
+gz 3c99e90b11c1aa1a3f9dc4a0b9e4755e
+from-shell
+
+  stderr: [run-elf] engine=Tier-4 instructions=247918094 syscalls=1272
+
+== php built-in server and curl: rc=0 4.8 s
+hi 8
+hi 8
+done
+
+  stderr: [run-elf] engine=Tier-4 instructions=53274068 syscalls=2530
+
+== nginx in one process serves files: rc=0 35.2 s
+hello from nginx
+6251e5743b6fd6a7d606130bdf7c15077ce85ebd3a0fdee284d15a46df199e38  -
+6251e5743b6fd6a7d606130bdf7c15077ce85ebd3a0fdee284d15a46df199e38  -
+30
+33
+
+  stderr: [run-elf] unimplemented Linux syscall 0: returning -ENOSYS
+[run-elf] engine=Tier-4 instructions=356908261 syscalls=16566
+
+== postgres initdb and queries: rc=0 135.4 s
+CREATE TABLE
+INSERT 0 50000
+50000|1250025000|00003e3b9e5336685200ae85d21b4f5e|fffffe98d0963d27015c198262d97221
+stopped
+
+  stderr: [run-elf] unimplemented Linux syscall 84: returning -ENOSYS
+[run-elf] engine=Tier-4 instructions=3482693363 syscalls=107747
+
+== cmake and ninja build C++: rc=0 296.2 s
+caught 977 -3260103977925528968
+
+  stderr: [run-elf] unimplemented Linux syscall 425 (io_uring_setup): returning -ENOSYS
+[run-elf] engine=Tier-4 instructions=4058864559 syscalls=108715
+
+== ffmpeg makes and reads video: rc=0 35.8 s
+mpeg4,320,240,75
+aac,131
+10a1ea58fc3573942bd355648332cdd74c28d9a2dfd84d6b8235e728200ca3df  -
+
+  stderr: [run-elf] engine=Tier-4 instructions=1022974034 syscalls=11249
+
+== curl, file and checksum tools on local files: rc=0 6.2 s
+ASCII text
+ELF 64-bit LSB pie executable, ARM aarch64, version 1 (SYSV)
+b2bc7d3f8b652d2ec96865b68ad8f80e22cca174abe1aed7889e242a747d590f  a
+da6347991e8683a5f043d408b0a494dd189750a5
+100000
+99999
+99998
+588895
+slept
+
+  stderr: [run-elf] unimplemented Linux syscall 107: returning -ENOSYS
+[run-elf] engine=Tier-4 instructions=376189587 syscalls=3702
+

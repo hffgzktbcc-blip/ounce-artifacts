@@ -1,0 +1,24 @@
+== nginx in one process serves files: rc=0 8.1 s
+hello from nginx
+6251e5743b6fd6a7d606130bdf7c15077ce85ebd3a0fdee284d15a46df199e38  -
+6251e5743b6fd6a7d606130bdf7c15077ce85ebd3a0fdee284d15a46df199e38  -
+30
+33
+
+  stderr: [run-elf] unimplemented Linux syscall 0: returning -ENOSYS
+[run-elf] engine=Tier-3 instructions=356739386 syscalls=16566
+
+== curl, file and checksum tools on local files: rc=0 7.1 s
+ASCII text
+ELF 64-bit LSB pie executable, ARM aarch64, version 1 (SYSV)
+b2bc7d3f8b652d2ec96865b68ad8f80e22cca174abe1aed7889e242a747d590f  a
+da6347991e8683a5f043d408b0a494dd189750a5
+100000
+99999
+99998
+588895
+slept
+
+  stderr: [run-elf] unimplemented Linux syscall 107: returning -ENOSYS
+[run-elf] engine=Tier-3 instructions=375958175 syscalls=3699
+
