@@ -1,6 +1,6 @@
 #!/bin/sh
 # Build the Alpine aarch64 root and run the jobs on two engines.
-# usage: sh run.sh OUNCE_BINARY EMPTY_WORK_DIR
+# usage: sh assemble-and-run.sh OUNCE_BINARY EMPTY_WORK_DIR
 # The binary needs --features native-jit. The logs are written into the work directory.
 set -eu
 bin=$(realpath "$1")

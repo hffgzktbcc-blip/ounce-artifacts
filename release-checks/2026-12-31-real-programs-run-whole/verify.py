@@ -1,10 +1,14 @@
-"""Check what the jobs printed against values computed here, without the emulator. usage: python3 -I verify.py"""
+"""Check what the jobs printed. usage: python3 -I verify.py
+
+PHP, PostgreSQL, nginx and the file tools are checked against values computed here; FFmpeg and the C++ program
+against reference.log, which reference.sh wrote without ounce-core."""
 import hashlib
 import json
 import pathlib
 
 here = pathlib.Path(__file__).resolve().parent
 logs = {name: (here / name).read_text() for name in ('tier3.log', 'tier3-added.log', 'tier4.log')}
+reference = (here / 'reference.log').read_text().splitlines()
 
 
 def sha(data, kind='sha256'):
@@ -24,12 +28,11 @@ expected = {
     'php': [f'{len(words)} {sha(json.dumps(dict(sorted(words.items())), separators=(",", ":")).encode())}',
             'gz ' + sha(b'abc\n' * 1000, 'md5')],
     'postgres': [f'50000|{sum(range(1, 50001))}|{min(rows)}|{max(rows)}', 'stopped'],
-    'nginx': [sha(numbers(2000)) + '  -'],
+    # the file fetched plain and gzipped, then 30 requests
+    'nginx': [sha(numbers(2000)) + '  -'] * 2 + ['30'],
     'files': [sha(numbers(100000)) + '  a', sha(numbers(100000), 'sha512')[:40], str(len(numbers(100000)))],
-    # printed by the same ffmpeg binary and commands under qemu-aarch64 8.2.2
-    'ffmpeg': ['mpeg4,320,240,75', 'aac,131', '10a1ea58fc3573942bd355648332cdd74c28d9a2dfd84d6b8235e728200ca3df  -'],
-    # printed by the same source built with g++ 13.3.0 for x86-64 and run natively
-    'cmake': ['caught 977 -3260103977925528968'],
+    'ffmpeg': reference[1:4],
+    'cmake': reference[5:6],
 }
 where = {
     'tier3.log': ['php', 'postgres', 'ffmpeg', 'cmake'],
@@ -40,7 +43,7 @@ bad = 0
 for log, names in where.items():
     lines = logs[log].splitlines()
     for name in names:
-        missing = [value for value in expected[name] if value not in lines]
+        missing = [value for value in set(expected[name]) if lines.count(value) < expected[name].count(value)]
         print(f'{log}: {name}: ' + ('MISSING ' + repr(missing) if missing else 'matches'))
         bad += bool(missing)
 raise SystemExit(bad)
