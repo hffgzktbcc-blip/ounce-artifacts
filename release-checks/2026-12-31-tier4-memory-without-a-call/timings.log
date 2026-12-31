@@ -1,0 +1,71 @@
+== builds
+before = ounce-core 0cd099810e12e6b6335cdef4da148c985da064a3
+loads = ounce-core edabeb7d09a776aa10f6184ff0eb60918ebbacc8
+loads and stores = ounce-core f632d87174c24c07c87f29f943a9dd45ce7ba736
+inline = the store lookup written at every store; not committed
+ratio lines read second/first: median (min, max), pairs; CPU time of two builds run at once
+
+== inline / loads (not taken)
+tar, gzip, checksum 0.539 (0.502, 0.836) 3
+word counts 0.791 (0.738, 0.850) 3
+git log and diff 0.998 (0.982, 1.038) 3
+python json and sort 1.059 (0.972, 1.068) 3
+gcc builds and runs C 1.073 (0.995, 1.253) 3
+python 0.880 (0.866, 1.081) 3
+node with a worker 1.033 (0.958, 1.096) 3
+javac hello 1.127 (1.108, 1.131) 3
+javac hello, profiled 1.131 1: 90.5 s of 246.4 s compiling before, 114.4 s of 278.7 s after
+
+== loads and stores / loads
+tar, gzip, checksum 0.791 (0.741, 0.970) 3
+word counts 0.759 (0.728, 1.028) 3
+git log and diff 0.979 (0.868, 1.014) 3
+python json and sort 1.100 (1.068, 1.120) 3
+python json and sort, repeated 0.986 (0.918, 1.073) 7
+gcc builds and runs C 0.985 (0.780, 1.000) 3
+python 0.951 (0.912, 0.977) 3
+python, final build 1.045 (0.861, 1.171) 7
+node with a worker 0.881 (0.857, 1.060) 3
+javac hello 0.969 1
+ruby, final build 1.006 (0.914, 1.102) 7
+inline / loads and stores, tar 0.832 (0.761, 1.405) 7
+inline / loads and stores, word counts 1.013 (0.921, 1.079) 5
+
+== loads and stores / before (the figures in the changelog)
+tar, gzip, checksum 0.609 (0.557, 0.636) 5
+word counts 0.641 (0.606, 0.686) 5
+git log and diff 0.790 (0.754, 0.964) 5
+python json and sort 1.009 (0.956, 1.047) 5
+gcc builds and runs C 0.918 (0.862, 1.028) 3
+python 1.179 (0.904, 1.297) 3, repeated 0.999 (0.948, 1.156) 7
+node with a worker 0.996 (0.924, 1.190) 3
+ruby 1.190 (0.995, 1.313) 3, repeated 1.087 (0.941, 1.211) 7
+sqlite3 0.770 (0.722, 0.827) 3
+perl 0.817 (0.716, 1.066) 3
+javac hello, one pair 1.117
+
+== javac hello, loads and stores against before, three pairs (main = before)
+pair 1: main  223.57 s  final  242.06 s  ratio 1.083
+pair 2: main  224.06 s  final  246.29 s  ratio 1.099
+pair 3: main  222.81 s  final  240.32 s  ratio 1.079
+javac hello: final/main CPU median 1.083 (min 1.079, max 1.099); outputs {(0, '98ea6e4f21')}
+
+== real programs, loads and stores, one after the other (times are not side by side)
+ok   gcc builds and runs C      tier3    8.92 s  new tier4   39.10 s  out 19c444903d
+ok   javac and java             tier3  141.96 s  new tier4  481.10 s  out 2f05fbd6a5
+ok   javac hello                tier3   96.52 s  new tier4  251.85 s  out 98ea6e4f21
+ok   node with a worker         tier3   12.70 s  new tier4   30.02 s  out cbfc743cfd
+ok   python                     tier3    7.30 s  new tier4   12.24 s  out 26bd974183
+ok   ruby                       tier3   17.40 s  new tier4   24.73 s  out fa778b70e4
+ok   perl                       tier3    4.96 s  new tier4    2.43 s  out 7e539a6a52
+ok   sqlite3                    tier3   16.05 s  new tier4    5.55 s  out 0b837c0251
+ok   redis server and client    tier3   13.04 s  new tier4   21.58 s  out d117fa006b
+ok   git clone and fsck         tier3  601.52 s  new tier4   83.84 s  out 6cee8ca47f
+
+== Go program, cross-built for arm64
+identical standard output under Tier-3 and loads and stores
+
+== Lua 5.4 built and run
+ok   make builds Lua, Lua runs  tier3  567.60 s  new tier4 2093.90 s  out 366a3e2367
+1 of 1 agree and succeed
+native count of the same words: sha256 366a3e2367 (first ten hex digits), equal to the output above
