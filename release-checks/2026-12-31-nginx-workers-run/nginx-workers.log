@@ -1,0 +1,17 @@
+[run-elf] unimplemented Linux syscall 0: returning -ENOSYS
+[run-elf] unimplemented Linux syscall 0: returning -ENOSYS
+hello from nginx
+curl exit 0
+2026/12/31 15:14:28 [notice] 3#3: using the "epoll" event method
+2026/12/31 15:14:28 [notice] 3#3: nginx/1.28.3
+2026/12/31 15:14:28 [notice] 3#3: OS: Linux 6.1.0-ounce-core
+2026/12/31 15:14:28 [notice] 3#3: getrlimit(RLIMIT_NOFILE): 1024:1024
+2026/12/31 15:14:28 [notice] 3#3: start worker processes
+2026/12/31 15:14:28 [notice] 3#3: start worker process 5
+2026/12/31 15:14:28 [notice] 3#3: start worker process 6
+2026/12/31 15:14:28 [alert] 5#5: prctl(PR_SET_DUMPABLE) failed (22: Invalid argument)
+2026/12/31 15:14:28 [emerg] 5#5: io_setup() failed (38: Function not implemented)
+2026/12/31 15:14:28 [alert] 6#6: prctl(PR_SET_DUMPABLE) failed (22: Invalid argument)
+2026/12/31 15:14:28 [emerg] 6#6: io_setup() failed (38: Function not implemented)
+[run-elf] engine=Tier-3 instructions=24377189 syscalls=1140
+run exit 0

@@ -1,0 +1,8 @@
+# sha256 of every file here. nginx with worker processes under ounce-core, 31 December 2026.
+2f9df2b4ca4bc2c8c0e0f5bd1265c77007d9ed76d13ab84dad4da3dcb7a0c64e  PROVENANCE.md
+47f70dd1d9dcebc2ac9ee7969227f5256168b894f9fd42ec4479653956eb0920  README.md
+d97052f36fbb343d21c13f3c2dbe02e7d633c97b339a2ce2a79536f0b20968c4  check.log
+bb197c46677ebc4e55f7d5a1efdd285eb158e36dab3f9ed06becba01e146ccbb  check.sh
+b5ce89b7ceb9cb998f8d71441420b43420a4acff7e11f226266600c3aab2d00c  nginx-workers.log
+62588a397bf53a8417e97e3a802352630ff7fea4804bbba934560e3a03d2055f  tier3.log
+3cc989426c7f32060262b39a76898236446c1edbe711131783495a35de68fd16  tier4.log
